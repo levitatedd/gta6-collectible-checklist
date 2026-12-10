@@ -60,10 +60,22 @@ An unofficial mobile-first companion app for finding and tracking GTA VI collect
 - Start at 0.1.0 for the first MVP release. Use semantic versioning: patch for fixes, minor for features, major for breaking changes.
 - Establish a single version source and generate build metadata/release notes from reviewed PRs when release tooling is implemented. Do not claim automatic versioning or deployment before it exists.
 - Use clear PR titles suitable for user-facing release notes; document actual build and deployment commands here once available.
+- Implemented (#5): `VERSION` holds the starting number (0.1.0). `.github/scripts/app-version.sh main|staging` adds one per commit on main's first-parent line since `VERSION` changed; staging shows the next number with `-staging`. Never hand-edit version numbers in code.
+- What's new (`changelog.json`) is generated on deploy by `.github/scripts/changelog.mjs` from merge commits: `feature/` → New, `improve/` → Improved, `fix/` → Fixed, `chore/` hidden. Branch names and PR titles are the release notes.
+- Deploy: `.github/workflows/deploy.yml`; setup, secrets and isolation checks in `docs/deployment.md`.
 
 ## Checks
 
 - First implementation must establish reproducible install, lint, test and build commands plus CI Checks on PRs. Update this section with the real commands, not placeholders presented as working.
+- Commands (CI job **Checks** runs the same):
+  ```sh
+  npm ci
+  npm run lint        # ESLint
+  npm test            # node --test tests/unit/*.test.mjs
+  npm run build       # dev build into dist/ (staging/production: see docs/deployment.md)
+  npm run e2e         # Playwright browser checks at phone and desktop widths, once tests/e2e exists
+  ```
+  In cloud sessions Playwright is preinstalled globally; run e2e with `NODE_PATH=$(npm root -g) npm run e2e`.
 - Add regression tests for new behavior and demonstrate bug tests fail before the fix when practical.
 - Test catalog validation, toggling/undo, progress persistence, filtering/search, import/export and migrations when implemented.
 - For UI changes run browser checks at mobile and desktop widths, inspect screenshots, and verify navigation, accessibility and touch usability.

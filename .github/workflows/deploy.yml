@@ -20,7 +20,7 @@ concurrency:
 jobs:
   test:
     name: Checks
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -58,7 +58,7 @@ jobs:
     name: Upload to DreamHost
     needs: test
     if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/staging')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     # Production and staging share one web root, so their uploads never overlap.
     concurrency:
       group: dreamhost-gta6-web-root

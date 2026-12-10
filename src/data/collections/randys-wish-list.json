@@ -1,0 +1,2164 @@
+{
+ "schema": 1,
+ "id": "randys-wish-list",
+ "revision": 1,
+ "updated": "2026-12-10",
+ "category": "vehicles",
+ "title": "Randy's Wish List",
+ "shortTitle": "Randy's cars",
+ "description": "Rare cars Randy wants delivered to his garage. Each car counts once, however many places it can turn up.",
+ "itemNoun": {
+  "one": "car",
+  "many": "cars"
+ },
+ "completion": {
+  "label": "Delivered",
+  "action": "Mark delivered",
+  "undoAction": "Mark not delivered"
+ },
+ "total": {
+  "count": 22,
+  "status": "reported",
+  "note": "Most guides list 20 cars on Randy's list plus two final requests (22). Not yet confirmed in-game for this app."
+ },
+ "conflicts": [
+  "Counts differ: Push Square lists 20 (no Cypher or Carbonizzare), GTA Forever 20 (no final requests), NiaDB's board 19 (no Coquette D10). VGC, games.gg, KeenGamer, Of Zen and GrandSix list all 22.",
+  "Several guides disagree about where the free-roam cars appear. Each spot lists the guides that report it; spots reported by only one guide are marked as such.",
+  "Status Auto Imports is placed in Bayside by guides and in Crosstown by GTADB."
+ ],
+ "unlock": "Opens in Chapter 3 once Randy introduces the Key Cloner. Progress also shows in the game under Robberies › Randy's Wish List.",
+ "groups": [
+  {
+   "id": "intro",
+   "label": "Intro job",
+   "description": "Stolen during the job that introduces Randy."
+  },
+  {
+   "id": "randy-lead",
+   "label": "Randy's leads",
+   "description": "Randy marks the location after earlier deliveries."
+  },
+  {
+   "id": "free-roam",
+   "label": "Find them yourself",
+   "description": "No marker: check reported spots. Spawns are not guaranteed; leave the area or reload and check again."
+  },
+  {
+   "id": "final",
+   "label": "Final requests",
+   "description": "Added near the end of the list. Hidden by default to avoid spoilers."
+  }
+ ],
+ "sources": [
+  {
+   "id": "ign",
+   "publisher": "IGN",
+   "title": "Randy's Car List – Static Car Locations",
+   "url": "https://www.ign.com/wikis/gta-6/Randy%27s_Car_List_-_Static_Car_Locations",
+   "retrieved": null,
+   "note": "Starting reference supplied by Mike. Blocked to automated access, so it has not been compared yet."
+  },
+  {
+   "id": "vgc",
+   "publisher": "VGC",
+   "title": "GTA 6: All Randy's Wish List car locations",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "pushsquare",
+   "publisher": "Push Square",
+   "title": "GTA 6: Randy's Wish List vehicle locations",
+   "url": "https://pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gamesgg",
+   "publisher": "games.gg",
+   "title": "All Randy's car locations in GTA 6",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/all-randys-car-locations-gta-6/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "keengamer",
+   "publisher": "KeenGamer",
+   "title": "GTA 6: All Randy's Wish List car locations and rewards",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "beebom",
+   "publisher": "Beebom",
+   "title": "GTA 6 Randy's Wishlist car locations",
+   "url": "https://beebom.com/gta-6-randys-wishlist-car-locations/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "ofzen",
+   "publisher": "Of Zen and Computing",
+   "title": "All Randy's car locations in GTA 6",
+   "url": "https://www.ofzenandcomputing.com/all-randys-car-locations-in-gta-6/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "niadb",
+   "publisher": "NiaDB",
+   "title": "GTA 6 rare cars (Randy's WANTED board)",
+   "url": "https://meowdb.com/gta6/rare-cars",
+   "retrieved": "2026-12-10",
+   "note": "Used for list membership only. NiaDB asks for a credit link when its data is used."
+  },
+  {
+   "id": "gtaforever",
+   "publisher": "GTA Forever",
+   "title": "Randy's Wish List",
+   "url": "https://gtaforever.com/gta-6/vehicles/randys-wish-list/",
+   "retrieved": "2026-12-10",
+   "note": "Lists 20 cars (9 hinted, 11 unfixed) and leaves out the two final requests."
+  },
+  {
+   "id": "grandsix",
+   "publisher": "GrandSix",
+   "title": "GTA 6 vehicles: Randy's list",
+   "url": "https://grandsix.gg/vehicles/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-10",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact parking spot."
+  },
+  {
+   "id": "gamesradar",
+   "publisher": "GamesRadar+",
+   "title": "GTA 6 Randy's cars",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-randy-cars/",
+   "retrieved": "2026-12-10",
+   "note": "Used for list membership only."
+  }
+ ],
+ "retired": [],
+ "items": [
+  {
+   "id": "rwl-granforma-zorrusso",
+   "name": "Zorrusso",
+   "manufacturer": "Granforma",
+   "group": "intro",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gtaforever",
+    "grandsix"
+   ],
+   "notes": [
+    "Has an advanced tracker: keep your speed up on the way to Randy."
+   ],
+   "spawns": [
+    {
+     "id": "rwl-granforma-zorrusso--hathaway-apartments",
+     "kind": "primary",
+     "place": "Hathaway Apartments car park",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Ground-level parking at the apartment block; part of the job that introduces Randy.",
+     "conditions": [
+      "Part of the introductory job in Chapter 3; it gives you the Key Cloner."
+     ],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1970.8,
+      "y": 110.5,
+      "precision": "landmark",
+      "landmark": "Hathaway Apartments, Shore Dr, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L54"
+     }
+    },
+    {
+     "id": "rwl-granforma-zorrusso--ocean-view-poolside-bar",
+     "kind": "alternate",
+     "place": "Ocean View Poolside Bar",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported as an occasional parked spawn.",
+     "conditions": [],
+     "sources": [
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-pegassi-vitello",
+   "name": "Vitello",
+   "manufacturer": "Pegassi",
+   "group": "randy-lead",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-pegassi-vitello--flamingo-pkwy-villa",
+     "kind": "primary",
+     "place": "Villa garage, Flamingo Pkwy",
+     "area": "Waning Sands",
+     "region": "Leonard County",
+     "hint": "Gated villa east of Belville. The car is in the garage on the right side, nearest the house.",
+     "conditions": [
+      "Randy marks this location after an earlier delivery."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-vitello--starfish-island-mansion",
+     "kind": "alternate",
+     "place": "Mansion garage",
+     "area": "Starfish Island",
+     "region": "Vice City",
+     "hint": "Some guides place it in a mansion garage on Starfish Island instead.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen",
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-pegassi-96-infernus",
+   "name": "'96 Infernus",
+   "manufacturer": "Pegassi",
+   "group": "randy-lead",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [
+    "Has an advanced tracker."
+   ],
+   "spawns": [
+    {
+     "id": "rwl-pegassi-96-infernus--crosstown-police-garage",
+     "kind": "primary",
+     "place": "Police parking garage, NW 9th St",
+     "area": "Crosstown",
+     "region": "Vice City",
+     "hint": "Impounded on the 7th level of the police station garage. Leave by driving up to the roof and taking the stunt ramp.",
+     "conditions": [
+      "Randy marks this location.",
+      "One guide gives 5270 as the stairwell door code (unconfirmed)."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-96-infernus--nw-capri-house",
+     "kind": "alternate",
+     "place": "House with a jet ski outside",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported a couple of houses before the Ascot Paragon house in north-west Capri.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-invetero-coquette-d10",
+   "name": "Coquette D10",
+   "manufacturer": "Invetero",
+   "group": "randy-lead",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "gtaforever",
+    "grandsix"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-invetero-coquette-d10--waxman-island-compound",
+     "kind": "primary",
+     "place": "Guarded dockside compound",
+     "area": "Waxman Island",
+     "region": null,
+     "hint": "Heavily guarded yard on the western docks, parked by red shipping containers behind a gate.",
+     "conditions": [
+      "Randy marks this location.",
+      "One guide says the keys are in an upstairs office."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "beebom",
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-invetero-coquette-d10--capri-driveways",
+     "kind": "alternate",
+     "place": "Residential driveways",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported in Capri driveways.",
+     "conditions": [],
+     "sources": [
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-ascot-paragon",
+   "name": "Paragon",
+   "manufacturer": "Ascot",
+   "group": "randy-lead",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-ascot-paragon--chateau-cellerica",
+     "kind": "primary",
+     "place": "Garage beside a large house",
+     "area": "Chateau Cellerica",
+     "region": "Leonard County",
+     "hint": "North of Belville, by a private runway. The car is in the garage next to the house; a gardener works outside.",
+     "conditions": [
+      "Randy marks this location."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-ascot-paragon--status-auto-imports",
+     "kind": "alternate",
+     "place": "Status Auto Imports showroom",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "Reported for sale in the showroom.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -561.9,
+      "y": 1467.3,
+      "precision": "landmark",
+      "landmark": "Status Auto Imports, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L702"
+     },
+     "conflicts": [
+      "Guides place Status Auto Imports in Bayside; GTADB lists it in Crosstown. The marker uses GTADB's position."
+     ]
+    },
+    {
+     "id": "rwl-ascot-paragon--banana-hole",
+     "kind": "alternate",
+     "place": "The Banana Hole bar",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported in the bar's parking.",
+     "conditions": [
+      "Around 6 PM in-game."
+     ],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1924.2,
+      "y": 492.5,
+      "precision": "landmark",
+      "landmark": "The Banana Hole, Shore Dr, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L43"
+     }
+    },
+    {
+     "id": "rwl-ascot-paragon--nw-capri-house",
+     "kind": "alternate",
+     "place": "Corner-block house",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported outside a house in north-west Capri.",
+     "conditions": [
+      "Around 6 PM in-game (one guide)."
+     ],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-pegassi-tempesta",
+   "name": "Tempesta",
+   "manufacturer": "Pegassi",
+   "group": "randy-lead",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-pegassi-tempesta--lake-tallaloko-chalet",
+     "kind": "primary",
+     "place": "Resort chalet driveway",
+     "area": "Lake Tallaloko",
+     "region": "Lummox County",
+     "hint": "Past the tennis courts at the lakeside resort; avoid the front gate guards by following the water.",
+     "conditions": [
+      "Randy marks this location.",
+      "Security gives chase; the car handles poorly on dirt."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2022.9,
+      "y": 7286.0,
+      "precision": "landmark",
+      "landmark": "Tallaloko Lakeside Resort, Lummox County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5380"
+     }
+    },
+    {
+     "id": "rwl-pegassi-tempesta--ne-3rd-st-tow-truck",
+     "kind": "alternate",
+     "place": "Tow truck encounter, NE 3rd St",
+     "area": "Vice City",
+     "region": "Vice City",
+     "hint": "Reported on the back of a tow truck.",
+     "conditions": [
+      "Daytime, around 1 PM in-game."
+     ],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-tempesta--washington-beach-north",
+     "kind": "alternate",
+     "place": "Hotel frontage north of Washington Beach",
+     "area": "Washington Beach",
+     "region": null,
+     "hint": "Reported parked near the marina hotels.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-tempesta--vespucci-island-driveway",
+     "kind": "alternate",
+     "place": "Residential driveway",
+     "area": "Vespucci Island",
+     "region": null,
+     "hint": "Reported in a driveway.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-bravado-gauntlet-hellfire",
+   "name": "Gauntlet Hellfire",
+   "manufacturer": "Bravado",
+   "group": "randy-lead",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-bravado-gauntlet-hellfire--hamlet-m7-junkyard",
+     "kind": "primary",
+     "place": "Gang junkyard, Galerina St",
+     "area": "Hamlet",
+     "region": null,
+     "hint": "Guarded junkyard east of the speedway. Keep low along the right side; the car is at the back.",
+     "conditions": [
+      "Randy marks this location."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-bravado-gauntlet-hellfire--capri-hotel-parking",
+     "kind": "alternate",
+     "place": "Covered hotel parking",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported south-west of the Hair by Clair salon.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-bravado-gauntlet-hellfire--ambrosia-guarded-building",
+     "kind": "alternate",
+     "place": "Guarded building",
+     "area": "Ambrosia",
+     "region": null,
+     "hint": "Reported inside a guarded building.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-bravado-gauntlet-hellfire--aural-expert",
+     "kind": "alternate",
+     "place": "Near Aural Expert, Huevo St",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported parked near the store.",
+     "conditions": [],
+     "sources": [
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1564.3,
+      "y": 511.9,
+      "precision": "landmark",
+      "landmark": "Aural Expert, Huevo St, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5683"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rwl-piccia-furia",
+   "name": "Furia",
+   "manufacturer": "Piccia",
+   "group": "randy-lead",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-piccia-furia--palladia-ln-mansion",
+     "kind": "primary",
+     "place": "Waterfront mansion garage, Palladia Ln",
+     "area": "Peacock Estates",
+     "region": "Vice City",
+     "hint": "Skip the gate: hop the hedge on the left and go between the water and the garage. Open the shutters to drive out.",
+     "conditions": [
+      "Randy marks this location."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-piccia-furia--vespucci-island-driveway",
+     "kind": "alternate",
+     "place": "Residential driveway",
+     "area": "Vespucci Island",
+     "region": null,
+     "hint": "Reported in a driveway on Vespucci Island.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-piccia-furia--starfish-island-mansion",
+     "kind": "alternate",
+     "place": "Mansion garage",
+     "area": "Starfish Island",
+     "region": "Vice City",
+     "hint": "Some guides place it in a Starfish Island mansion.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-bravado-banshee",
+   "name": "Banshee",
+   "manufacturer": "Bravado",
+   "group": "randy-lead",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-bravado-banshee--sunrise-premium-autos",
+     "kind": "primary",
+     "place": "Sunrise Premium Autos, El Joven Blvd",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Showroom car facing the big glass front. Clone the key and drive out through the glass.",
+     "conditions": [
+      "Randy marks this location.",
+      "Leaving through the window unlocks a trophy."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "beebom",
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1618.1,
+      "y": -1810.4,
+      "precision": "landmark",
+      "landmark": "Sunrise Premium Autos, El Joven Blvd, Southside, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1593"
+     }
+    },
+    {
+     "id": "rwl-bravado-banshee--sweetbay-inn",
+     "kind": "alternate",
+     "place": "Sweetbay Inn, East Buckley Dr",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported parked outside the inn late at night.",
+     "conditions": [
+      "Around 3 AM in-game."
+     ],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-grotti-itali-rsx",
+   "name": "Itali RSX",
+   "manufacturer": "Grotti",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-grotti-itali-rsx--status-auto-imports",
+     "kind": "primary",
+     "place": "Status Auto Imports showroom",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "Reported for sale in the showroom.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -561.9,
+      "y": 1467.3,
+      "precision": "landmark",
+      "landmark": "Status Auto Imports, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L702"
+     },
+     "conflicts": [
+      "Guides place Status Auto Imports in Bayside; GTADB lists it in Crosstown. The marker uses GTADB's position."
+     ]
+    },
+    {
+     "id": "rwl-grotti-itali-rsx--vespucci-island-garage",
+     "kind": "alternate",
+     "place": "Private garage (alarmed door)",
+     "area": "Vespucci Island",
+     "region": null,
+     "hint": "Use the side entrance; the garage door is alarmed.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-grotti-itali-rsx--north-capri-mansions",
+     "kind": "alternate",
+     "place": "Mansions in northern Capri",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported outside or in garages of northern Capri properties.",
+     "conditions": [],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-grotti-itali-rsx--rialto-islands-garages",
+     "kind": "alternate",
+     "place": "Mansion garages",
+     "area": "Rialto Islands",
+     "region": null,
+     "hint": "Reported at high-end homes and mansion garages.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-grotti-itali-rsx--vice-dock-car-meet",
+     "kind": "alternate",
+     "place": "Vice Dock car meet",
+     "area": "Downtown",
+     "region": "Vice City",
+     "hint": "Reported at the car meet, rarely.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-bermacht-cypher",
+   "name": "Cypher",
+   "manufacturer": "Übermacht",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gtaforever",
+    "grandsix"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-bermacht-cypher--southside-dealership",
+     "kind": "primary",
+     "place": "Übermacht dealership, El Joven Blvd",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Several parked outside the dealership.",
+     "conditions": [],
+     "sources": [
+      "vgc",
+      "beebom",
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1606.4,
+      "y": -1873.5,
+      "precision": "landmark",
+      "landmark": "Ubermacht Dealership, El Joven Blvd, Southside, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4781"
+     }
+    },
+    {
+     "id": "rwl-bermacht-cypher--shore-drive-hotel",
+     "kind": "alternate",
+     "place": "Outside Dominion Hotel, Shore Dr",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported parked outside the hotel.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 2001.1,
+      "y": 908.2,
+      "precision": "landmark",
+      "landmark": "Dominion Hotel, Shore Dr, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L25"
+     }
+    },
+    {
+     "id": "rwl-bermacht-cypher--cirque-de-cuisine",
+     "kind": "alternate",
+     "place": "Outside Cirque de Cuisine, Shore Dr",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported parked outside the restaurant.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1976.5,
+      "y": 806.2,
+      "precision": "landmark",
+      "landmark": "Cirque de Cuisine, Shore Dr, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L29"
+     }
+    },
+    {
+     "id": "rwl-bermacht-cypher--vice-dock-car-meet",
+     "kind": "alternate",
+     "place": "Vice Dock car meet",
+     "area": "Downtown",
+     "region": "Vice City",
+     "hint": "Reported at the car meet, rarely.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-pegassi-toros",
+   "name": "Toros",
+   "manufacturer": "Pegassi",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-pegassi-toros--pegassi-residences",
+     "kind": "primary",
+     "place": "Pegassi Residences entrance, Bayside Dr",
+     "area": "Tequesta",
+     "region": "Vice City",
+     "hint": "Reported parked near the entrance; no garage break-in needed.",
+     "conditions": [
+      "Evening, around 6:30 PM in-game."
+     ],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-toros--southside-showroom",
+     "kind": "alternate",
+     "place": "Showroom, El Joven Blvd",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Reported in a showroom in north-east Southside.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-toros--paradise-wines",
+     "kind": "alternate",
+     "place": "Outside Paradise Wines",
+     "area": "Kelly County",
+     "region": null,
+     "hint": "Reported outside the vineyard bar.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-toros--starfish-island-homes",
+     "kind": "alternate",
+     "place": "High-end homes",
+     "area": "Starfish Island",
+     "region": "Vice City",
+     "hint": "Reported at high-end homes.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-toros--rialto-islands-garage",
+     "kind": "alternate",
+     "place": "Mansion garage",
+     "area": "Rialto Islands",
+     "region": null,
+     "hint": "Reported in a mansion garage.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pegassi-toros--downtown",
+     "kind": "alternate",
+     "place": "Downtown streets",
+     "area": "Downtown",
+     "region": "Vice City",
+     "hint": "Reported driving south of the Lombank building, or outside the NINE1NINE club.",
+     "conditions": [],
+     "sources": [
+      "vgc"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-pfister-growler",
+   "name": "Growler",
+   "manufacturer": "Pfister",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-pfister-growler--southside-dealership",
+     "kind": "primary",
+     "place": "Marlin Motors forecourt, El Joven Blvd",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Reported parked out front, across the road from a Ron convenience store.",
+     "conditions": [],
+     "sources": [
+      "vgc",
+      "beebom",
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1631.7,
+      "y": -1750.6,
+      "precision": "landmark",
+      "landmark": "Marlin Motors, El Joven Blvd, Southside, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1599"
+     }
+    },
+    {
+     "id": "rwl-pfister-growler--fig-st-garage",
+     "kind": "alternate",
+     "place": "Multi-storey car park, Fig St",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported inside the car park.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pfister-growler--north-capri-homes",
+     "kind": "alternate",
+     "place": "Luxury home driveways",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported in driveways in northern Capri.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pfister-growler--keypad-garage",
+     "kind": "alternate",
+     "place": "Keypad garage",
+     "area": "La Perle",
+     "region": null,
+     "hint": "A separate pink Growler is reported in a code-locked garage tied to a story character's apartment.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen",
+      "niadb"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-buckingham-windsor-drop",
+   "name": "Windsor Drop",
+   "manufacturer": "Buckingham",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-buckingham-windsor-drop--status-auto-imports",
+     "kind": "primary",
+     "place": "Status Auto Imports, Caledonia Blvd",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "Reported at the back of the showroom, to the right of the entrance.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -561.9,
+      "y": 1467.3,
+      "precision": "landmark",
+      "landmark": "Status Auto Imports, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L702"
+     },
+     "conflicts": [
+      "Guides place Status Auto Imports in Bayside; GTADB lists it in Crosstown. The marker uses GTADB's position."
+     ]
+    },
+    {
+     "id": "rwl-buckingham-windsor-drop--capri-driveways",
+     "kind": "alternate",
+     "place": "Residential driveways",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported in Capri driveways.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-buckingham-windsor-drop--y-hotel",
+     "kind": "alternate",
+     "place": "Y Hotel",
+     "area": "Washington Beach",
+     "region": "Vice Beach",
+     "hint": "Reported outside the hotel.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "keengamer",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-buckingham-windsor-drop--tallaloko-hillside-homes",
+     "kind": "alternate",
+     "place": "Hillside homes",
+     "area": "Lake Tallaloko",
+     "region": "Lummox County",
+     "hint": "Reported at properties around the lake.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-buckingham-windsor-drop--starfish-island-garage",
+     "kind": "alternate",
+     "place": "Mansion garage",
+     "area": "Starfish Island",
+     "region": "Vice City",
+     "hint": "Reported next to the Vitello in some guides.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-buckingham-windsor-drop--crosstown-pawn",
+     "kind": "alternate",
+     "place": "Pawn shop parking lot",
+     "area": "Crosstown",
+     "region": "Vice City",
+     "hint": "Reported in the lot, sometimes.",
+     "conditions": [
+      "Daytime only (one guide)."
+     ],
+     "sources": [
+      "vgc"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -660,
+      "y": 1162.5,
+      "precision": "landmark",
+      "landmark": "Vice City Pawn, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L539"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rwl-grotti-carbonizzare",
+   "name": "Carbonizzare",
+   "manufacturer": "Grotti",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gtaforever",
+    "grandsix"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-grotti-carbonizzare--capri-public-parking",
+     "kind": "primary",
+     "place": "Public parking",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported in public car parks; not a guaranteed spawn.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-grotti-carbonizzare--tequesta-tech-store",
+     "kind": "alternate",
+     "place": "Next to the Tech Point store",
+     "area": "Tequesta",
+     "region": "Vice City",
+     "hint": "Reported parked beside the electronics store.",
+     "conditions": [],
+     "sources": [
+      "vgc",
+      "gamesgg"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -681.9,
+      "y": -839.8,
+      "precision": "landmark",
+      "landmark": "Tech Point, Tequesta, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L2861"
+     }
+    },
+    {
+     "id": "rwl-grotti-carbonizzare--tequesta-condo-alley",
+     "kind": "alternate",
+     "place": "Alley under the Aurum Condominiums",
+     "area": "Tequesta",
+     "region": "Vice City",
+     "hint": "Reported in the alley beneath the condos.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-grotti-carbonizzare--status-auto-imports",
+     "kind": "alternate",
+     "place": "Status Auto Imports",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "Reported at the showroom.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -561.9,
+      "y": 1467.3,
+      "precision": "landmark",
+      "landmark": "Status Auto Imports, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L702"
+     },
+     "conflicts": [
+      "Guides place Status Auto Imports in Bayside; GTADB lists it in Crosstown. The marker uses GTADB's position."
+     ]
+    },
+    {
+     "id": "rwl-grotti-carbonizzare--aural-expert",
+     "kind": "alternate",
+     "place": "Near Aural Expert",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported in a lot near the store.",
+     "conditions": [],
+     "sources": [
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1564.3,
+      "y": 511.9,
+      "precision": "landmark",
+      "landmark": "Aural Expert, Huevo St, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5683"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rwl-gallivanter-baller-st-d",
+   "name": "Baller ST-D",
+   "manufacturer": "Gallivanter",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-gallivanter-baller-st-d--southside-showroom",
+     "kind": "primary",
+     "place": "Gallivanter showroom, El Joven Blvd",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Reported outside the brand's showroom.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-gallivanter-baller-st-d--casanova-island",
+     "kind": "alternate",
+     "place": "Residential driveway",
+     "area": "Casanova Island",
+     "region": null,
+     "hint": "Reported in a driveway.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-gallivanter-baller-st-d--capri-country-club",
+     "kind": "alternate",
+     "place": "Outside Capri Country Club",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported outside the club.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-gallivanter-baller-st-d--starfish-island-garage",
+     "kind": "alternate",
+     "place": "Mansion garage",
+     "area": "Starfish Island",
+     "region": "Vice City",
+     "hint": "Reported in mansion garages on Starfish or Rialto Islands.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "beebom",
+      "ofzen",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-gallivanter-baller-st-d--peacock-bay-port",
+     "kind": "alternate",
+     "place": "Port parking lot",
+     "area": "Peacock Bay",
+     "region": "Vice City",
+     "hint": "Reported west of the Catalan Key label, sometimes.",
+     "conditions": [],
+     "sources": [
+      "vgc"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-ocelot-jugular",
+   "name": "Jugular",
+   "manufacturer": "Ocelot",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-ocelot-jugular--north-belville-garage",
+     "kind": "primary",
+     "place": "Locked garage beside a house",
+     "area": "Belville",
+     "region": "Leonard County",
+     "hint": "Northern edge of Belville (Chastity Ave); use the WAiNK app to check the car before breaking in. Come back later if it is not there.",
+     "conditions": [],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "beebom",
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-ocelot-jugular--atlantic-ave-bite",
+     "kind": "alternate",
+     "place": "Outside BITE, Atlantic Ave",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported parked outside the restaurant, rarely.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-ocelot-jugular--downtown-nightclub",
+     "kind": "alternate",
+     "place": "Outside The Vault nightclub",
+     "area": "Downtown",
+     "region": "Vice City",
+     "hint": "Reported outside the club at night, rarely.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "keengamer",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -774.3,
+      "y": 467.3,
+      "precision": "landmark",
+      "landmark": "The Vault, Downtown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L556"
+     }
+    },
+    {
+     "id": "rwl-ocelot-jugular--gloriana-key-car-meet",
+     "kind": "alternate",
+     "place": "Grandstand car park car meet",
+     "area": "Gloriana Key",
+     "region": null,
+     "hint": "Reported at a small car meet in southern Gloriana Key.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-ocelot-jugular--waxman-ferry",
+     "kind": "alternate",
+     "place": "Ferry queue",
+     "area": "Waxman Island",
+     "region": null,
+     "hint": "Reported waiting for the ferry in southern Waxman Island, rarely.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-benefactor-dubsta",
+   "name": "Dubsta",
+   "manufacturer": "Benefactor",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-benefactor-dubsta--downtown-nine1nine",
+     "kind": "primary",
+     "place": "Opposite NINE1NINE, NE 7th St",
+     "area": "Downtown",
+     "region": "Vice City",
+     "hint": "Reported in the parking spaces across from the club.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -679.5,
+      "y": 482.7,
+      "precision": "landmark",
+      "landmark": "NINE1NINE, Downtown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L190"
+     }
+    },
+    {
+     "id": "rwl-benefactor-dubsta--status-auto-imports",
+     "kind": "alternate",
+     "place": "Outside Status Auto Imports",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "Reported parked outside the showroom.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -561.9,
+      "y": 1467.3,
+      "precision": "landmark",
+      "landmark": "Status Auto Imports, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L702"
+     },
+     "conflicts": [
+      "Guides place Status Auto Imports in Bayside; GTADB lists it in Crosstown. The marker uses GTADB's position."
+     ]
+    },
+    {
+     "id": "rwl-benefactor-dubsta--vcia-car-repair",
+     "kind": "alternate",
+     "place": "Outside a car repair shop near the airport",
+     "area": "Vice City",
+     "region": "Vice City",
+     "hint": "Reported outside N-X 94 Vice Car Repair near VCIA.",
+     "conditions": [],
+     "sources": [
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-benefactor-dubsta--rialto-starfish-homes",
+     "kind": "alternate",
+     "place": "High-end homes",
+     "area": "Rialto Islands",
+     "region": null,
+     "hint": "Reported at high-end homes on the Rialto Islands and Starfish Island.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-benefactor-dubsta--vice-beach-promenade",
+     "kind": "alternate",
+     "place": "Beach promenade kerb",
+     "area": "Vice Beach",
+     "region": null,
+     "hint": "Reported at the roadside by the beach; try different times.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-benefactor-dubsta--grassrivers-park",
+     "kind": "alternate",
+     "place": "National park parking lot",
+     "area": "Grassrivers",
+     "region": null,
+     "hint": "Reported south-west of the gas station, sometimes.",
+     "conditions": [],
+     "sources": [
+      "vgc"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-pfister-neon",
+   "name": "Neon",
+   "manufacturer": "Pfister",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-pfister-neon--belville-houses",
+     "kind": "primary",
+     "place": "Outside houses",
+     "area": "Belville",
+     "region": "Leonard County",
+     "hint": "Reported outside Belville houses, including a large lakeside mansion north of town.",
+     "conditions": [],
+     "sources": [
+      "vgc",
+      "gamesgg",
+      "pushsquare",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pfister-neon--peacock-estates",
+     "kind": "alternate",
+     "place": "Mansions",
+     "area": "Peacock Estates",
+     "region": "Vice City",
+     "hint": "Reported at Peacock Estates mansions.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "keengamer",
+      "gtaforever",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pfister-neon--vice-beach-roadside",
+     "kind": "alternate",
+     "place": "Roadside by the beach",
+     "area": "Vice Beach",
+     "region": null,
+     "hint": "Reported by the beach strip.",
+     "conditions": [
+      "Better chance in the evening."
+     ],
+     "sources": [
+      "beebom",
+      "ofzen"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pfister-neon--ocean-view-poolside-bar",
+     "kind": "alternate",
+     "place": "Ocean View Poolside Bar",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Reported as a parked spawn.",
+     "conditions": [],
+     "sources": [
+      "keengamer"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-pfister-neon--capri-driveways",
+     "kind": "alternate",
+     "place": "Residential driveways",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported in Capri suburbs.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-buckingham-jubilee",
+   "name": "Jubilee",
+   "manufacturer": "Buckingham",
+   "group": "free-roam",
+   "spoiler": false,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "beebom",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "niadb",
+    "gamesradar",
+    "grandsix",
+    "gtaforever"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-buckingham-jubilee--status-auto-imports",
+     "kind": "primary",
+     "place": "Status Auto Imports, behind reception",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "Reported behind the reception desk.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -561.9,
+      "y": 1467.3,
+      "precision": "landmark",
+      "landmark": "Status Auto Imports, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L702"
+     },
+     "conflicts": [
+      "Guides place Status Auto Imports in Bayside; GTADB lists it in Crosstown. The marker uses GTADB's position."
+     ]
+    },
+    {
+     "id": "rwl-buckingham-jubilee--capri-mansions",
+     "kind": "alternate",
+     "place": "Mansion driveways",
+     "area": "Capri",
+     "region": null,
+     "hint": "Reported at walled houses and mansions in northern Capri.",
+     "conditions": [],
+     "sources": [
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-buckingham-jubilee--belville-driveways",
+     "kind": "alternate",
+     "place": "Driveways",
+     "area": "Belville",
+     "region": "Leonard County",
+     "hint": "Reported in Belville driveways, including the house with the Jugular garage.",
+     "conditions": [],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "rwl-buckingham-jubilee--rialto-islands-mansion",
+     "kind": "alternate",
+     "place": "Mansion",
+     "area": "Rialto Islands",
+     "region": null,
+     "hint": "Reported at high-end homes; visible without breaking in.",
+     "conditions": [],
+     "sources": [
+      "pushsquare",
+      "beebom",
+      "ofzen",
+      "gtaforever"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-declasse-64-mamba-gt",
+   "name": "'64 Mamba GT",
+   "manufacturer": "Declasse",
+   "group": "final",
+   "spoiler": true,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "grandsix"
+   ],
+   "notes": [
+    "Has an advanced tracker.",
+    "Not on Randy's written board; added by a mission."
+   ],
+   "spawns": [
+    {
+     "id": "rwl-declasse-64-mamba-gt--leaf-links-mansion",
+     "kind": "primary",
+     "place": "Guarded mansion",
+     "area": "Leaf Links",
+     "region": "Vice Beach",
+     "hint": "Find the key on the table behind the sofa in the main house, then take the car from behind the building on the right.",
+     "conditions": [
+      "Added by a later Randy job after several deliveries."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "rwl-truffade-thrax",
+   "name": "Thrax",
+   "manufacturer": "Truffade",
+   "group": "final",
+   "spoiler": true,
+   "sources": [
+    "vgc",
+    "pushsquare",
+    "gamesgg",
+    "keengamer",
+    "ofzen",
+    "grandsix"
+   ],
+   "notes": [],
+   "spawns": [
+    {
+     "id": "rwl-truffade-thrax--dalton-island-club",
+     "kind": "primary",
+     "place": "Dalton Island Club car park",
+     "area": "Dalton Island",
+     "region": null,
+     "hint": "Parked opposite the spa with two guards nearby. Reached by ferry; drive it back onto the ferry to leave.",
+     "conditions": [
+      "Randy's last request, after the other deliveries."
+     ],
+     "sources": [
+      "vgc",
+      "pushsquare",
+      "gamesgg",
+      "keengamer",
+      "ofzen",
+      "grandsix"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  }
+ ]
+}

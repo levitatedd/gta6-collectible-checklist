@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "id": "leonida",
+ "title": "Leonida",
+ "system": "leonida-m",
+ "note": "Game-world metres (GTADB convention): x grows east, y grows north, origin at the GTADB map centre. Zoom level z draws 2^z / 32 pixels per metre, so z5 is 1 px per metre.",
+ "crs": {
+  "a": 0.03125,
+  "b": 512,
+  "c": -0.03125,
+  "d": 512
+ },
+ "bounds": [
+  [
+   -10239,
+   -12031
+  ],
+  [
+   12031,
+   5119
+  ]
+ ],
+ "minZoom": -1,
+ "maxNativeZoom": 5,
+ "maxZoom": 7,
+ "tiles": {
+  "id": "gtadb-day-12a297d7",
+  "path": "tiles/gtadb-day-12a297d7/{z}/{z},{y},{x}.jpg",
+  "tileSize": 256,
+  "zooms": [
+   0,
+   5
+  ],
+  "background": "#2f90b0",
+  "source": "GTADB 'day' tile set, maps/tiles/6/day at github.com/rolux/gtadb.org commit 12a297d7fabe492437eb124c4fb9388a9ca7b432",
+  "license": "CC BY 4.0",
+  "attribution": "Map tiles and landmark positions: GTADB contributors (CC BY 4.0). Map artwork appears to trace the in-game map by Rockstar Games."
+ },
+ "boundsNote": "GTADB day tile coverage at z5 (x tiles 17-83, y tiles 17-103), shrunk by 1 m so Leaflet never asks for a tile outside the set."
+}

@@ -19,14 +19,14 @@ export const ENVIRONMENTS = {
 const VERSION_RE = /^(dev|\d+\.\d+\.\d+(-staging)?)$/;
 const BUILD_RE = /^(dev|[0-9a-f]{7,40})$/;
 
-export function buildInfo({ env = 'dev', version = 'dev', build = 'dev' } = {}) {
+export function buildInfo({ env = 'dev', version = 'dev', build = 'dev', mapTiles = false } = {}) {
   const e = ENVIRONMENTS[env];
   if (!e) throw new Error(`Unknown environment "${env}". Use production, staging or dev.`);
   if (!VERSION_RE.test(version)) throw new Error(`Version "${version}" must look like 0.1.0, 0.1.0-staging or dev.`);
   if (!BUILD_RE.test(build)) throw new Error(`Build "${build}" must be a commit id or dev.`);
   if (env === 'production' && version.endsWith('-staging')) throw new Error('A production build cannot carry a -staging version.');
   if (env === 'staging' && version !== 'dev' && !version.endsWith('-staging')) throw new Error('A staging build needs a -staging version.');
-  return { env, version, build, basePath: e.basePath, storagePrefix: e.storagePrefix };
+  return { env, version, build, basePath: e.basePath, storagePrefix: e.storagePrefix, mapTiles };
 }
 
 function walk(dir) {
@@ -53,7 +53,7 @@ export function findAbsolutePaths(root) {
   const problems = [];
   for (const file of walk(root)) {
     const rel = relative(root, file);
-    if (rel.startsWith('vendor/')) continue;
+    if (rel.startsWith('vendor/') || rel.startsWith('tiles/')) continue;
     if (!['.html', '.css', '.js', '.json', '.webmanifest'].includes(extname(file))) continue;
     const lines = readFileSync(file, 'utf8').split('\n');
     lines.forEach((line, i) => {
@@ -63,12 +63,26 @@ export function findAbsolutePaths(root) {
   return problems;
 }
 
-export function buildSite({ src, out, env, version, build, changelog }) {
-  const info = buildInfo({ env, version, build });
+// tiles: folder holding fetched tile sets (scripts/fetch-map-tiles.mjs). When
+// given, the map's tile set is copied into the site; otherwise the map shows
+// its markers on a plain background and says the base map isn't included.
+export function buildSite({ src, out, env, version, build, changelog, tiles }) {
+  let tileSet = null;
+  if (tiles) {
+    const map = JSON.parse(readFileSync(join(src, 'data', 'maps', 'leonida.json'), 'utf8'));
+    tileSet = { id: map.tiles.id, dir: join(tiles, map.tiles.id) };
+    if (!existsSync(join(tileSet.dir, 'COMPLETE'))) throw new Error(`Tiles ${map.tiles.id} are not in ${tiles}. Run node scripts/fetch-map-tiles.mjs first.`);
+  }
+  const info = buildInfo({ env, version, build, mapTiles: Boolean(tileSet) });
   if (!existsSync(join(src, 'index.html'))) throw new Error(`${src} has no index.html`);
   rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
   cpSync(src, out, { recursive: true });
+  if (tileSet) {
+    cpSync(tileSet.dir, join(out, 'tiles', tileSet.id), { recursive: true, filter: (p) => !p.endsWith('COMPLETE') });
+    // Tile folders are named after their pinned source commit and never change.
+    writeFileSync(join(out, 'tiles', '.htaccess'), '<IfModule mod_headers.c>\n    Header set Cache-Control "public, max-age=31536000, immutable"\n</IfModule>\n');
+  }
 
   writeFileSync(
     join(out, 'js', 'build-info.js'),

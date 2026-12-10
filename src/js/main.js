@@ -10,10 +10,12 @@ import { createHomeView } from './views/home.js';
 import { createChecklistIndex } from './views/checklist.js';
 import { createCollectionView } from './views/collection.js';
 import { renderSettings } from './views/settings.js';
+import { createMapView, mapHref } from './views/map.js';
 
 const TABS = [
   { name: 'home', label: 'Home', icon: 'home' },
   { name: 'checklist', label: 'Checklist', icon: 'list' },
+  { name: 'map', label: 'Map', icon: 'map' },
   { name: 'settings', label: 'Settings', icon: 'settings' },
 ];
 
@@ -41,6 +43,8 @@ function viewFor(route, ctx) {
     case 'checklist':
       if (route.params[0]) return createCollectionView({ ...ctx, collectionId: route.params[0] });
       return createChecklistIndex(ctx);
+    case 'map':
+      return createMapView(ctx);
     case 'settings':
       return { el: renderSettings(ctx), key: 'settings', title: 'Settings' };
     default:
@@ -69,7 +73,7 @@ async function start() {
   if (progress.readOnly) toast('Progress was saved by a newer version of the app. Reload to update before making changes.');
   // Another tab of the same environment changed progress.
   window.addEventListener('storage', (e) => { if (e.key === key('progress')) progress.reload(); });
-  const ctx = { catalog, progress };
+  const ctx = { catalog, progress, mapHref };
 
   let current = null;
   onRoute((route) => {
@@ -83,6 +87,7 @@ async function start() {
       current?.destroy?.();
       current = viewFor(route, ctx) || createChecklistIndex(ctx);
       set(view, current.el);
+      document.body.classList.toggle('is-full-bleed', Boolean(current.fullBleed));
       window.scrollTo(0, 0);
     }
     current.update?.(route);

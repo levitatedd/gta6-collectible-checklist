@@ -15,7 +15,7 @@ An unofficial mobile-first companion app for finding and tracking GTA VI collect
 
 1. Branch from `staging`, never `main`. Use `feature/...`, `improve/...`, `fix/...`, or `chore/...` with issue numbers when practical.
 2. Open PRs into staging. Use user-facing PR titles. PR bodies: `Refs #N. Part of #1.`, **What changed**, **Checks**, **How to test**, and screenshots for UI changes.
-3. Wait for Checks to pass; merge using a merge commit, never squash. Once configured, staging deploys a separate preview; do not overwrite production.
+3. Wait for Checks to pass; merge using a merge commit, never squash. Once configured, staging deploys a preview under /staging/; do not overwrite production.
 4. Release through a staging-to-main PR titled `Release: <what users get>`. Inspect first-parent changes, enumerate included issues and PRs, and identify data/schema migrations. Merge with a merge commit.
 5. Sync main back into staging after release, using a merge commit when necessary.
 - Ask before merging anything Mike did not authorize, releasing to production, or pushing directly to main or staging. Stop at staging when requested.
@@ -79,6 +79,8 @@ An unofficial mobile-first companion app for finding and tracking GTA VI collect
 
 ## DreamHost and initial delivery
 
-- Deploy to DreamHost, not GitHub Pages. Proposed URLs: `gta6.mikethoene.com` and `gta6-test.mikethoene.com` (pending owner confirmation). See #5; consult ThoeneFit's workflow for structure, never reuse its deployment directories or expose secrets. Separate web roots, HTTPS, SSH/SFTP and verified builds. No hosting is provisioned yet.
+- Deploy to DreamHost, not GitHub Pages. URLs: `gta6.mikethoene.com` and `gta6.mikethoene.com/staging/`. See #5; consult ThoeneFit's workflow for structure, never reuse its deployment directories or expose secrets. Production web root and nested staging directory, HTTPS, SSH/SFTP and verified builds. Subdomain provisioning is underway.
 - Randy's car list (#12) is the first collection. Start with the IGN reference linked in the issue; independently verify car names, spawn conditions and locations. One completion state per car, potentially multiple spawn markers. Do not copy guide prose or screenshots without permission.
 - Interactive map (#8) is an initial priority. Prefer Leaflet CRS.Simple, a permitted base map, normalized coordinates and shared checklist progress. Document map calibration and provenance; never fabricate markers or ship unlicensed third-party tiles. Keep the checklist useful while map coverage is incomplete.
+
+Deployment isolation: main publishes to the configured site root; staging publishes only to its staging/ child. Production upload must exclude and preserve staging/ even during cleanup. Build with the appropriate base path (/ or /staging/), use branch-specific version.json checks, and namespace browser storage and any service worker caches/scopes by environment because both URLs share one origin. Never let a production service worker control staging; test this explicitly or defer service workers. Use a dedicated DreamHost site user and repository Actions secrets SFTP_HOST, SFTP_USER, SFTP_PASSWORD, SFTP_PATH and SFTP_KNOWN_HOSTS (verified SSH host key). Do not expose credentials.

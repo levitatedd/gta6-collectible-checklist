@@ -62,6 +62,14 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   check('details list every reported spot', spots >= 2, `${spots}`);
   check('details cite how many guides report a spot', (await page.textContent('.sheet .spawn')).includes('guides'));
   check('details say spots are not yet checked in-game', (await page.textContent('.sheet .spawn')).includes('Not yet checked in-game'));
+  const mapBtn = '.sheet .spawn[data-spawn="rwl-bravado-banshee--sunrise-premium-autos"] a.btn-map';
+  check('a mapped spot has a prominent "Show car" button', ((await page.textContent(mapBtn)) || '').trim() === 'Show car');
+  const btnBox = await page.$eval(mapBtn, (el) => { const r = el.getBoundingClientRect(); return { w: r.width, h: r.height }; });
+  check('"Show car" is a comfortable touch target', btnBox.h >= 44 && btnBox.w >= 88, JSON.stringify(btnBox));
+  check('the map action says the position is approximate', (await page.textContent('.sheet .spawn[data-spawn="rwl-bravado-banshee--sunrise-premium-autos"] .map-action-note')).includes('Approximate'));
+  check('the map action is separate from the verification line', (await page.$('.sheet .spawn-verify a')) === null);
+  check('a spot without a position says so instead of offering the map', (await page.textContent('.sheet .spawn[data-spawn="rwl-bravado-banshee--sweetbay-inn"] [data-map-action="none"]')).includes('No map position yet')
+    && (await page.$('.sheet .spawn[data-spawn="rwl-bravado-banshee--sweetbay-inn"] a.btn-map')) === null);
   check('details link to sources', (await page.$$eval('.sheet .sources a', (e) => e.length)) >= 2);
   check('sheet has no horizontal overflow', await noHorizontalOverflow(page));
   const smallInSheet = await smallTargets(page, '.sheet button, .sheet .btn');

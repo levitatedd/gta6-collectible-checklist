@@ -1,21 +1,20 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { validateCatalog, validateCollection, checkIdRegistry } from '../../src/js/catalog/validate.js';
 import { indexCatalog } from '../../src/js/catalog/load.js';
-import { loadCatalogFiles } from '../../tools/catalog-files.mjs';
+import { loadCatalogFiles, loadIdRegistry } from '../../tools/catalog-files.mjs';
 
-const { index, collections } = loadCatalogFiles();
+const { index, collections, places } = loadCatalogFiles();
 const clone = (x) => JSON.parse(JSON.stringify(x));
 const randy = () => clone(collections['randys-wish-list']);
 
 test('the shipped catalog passes validation', () => {
-  assert.deepEqual(validateCatalog(index, collections), []);
+  assert.deepEqual(validateCatalog(index, collections, places), []);
 });
 
 test('every published ID is still present or retired, and every ID is registered', () => {
-  const registry = JSON.parse(readFileSync(new URL('../../tools/catalog-ids.json', import.meta.url), 'utf8'));
-  const { missing, unregistered } = checkIdRegistry(registry, collections);
+  const registry = loadIdRegistry();
+  const { missing, unregistered } = checkIdRegistry(registry, collections, places);
   assert.deepEqual(missing, [], 'IDs were removed; retire them instead (docs/catalog.md)');
   assert.deepEqual(unregistered, [], 'run node tools/register-ids.mjs');
 });

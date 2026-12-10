@@ -2,8 +2,17 @@
 import { h, set } from '../dom.js';
 import { icon } from './icons.js';
 import { badge } from './components.js';
-import { thumb, itemTitle, guidesBadge, toggleButton } from './item.js';
+import { thumb, itemTitle, guidesBadge, toggleButton, mapAction, acquisitionBlock, availabilityBadges } from './item.js';
 import { prefs } from '../prefs.js';
+import { stagesOf, stageKey, tracksLocations, locationNoun, CHARACTERS } from '../catalog/types.js';
+
+// A small tick for a sub-step (a stage, or one required location). Sub-steps
+// are stored in the same progress record but never count towards completion.
+function stepTick(progress, key, label) {
+  const done = progress.isDone(key);
+  return h('button', { type: 'button', class: 'step-tick', 'aria-pressed': done ? 'true' : 'false', dataset: { step: key }, onclick: () => progress.toggle(key) },
+    h('span', { class: 'toggle-box' }, icon('check', { size: 18 })), h('span', { text: label }));
+}
 
 let current = null;
 
@@ -24,6 +33,7 @@ export function openSheet(item, { progress, onToggle, onClose, mapHref }) {
       h('div', { class: 'sheet-heading' }, ...itemTitle(item, { tag: 'h2' }).map((el) => { if (el?.classList?.contains('item-name')) { el.classList.add('sheet-title'); el.id = 'sheet-title'; } return el; }),
         h('div', { class: 'item-tags' },
           badge(c.groupById.get(item.group)?.label || item.group),
+          item.character ? badge(CHARACTERS[item.character], 'neutral', 'Who can get it') : null,
           progress.isDone(item.id) ? badge(`✓ ${c.completion.label}`, 'good') : badge('Not yet', 'neutral'))),
       h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Close', onclick: () => dlg.close() }, icon('close')));
 
@@ -32,22 +42,32 @@ export function openSheet(item, { progress, onToggle, onClose, mapHref }) {
         h('p', { text: `This ${c.itemNoun.one} is one of the ${c.groupById.get(item.group)?.label.toLowerCase() || 'later entries'} and its name gives away part of the story.` }),
         h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => { prefs.reveal(item.id); render(); onToggle?.(null); } }, icon('eye', { size: 20 }), 'Show this spoiler')));
     } else {
-      const spawns = [...item.spawns].sort((a, b) => (a.kind === 'primary' ? -1 : b.kind === 'primary' ? 1 : b.sources.length - a.sources.length));
-      set(body, 
-        h('h3', { text: spawns.length > 1 ? `Where to look · ${spawns.length} reported spots` : 'Where to look' }),
+      const all = tracksLocations(item);
+      const kindRank = { primary: 0, required: 1, alternate: 2 };
+      const spawns = [...item.spawns].sort((a, b) => kindRank[a.kind] - kindRank[b.kind] || (all ? 0 : b.sources.length - a.sources.length));
+      const noun = locationNoun(c);
+      const stages = stagesOf(item);
+      const ticked = all ? spawns.filter((s) => progress.isDone(s.id)).length : 0;
+      set(body,
+        acquisitionBlock(item),
+        stages.length ? [h('h3', { text: 'Steps' }), h('div', { class: 'steps' }, stages.map((st) => stepTick(progress, stageKey(item.id, st.id), st.label)))] : null,
+        h('h3', { text: all ? `Find all ${spawns.length} ${noun.many} · ${ticked} found` : spawns.length > 1 ? `Where to look · ${spawns.length} reported ${noun.many}` : 'Where to look' }),
         spawns.length ? h('ul', { class: 'spawns' }, spawns.map((s) => h('li', { class: 'spawn', dataset: { spawn: s.id } },
           h('div', { class: 'spawn-head' },
             h('span', { class: 'spawn-place', text: s.place }),
-            s.kind === 'primary' ? badge('Main spot', 'hot') : badge('Alternate'),
+            s.kind === 'primary' ? badge('Main spot', 'hot') : s.kind === 'alternate' ? badge('Alternate') : null,
+            (s.tags || []).map((t) => badge(t[0].toUpperCase() + t.slice(1))),
             guidesBadge(s)),
           h('p', { class: 'spawn-meta', text: [s.area, s.region].filter(Boolean).join(', ') || 'Area unknown' }),
           h('p', { class: 'spawn-hint', text: s.hint }),
+          s.availability ? h('div', { class: 'item-tags' }, availabilityBadges(s.availability)) : null,
           s.conditions.length ? h('ul', { class: 'conditions' }, s.conditions.map((t) => h('li', { text: t }))) : null,
           (s.conflicts || []).map((t) => h('p', { class: 'spawn-meta warn', text: `Conflict: ${t}` })),
-          h('p', { class: 'spawn-meta' },
-            s.verifiedInGame ? 'Checked in-game. ' : 'Not yet checked in-game. ',
-            s.coords ? (mapHref ? h('a', { href: mapHref(s), class: 'inline-link' }, s.coords.precision === 'landmark' ? 'Show landmark on map' : 'Show on map') : 'Map position known.') : 'No map position yet.'),
-          h('p', { class: 'spawn-meta' }, 'Reported by: ', s.sources.map((id) => c.sourceById.get(id)?.publisher || id).join(', '))))) : h('p', { class: 'muted', text: 'No locations known yet.' }),
+          mapAction(s, mapHref),
+          all ? stepTick(progress, s.id, `Found this ${noun.one}`) : null,
+          h('p', { class: 'spawn-meta spawn-verify', text: s.verifiedInGame ? 'Checked in-game.' : 'Not yet checked in-game.' }),
+          h('p', { class: 'spawn-meta' }, 'Reported by: ', s.sources.map((id) => c.sourceById.get(id)?.publisher || id).join(', '))))) : h('p', { class: 'muted', text: `No ${noun.many} known yet.` }),
+        (item.conflicts || []).length ? h('div', { class: 'card conflicts-inline' }, item.conflicts.map((t) => h('p', { class: 'warn', text: `Guides disagree: ${t}` }))) : null,
         item.notes.length ? [h('h3', { text: 'Notes' }), h('ul', { class: 'notes' }, item.notes.map((t) => h('li', { text: t })))] : null,
         h('h3', { text: 'Sources' }),
         h('ul', { class: 'sources' }, item.sources.map((id) => c.sourceById.get(id)).filter(Boolean).map((s) => h('li', {},

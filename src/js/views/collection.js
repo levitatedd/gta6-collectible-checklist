@@ -2,7 +2,8 @@
 import { h, clear, set } from '../dom.js';
 import { icon } from '../ui/icons.js';
 import { pageHeader, bar, chip, emptyState, badge } from '../ui/components.js';
-import { thumb, itemTitle, primarySpawn, toggleButton } from '../ui/item.js';
+import { thumb, itemTitle, primarySpawn, toggleButton, availabilityBadges } from '../ui/item.js';
+import { tracksLocations, locationNoun } from '../catalog/types.js';
 import { openSheet, closeSheet } from '../ui/sheet.js';
 import { filterItems, statusCounts, areasOf } from '../filter.js';
 import { prefs } from '../prefs.js';
@@ -50,7 +51,11 @@ export function createCollectionView({ catalog, progress, collectionId, mapHref 
         h('p', { class: 'summary-big' }, h('span', { class: 'summary-done', 'data-testid': 'done-count', text: String(done) }), h('span', { class: 'summary-of', text: ` / ${all} ${c.completion.label.toLowerCase()}` })),
         h('p', { class: 'summary-left', 'data-testid': 'left-count', text: left ? `${left} to go` : 'All done!' })),
       bar({ done, total: all, label: `${c.title}: ${done} of ${all} ${c.completion.label.toLowerCase()}` }),
-      h('p', { class: 'summary-note' }, c.total.status === 'confirmed' ? `${all} ${c.itemNoun.many} in the game.` : `Out of ${all} ${c.itemNoun.many} reported by guides; not yet confirmed in-game.`));
+      h('p', { class: 'summary-note' }, c.total.status === 'confirmed' ? `${all} ${c.itemNoun.many} in the game.`
+        : c.total.status === 'reported' ? (c.total.count === all ? `Out of ${all} ${c.itemNoun.many} reported by guides; not yet confirmed in-game.` : `Out of ${all} ${c.itemNoun.many} listed here. Guides report ${c.total.count}; not yet confirmed in-game.`)
+          : `Out of ${all} ${c.itemNoun.many} listed so far. The game total is not known yet.`),
+      c.availability ? h('div', { class: 'item-tags' }, availabilityBadges(c.availability)) : null,
+      c.availability?.note ? h('p', { class: 'summary-note', text: c.availability.note }) : null);
   }
 
   function renderControls() {
@@ -70,7 +75,9 @@ export function createCollectionView({ catalog, progress, collectionId, mapHref 
   function row(item) {
     const done = isDone(item.id);
     const p = primarySpawn(item);
-    const extra = item.spawns.length - 1;
+    const all = tracksLocations(item);
+    const extra = all ? 0 : item.spawns.length - 1;
+    const found = all ? item.spawns.filter((s) => progress.isDone(s.id)).length : 0;
     return h('li', { class: ['item', done && 'is-done'], dataset: { item: item.id } },
       h('a', { class: 'item-main', href: href('checklist', c.id, item.id) },
         thumb(item),
@@ -78,7 +85,8 @@ export function createCollectionView({ catalog, progress, collectionId, mapHref 
           ...itemTitle(item),
           p && h('p', { class: 'item-hint', text: [p.place, p.area].filter(Boolean).join(' · ') }),
           h('div', { class: 'item-tags' },
-            extra > 0 && badge(`+${extra} more spot${extra > 1 ? 's' : ''}`),
+            all && badge(`${found} of ${item.spawns.length} ${locationNoun(c).many}`),
+            extra > 0 && badge(`+${extra} more ${extra > 1 ? locationNoun(c).many : locationNoun(c).one}`),
             item.spawns.some((s) => s.coords) && badge('On map', 'good')))),
       toggleButton(item, progress, { onToggle: toggle }));
   }
@@ -105,15 +113,16 @@ export function createCollectionView({ catalog, progress, collectionId, mapHref 
     renderControls();
     if (!ids) { renderList(); return; }
     for (const id of ids) {
-      const old = list.querySelector(`[data-item="${CSS.escape(id)}"]`);
-      const item = catalog.items.get(id);
+      // Sub-step keys ("<item>::<stage>" or a location id) refresh their item's row.
+      const item = catalog.items.get(id) || catalog.items.get(id.split('::')[0]) || catalog.spawns.get(id)?.item;
+      const old = item && list.querySelector(`[data-item="${CSS.escape(item.id)}"]`);
       if (old && item) old.replaceWith(row(item));
     }
   }
   const unsub = [progress.subscribe(onProgress), prefs.subscribe(() => { renderList(); })];
 
   const el = h('div', { class: 'view view-collection' },
-    pageHeader({ title: c.title, kicker: c.category === 'vehicles' ? 'Vehicle collection' : 'Collection', back: { href: href('checklist'), label: 'All collections' } }),
+    pageHeader({ title: c.title, kicker: c.kicker || 'Collection', back: { href: href('checklist'), label: 'All collections' } }),
     summary,
     h('div', { class: 'toolbar' },
       h('div', { class: 'search' }, icon('search', { size: 20 }), search, clearBtn),

@@ -10,13 +10,17 @@ export async function loadCatalog(base = 'data/') {
   };
   const index = await get('catalog.json');
   const collections = {};
-  await Promise.all(index.collections.map(async (e) => { collections[e.id] = await get(e.file); }));
-  const errors = validateCatalog(index, collections);
+  let places = null;
+  await Promise.all([
+    ...index.collections.map(async (e) => { collections[e.id] = await get(e.file); }),
+    index.places && get(index.places).then((p) => { places = p; }),
+  ]);
+  const errors = validateCatalog(index, collections, places);
   if (errors.length) throw new Error(`Catalog failed validation:\n${errors.slice(0, 10).join('\n')}`);
-  return indexCatalog(index, collections);
+  return indexCatalog(index, collections, places);
 }
 
-export function indexCatalog(index, collections) {
+export function indexCatalog(index, collections, placesFile = null) {
   const list = index.collections.map((e) => collections[e.id]);
   const items = new Map();
   const spawns = new Map();
@@ -34,7 +38,20 @@ export function indexCatalog(index, collections) {
   // Retired IDs that point at a replacement, for migrating saved progress.
   const replacements = new Map();
   for (const c of list) for (const r of c.retired || []) if (r.replacedBy) replacements.set(r.id, r.replacedBy);
-  return { collections: list, byId: new Map(list.map((c) => [c.id, c])), items, spawns, replacements };
+  // Non-collectible map places (shops, services). Their sources may be listed
+  // in places.json or in a related collection.
+  const placeSources = new Map([...list.flatMap((c) => c.sources.map((s) => [s.id, s])), ...(placesFile?.sources || []).map((s) => [s.id, s])]);
+  const places = (placesFile?.places || []).map((p) => ({ ...p, sourceList: p.sources.map((id) => placeSources.get(id)).filter(Boolean) }));
+  // Cross-collection goals resolve to the items they cover (deduplicated).
+  const byIdC = new Map(list.map((c) => [c.id, c]));
+  const resolve = (ref) => {
+    if (items.has(ref)) return [items.get(ref)];
+    const [cid, gid] = ref.split('/');
+    const c = byIdC.get(cid);
+    return c ? c.items.filter((it) => !gid || it.group === gid) : [];
+  };
+  const goals = (index.goals || []).map((g) => ({ ...g, items: [...new Set(g.members.flatMap(resolve))] }));
+  return { goals, collections: list, byId: new Map(list.map((c) => [c.id, c])), items, spawns, replacements, places, placeSources: placesFile?.sources || [] };
 }
 
 // Distinct guides reporting a spawn: shown as "Reported by N guides".

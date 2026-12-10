@@ -5,6 +5,8 @@ import { storageAvailable } from '../storage.js';
 import { prefs } from '../prefs.js';
 import { confirmDialog } from '../ui/dialog.js';
 import { toast } from '../ui/toast.js';
+import { progressKeys } from '../catalog/types.js';
+import { renderBackup } from './backup.js';
 
 const ENV_LABEL = { production: 'Production', staging: 'Staging', dev: 'Development' };
 
@@ -38,7 +40,7 @@ function switchRow({ id, title, desc, checked, onChange }) {
 function progressSection({ catalog, progress }) {
   const box = h('div', { class: 'card' });
   const render = () => set(box, ...catalog.collections.map((c) => {
-    const ids = c.items.map((it) => it.id);
+    const ids = progressKeys(c);
     const done = progress.count(c.items);
     return h('div', { class: 'setting' },
       h('div', { class: 'setting-text' }, h('p', { class: 'setting-title', text: c.title }), h('p', { class: 'setting-desc', text: `${done} of ${c.items.length} ${c.completion.label.toLowerCase()}` })),
@@ -75,8 +77,10 @@ export function renderSettings({ catalog, progress } = {}) {
   return h('div', { class: 'view' },
     pageHeader({ title: 'Settings', kicker: 'App' }),
     section('Preferences', h('div', { class: 'card' },
+      catalog?.collections.some((c) => c.availability?.editions?.length) && switchRow({ id: 'hide-editions', title: 'Hide edition-exclusive collections', desc: 'For players without the edition they need. Progress is kept.', checked: prefs.get().hideEditionExclusive, onChange: (v) => prefs.update({ hideEditionExclusive: v }) }),
       switchRow({ id: 'show-spoilers', title: 'Show spoilers', desc: 'Reveal late-game entries everywhere. Off by default.', checked: prefs.get().showSpoilers, onChange: (v) => prefs.update({ showSpoilers: v, revealed: v ? prefs.get().revealed : [] }) }))),
     catalog && section('Progress', progressSection({ catalog, progress })),
+    catalog && (() => { const b = renderBackup({ catalog, progress }); return b && section('Backup and restore', b); })(),
     catalog && section('Sources and credits', credits(catalog)),
     section('About',
       h('div', { class: 'card prose' },

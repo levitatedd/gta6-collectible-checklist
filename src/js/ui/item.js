@@ -4,12 +4,13 @@ import { h } from '../dom.js';
 import { icon } from './icons.js';
 import { badge } from './components.js';
 import { prefs } from '../prefs.js';
+import { itemIcon, subtitleOf, mapActionLabel, precisionNote, ACQUISITION_LABEL } from '../catalog/types.js';
 
 const hash = (s) => [...String(s)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
 
 export function thumb(item) {
-  return h('span', { class: ['item-thumb', `tone-${(hash(item.manufacturer || item.name) % 4) + 1}`], 'aria-hidden': 'true' },
-    icon(item.collection?.category === 'vehicles' ? 'car' : 'target', { size: 28 }));
+  return h('span', { class: ['item-thumb', `tone-${(hash(subtitleOf(item) || item.name) % 4) + 1}`], 'aria-hidden': 'true' },
+    icon(itemIcon(item.collection || {}), { size: 28 }));
 }
 
 export function displayName(item) {
@@ -19,7 +20,7 @@ export function displayName(item) {
 export function itemTitle(item, { tag = 'p' } = {}) {
   const hidden = item.spoiler && !prefs.isRevealed(item.id);
   return [
-    item.manufacturer && !hidden ? h('p', { class: 'item-maker', text: item.manufacturer }) : hidden ? h('p', { class: 'item-maker', text: item.collection.groupById.get(item.group)?.label || 'Spoiler' }) : null,
+    subtitleOf(item) && !hidden ? h('p', { class: 'item-maker', text: subtitleOf(item) }) : hidden ? h('p', { class: 'item-maker', text: item.collection.groupById.get(item.group)?.label || 'Spoiler' }) : null,
     h(tag, { class: ['item-name', hidden && 'is-hidden'] }, hidden ? 'Hidden spoiler' : item.name),
   ];
 }
@@ -45,4 +46,45 @@ export function toggleButton(item, progress, { onToggle, compact = true } = {}) 
     ? [h('span', { class: 'toggle-box' }, icon('check', { size: 22 })), h('span', { class: 'toggle-label', text: done ? c.label : 'To do' })]
     : [icon(done ? 'check' : 'target', { size: 20 }), done ? `${c.label} · tap to undo` : c.action]);
   return btn;
+}
+
+// The map action for one location: a prominent button labelled for the
+// collectible ("Show car", "Show wreck"), with how precise the marker is
+// right beside it. Locations without a position get a plain note instead.
+export function mapAction(spawn, href) {
+  const c = spawn.item.collection;
+  if (!spawn.coords) {
+    return h('p', { class: 'map-action map-action-none', dataset: { mapAction: 'none' } }, icon('pin', { size: 18 }), h('span', { text: 'No map position yet' }));
+  }
+  const approx = spawn.coords.precision !== 'exact';
+  return h('div', { class: 'map-action' },
+    href
+      ? h('a', { class: ['btn', 'btn-map'], href: href(spawn), dataset: { mapAction: spawn.id }, 'aria-label': `${mapActionLabel(c)}: ${spawn.place}, on the map` },
+        icon('map', { size: 20 }), h('span', { text: mapActionLabel(c) }))
+      : null,
+    h('p', { class: ['map-action-note', approx && 'is-approx'] }, approx ? badge('Approximate', 'warn') : badge('Exact', 'good'), h('span', { text: ` ${precisionNote(spawn).replace(/^Approximate: /, '')}` })));
+}
+
+// How an item is obtained, and when: chapter window, missability, editions.
+export function acquisitionBlock(item) {
+  const a = item.acquisition;
+  const av = item.availability;
+  if (!a && !av) return null;
+  return h('div', { class: 'card acquisition' },
+    a && h('p', {}, h('strong', { text: `${ACQUISITION_LABEL[a.method]}: ` }), a.text),
+    a?.requires?.length ? h('ul', { class: 'conditions' }, a.requires.map((t) => h('li', { text: t }))) : null,
+    av && h('div', { class: 'item-tags' }, availabilityBadges(av)),
+    av?.requires?.length ? h('ul', { class: 'conditions' }, av.requires.map((t) => h('li', { text: t }))) : null,
+    av?.note && h('p', { class: 'muted', text: av.note }));
+}
+
+export function availabilityBadges(av) {
+  const chapters = av.fromChapter && av.untilChapter ? (av.fromChapter === av.untilChapter ? `Chapter ${av.fromChapter} only` : `Chapters ${av.fromChapter}–${av.untilChapter}`)
+    : av.fromChapter ? `From chapter ${av.fromChapter}` : av.untilChapter ? `Until chapter ${av.untilChapter}` : null;
+  const miss = { permanent: ['Missable', 'hot'], temporary: ['Temporarily unavailable at times', 'warn'], no: null, unknown: ['Missable? Unknown', 'neutral'] }[av.missable];
+  return [
+    chapters && badge(chapters),
+    miss && badge(miss[0], miss[1]),
+    ...(av.editions || []).map((e) => badge(e, 'warn', `Only in ${e}`)),
+  ].filter(Boolean);
 }

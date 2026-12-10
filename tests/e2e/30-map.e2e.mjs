@@ -34,7 +34,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.goto(`${origin}/#/map?spot=rwl-bravado-banshee--sunrise-premium-autos`);
   await page.waitForSelector('.map-card:not([hidden])');
   check('a spot link focuses the marker and shows its card', (await page.textContent('.map-card')).includes('Banshee') && (await page.textContent('.map-card')).includes('Sunrise Premium Autos'));
-  check('card says the marker is at a landmark', (await page.textContent('.map-card')).includes('At landmark'));
+  check('card says the marker is approximate, at a landmark', (await page.textContent('.map-card .map-action-note')).includes('Approximate') && (await page.textContent('.map-card .map-action-note')).includes('the car is nearby'));
   await shot(page, 'phone-402-map-card');
   await page.click('.map-card .btn-done');
   check('marking delivered on the map updates the marker', (await page.$$eval('.pin-done', (p) => p.length)) >= 1);
@@ -85,11 +85,22 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   // From a car's details in the checklist to the map.
   const p2 = await newPage({ width: 402, hash: '#/checklist/randys-wish-list/rwl-pfister-growler' });
   await p2.waitForSelector('dialog.sheet[open]');
-  await p2.click('.sheet a[href^="#/map?spot="]');
+  await p2.click('.sheet a.btn-map[data-map-action="rwl-pfister-growler--southside-dealership"]');
   await p2.waitForSelector('.map-card:not([hidden])');
-  check('"Show landmark on map" opens the map at that spot', (await p2.textContent('.map-card')).includes('Growler'));
+  check('"Show car" opens the map at that spot', (await p2.textContent('.map-card')).includes('Growler') && (await p2.textContent('.map-card')).includes('Southside'));
+  check('the marker for that spot is the selected one', (await p2.$$eval('.pin-selected', (p) => p.length)) === 1);
   check('no sheet is left open over the map', (await p2.$('dialog.sheet[open]')) === null);
+  check('the map card offers Back to the details', (await p2.$('.map-card [data-map-back]')) !== null);
+  await p2.click('.map-card [data-map-back]');
+  await p2.waitForSelector('dialog.sheet[open]');
+  check('Back returns to the same car\'s details', (await p2.textContent('.sheet-title')).includes('Growler'));
   await p2.context().close();
+
+  // Opening a map link directly (no in-app history) has no Back button.
+  const p3 = await newPage({ width: 402, hash: '#/map?spot=rwl-pfister-growler--southside-dealership' });
+  await p3.waitForSelector('.map-card:not([hidden])');
+  check('a direct map link shows Details instead of Back', (await p3.$('.map-card [data-map-back]')) === null);
+  await p3.context().close();
 
   // Staging builds without tiles say so instead of showing a broken map.
   const st = await newPage({ width: 402, base: '/staging/', hash: '#/map' });

@@ -3,7 +3,7 @@
 import { readJSON, writeJSON } from './storage.js';
 
 const NAME = 'prefs';
-const defaults = () => ({ schema: 1, showSpoilers: false, revealed: [], filters: {}, map: {} });
+const defaults = () => ({ schema: 1, showSpoilers: false, hideEditionExclusive: false, revealed: [], filters: {}, map: {} });
 
 function load() {
   const raw = readJSON(NAME);
@@ -29,5 +29,7 @@ export const prefs = {
   },
   isRevealed: (id) => state.showSpoilers || state.revealed.includes(id),
   reveal(id) { if (!state.revealed.includes(id)) prefs.update({ revealed: [...state.revealed, id] }); },
+  // Collections the player wants to see: edition-exclusive ones can be hidden.
+  visibleCollections: (catalog) => catalog.collections.filter((c) => !(state.hideEditionExclusive && c.availability?.editions?.length)),
   subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
 };

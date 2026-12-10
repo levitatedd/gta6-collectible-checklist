@@ -1,19 +1,31 @@
 #!/usr/bin/env node
-// Adds any new catalog IDs to tools/catalog-ids.json. IDs are never removed:
-// once published, an ID stays in use or is listed under a collection's
-// "retired" entries (with replacedBy when progress should move to another item).
+// Adds any new catalog IDs to tools/catalog-ids/<collection>.json. IDs are
+// never removed: once published, an ID stays in use or is listed under a
+// collection's "retired" entries (with replacedBy when progress should move).
 //   node tools/register-ids.mjs
-import { readFileSync, writeFileSync } from 'node:fs';
-import { loadCatalogFiles } from './catalog-files.mjs';
+import { writeFileSync } from 'node:fs';
+import { loadCatalogFiles, loadIdRegistry, REGISTRY_DIR } from './catalog-files.mjs';
+import { publishedIds } from '../src/js/catalog/validate.js';
 
-const file = new URL('./catalog-ids.json', import.meta.url);
-const registry = JSON.parse(readFileSync(file, 'utf8'));
-const { collections } = loadCatalogFiles();
-const added = [];
+const { files, ids } = loadIdRegistry();
+const known = new Set(ids);
+const { collections, places } = loadCatalogFiles();
+let added = 0;
 for (const c of Object.values(collections)) {
-  for (const id of [c.id, ...c.items.flatMap((it) => [it.id, ...it.spawns.map((s) => s.id)])]) {
-    if (!registry.ids.includes(id)) { registry.ids.push(id); added.push(id); }
+  const file = files[c.id] || { collection: c.id, ids: [] };
+  const fresh = publishedIds(c).filter((id) => !known.has(id));
+  if (!fresh.length && files[c.id]) continue;
+  file.ids.push(...fresh);
+  added += fresh.length;
+  writeFileSync(new URL(`${c.id}.json`, REGISTRY_DIR), `${JSON.stringify(file, null, 1)}\n`);
+}
+if (places) {
+  const file = files.places || { collection: 'places', ids: [] };
+  const fresh = places.places.map((p) => p.id).filter((id) => !known.has(id));
+  if (fresh.length || !files.places) {
+    file.ids.push(...fresh);
+    added += fresh.length;
+    writeFileSync(new URL('places.json', REGISTRY_DIR), `${JSON.stringify(file, null, 1)}\n`);
   }
 }
-writeFileSync(file, `${JSON.stringify(registry, null, 1)}\n`);
-console.log(added.length ? `Registered ${added.length} new IDs.` : 'No new IDs.');
+console.log(added ? `Registered ${added} new IDs.` : 'No new IDs.');

@@ -1,4 +1,8 @@
 // Player progress: one completion state per catalog item, stored locally.
+// Every collection shares this one record under the environment-prefixed key
+// (gta6cc.<env>.progress). Keys are catalog IDs: item IDs for completion,
+// spawn IDs for per-location ticks, and "<item id>::<stage id>" for stages
+// (see docs/collections.md). Only item keys count towards completion.
 //
 // Stored under <env prefix>.progress as
 //   { schema: 1, items: { "<item id>": { done: true, at: "<ISO time>" } }, updatedAt }
@@ -96,6 +100,20 @@ export function createProgress({ replacements = new Map(), storage = { readJSON,
       Object.assign(record.items, entries);
       save();
       emit(Object.keys(entries));
+    },
+    // Backup and restore (#7): the full stored record, and an atomic replace
+    // that saves once and emits a single change event (listeners get null).
+    exportRecord() { return JSON.parse(JSON.stringify({ schema: record.schema, items: record.items, updatedAt: record.updatedAt })); },
+    replaceAll(next) {
+      if (record.readOnly) return false;
+      // Callers validate first; this still refuses anything it can't read
+      // rather than wiping progress.
+      const { record: clean, notes: n } = migrateProgress(next, replacements);
+      if (clean.readOnly || n.includes('malformed') || next == null) return false;
+      record = clean;
+      const ok = save();
+      emit(null);
+      return ok;
     },
     snapshot(ids) { return Object.fromEntries(ids.filter((id) => record.items[id]).map((id) => [id, record.items[id]])); },
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },

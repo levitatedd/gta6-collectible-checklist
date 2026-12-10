@@ -4,6 +4,7 @@ import { icon } from '../ui/icons.js';
 import { section, ring, bar, badge } from '../ui/components.js';
 import { href } from '../router.js';
 import { statusCounts } from '../filter.js';
+import { prefs } from '../prefs.js';
 
 export function collectionCard(c, progress) {
   const { done, all, remaining } = statusCounts(c.items, (id) => progress.isDone(id));
@@ -16,14 +17,29 @@ export function collectionCard(c, progress) {
     icon('chevron'));
 }
 
+// A goal that spans collections, e.g. "Read 30 of the 34 reading items".
+export function goalCard(g, progress) {
+  const done = g.items.filter((it) => progress.isDone(it.id)).length;
+  const target = g.required ?? g.items.length;
+  return h('div', { class: 'collection-card goal-card', dataset: { goal: g.id } },
+    ring({ done: Math.min(done, target), total: target, label: g.title, size: 'sm' }),
+    h('div', { class: 'collection-body' },
+      h('h3', { class: 'collection-title', text: g.title }),
+      h('p', { class: 'collection-meta', text: `${done} of ${target} needed${g.required && g.required < g.items.length ? ` · ${g.items.length} count towards it` : ''}` }),
+      g.note && h('p', { class: 'collection-meta muted', text: g.note }),
+      g.status !== 'confirmed' && badge(g.status === 'reported' ? 'Reported' : 'Unconfirmed', 'warn', 'Not confirmed in-game')));
+}
+
 export function createHomeView({ catalog, progress }) {
   const el = h('div', { class: 'view view-home' });
   const render = () => {
-    const all = catalog.collections.flatMap((c) => c.items);
+    const cols = prefs.visibleCollections(catalog);
+    const all = cols.flatMap((c) => c.items);
     const { done, remaining } = statusCounts(all, (id) => progress.isDone(id));
     const spots = all.reduce((n, it) => n + it.spawns.length, 0);
     const mapped = all.reduce((n, it) => n + it.spawns.filter((s) => s.coords).length, 0);
-    const reportedOnly = catalog.collections.some((c) => c.total.status !== 'confirmed');
+    const reportedOnly = cols.some((c) => c.total.status !== 'confirmed');
+    const goals = (catalog.goals || []).filter((g) => g.items.some((it) => cols.includes(it.collection)));
     set(el, 
       h('section', { class: 'hero', 'aria-labelledby': 'hero-title' },
         h('p', { class: 'kicker', text: 'Leonida field guide' }),
@@ -33,7 +49,8 @@ export function createHomeView({ catalog, progress }) {
           h('div', { class: 'hero-stat-text' },
             h('span', { class: 'hero-stat-big', 'data-testid': 'overall-left', text: remaining ? `${remaining} to go` : 'All done' }),
             h('span', { class: 'muted', text: `${done} of ${all.length} tracked items complete` })))),
-      section('Collections', h('div', { class: 'grid grid-cards' }, catalog.collections.map((c) => collectionCard(c, progress)))),
+      section('Collections', h('div', { class: 'grid grid-cards' }, cols.map((c) => collectionCard(c, progress)))),
+      goals.length ? section('Goals', h('div', { class: 'grid grid-cards' }, goals.map((g) => goalCard(g, progress)))) : null,
       section('At a glance', h('div', { class: 'grid grid-2 grid-stats' },
         stat(remaining, 'Remaining'),
         stat(done, 'Complete'),
@@ -44,6 +61,7 @@ export function createHomeView({ catalog, progress }) {
   };
   const stat = (value, label) => h('div', { class: 'stat' }, h('div', { class: 'stat-value', text: String(value) }), h('div', { class: 'stat-label', text: label }));
   render();
-  const unsub = progress.subscribe(render);
+  const unsubs = [progress.subscribe(render), prefs.subscribe(render)];
+  const unsub = () => unsubs.forEach((u) => u());
   return { el, key: 'home', title: 'Home', destroy: unsub };
 }

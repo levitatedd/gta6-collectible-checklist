@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "randys-wish-list",
- "revision": 2,
+ "revision": 3,
  "updated": "2026-12-10",
  "category": "vehicles",
  "title": "Randy's Wish List",
@@ -11,6 +11,9 @@
   "one": "car",
   "many": "cars"
  },
+ "icon": "car",
+ "kicker": "Vehicle collection",
+ "mapAction": "Show car",
  "completion": {
   "label": "Delivered",
   "action": "Mark delivered",

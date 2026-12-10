@@ -51,6 +51,7 @@ An unofficial mobile-first companion app for finding and tracking GTA VI collect
 ## Collectible data and integrity
 
 - Never invent GTA VI collectible categories, counts, coordinates, unlock conditions, or rewards. Verify against reliable sources and actual gameplay where possible; distinguish confirmed from unverified data.
+- New collections follow `docs/collections.md` (shared fields, progress keys, file ownership); extend the contract there rather than adding collection-specific code.
 - Maintain a versioned data catalog with immutable stable IDs, category, region, name, optional coordinates, hints, spoiler/unlock metadata, and source references. Keep player progress separate from catalog data. Unknown values remain unknown.
 - Validate unique IDs, references, coordinate ranges (once a map coordinate system is defined), and completeness of required fields. Do not silently remove or reuse IDs; provide migrations for catalog changes.
 - Do not scrape or redistribute restricted maps, screenshots or proprietary guide content. Use original or appropriately licensed assets and attribute sources. Do not present this app as official.

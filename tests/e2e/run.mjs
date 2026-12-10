@@ -9,7 +9,7 @@
 // Screenshots go to test-results/. Exit code is non-zero if any check fails.
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, readdirSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { buildSite } from '../../scripts/lib/build.mjs';
@@ -27,7 +27,21 @@ const tiles = join(root, '.cache', 'tiles');
 execFileSync(process.execPath, [join(root, 'scripts', 'fetch-map-tiles.mjs'), '--cache', tiles], { stdio: 'inherit' });
 buildSite({ src: join(root, 'src'), out: join(root, 'dist', 'e2e-production'), env: 'production', version: '0.0.0', build: '0000000', tiles });
 buildSite({ src: join(root, 'src'), out: join(root, 'dist', 'e2e-staging'), env: 'staging', version: '0.0.0-staging', build: '0000000' });
-const server = await startServer({ mounts: { '/': join(root, 'dist', 'e2e-production'), '/staging/': join(root, 'dist', 'e2e-staging') } });
+// A dev build with a test-only collection that uses every optional catalog
+// field (tests/fixtures), served at /fixture/. Never shipped.
+const fixtureOut = join(root, 'dist', 'e2e-fixture');
+buildSite({ src: join(root, 'src'), out: fixtureOut, env: 'dev', version: '0.0.0', build: '0000000' });
+{
+  const fx = (name) => readFileSync(join(root, 'tests', 'fixtures', name), 'utf8');
+  writeFileSync(join(fixtureOut, 'data', 'collections', 'test-contracts.json'), fx('contract-collection.json'));
+  writeFileSync(join(fixtureOut, 'data', 'places.json'), fx('contract-places.json'));
+  const index = JSON.parse(readFileSync(join(fixtureOut, 'data', 'catalog.json'), 'utf8'));
+  index.collections.push({ id: 'test-contracts', file: 'collections/test-contracts.json' });
+  index.places = 'places.json';
+  index.goals = [{ id: 'goal-fixture', title: 'Fixture goal', members: ['test-contracts', 'rwl-bravado-banshee'], required: 2, status: 'reported', note: 'Fixture goal note.', sources: ['test-contracts/fixture'] }];
+  writeFileSync(join(fixtureOut, 'data', 'catalog.json'), JSON.stringify(index));
+}
+const server = await startServer({ mounts: { '/': join(root, 'dist', 'e2e-production'), '/staging/': join(root, 'dist', 'e2e-staging'), '/fixture/': fixtureOut } });
 const origin = `http://127.0.0.1:${server.address().port}`;
 
 let pass = 0;

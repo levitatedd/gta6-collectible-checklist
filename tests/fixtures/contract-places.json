@@ -1,0 +1,7 @@
+{
+ "sources": [],
+ "places": [
+  { "id": "place-fixture-shop", "kind": "service", "name": "Fixture shop", "area": "Fixture Bay", "region": null, "hint": "Sell fixture things here.",
+    "collections": ["test-contracts"], "sources": ["fixture"], "coords": { "system": "leonida-m", "x": 1200, "y": 900, "precision": "landmark", "landmark": "Fixture shop", "source": "fixture" } }
+ ]
+}

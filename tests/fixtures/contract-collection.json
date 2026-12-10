@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "id": "test-contracts",
+ "revision": 1,
+ "updated": "2026-12-10",
+ "category": "test",
+ "title": "Contract test collection",
+ "shortTitle": "Contract test",
+ "description": "Test fixture only. Not game data, never shipped: exercises every optional catalog field.",
+ "itemNoun": { "one": "wreck", "many": "wrecks" },
+ "icon": "dive",
+ "kicker": "Test fixture",
+ "mapAction": "Show wreck",
+ "locationNoun": { "one": "scan", "many": "scans" },
+ "completion": { "label": "Restored", "action": "Mark restored", "undoAction": "Mark not restored" },
+ "total": { "count": 3, "status": "reported", "note": "Fixture." },
+ "availability": { "fromChapter": 2, "untilChapter": null, "missable": "no", "editions": ["Test Edition"], "note": "Fixture edition note.", "sources": ["fixture"] },
+ "stages": [ { "id": "fee-paid", "label": "Fee paid" }, { "id": "collected", "label": "Collected" } ],
+ "groups": [ { "id": "set-a", "label": "Set A" } ],
+ "sources": [ { "id": "fixture", "publisher": "Fixture", "title": "Test fixture source", "url": "https://example.com/fixture", "retrieved": "2026-12-10" } ],
+ "items": [
+  {
+   "id": "tc-all-scans", "name": "All scans item", "subtitle": "Fixture subtitle", "group": "set-a", "spoiler": false,
+   "sources": ["fixture"], "notes": [], "locationRule": "all", "character": "lucia",
+   "acquisition": { "method": "scan", "text": "Scan every wreck site.", "requires": ["Fixture tool"], "sources": ["fixture"] },
+   "availability": { "fromChapter": 3, "untilChapter": 5, "missable": "permanent", "sources": ["fixture"] },
+   "conflicts": ["Fixture conflict."],
+   "spawns": [
+    { "id": "tc-all-scans--reef", "kind": "required", "place": "Fixture reef", "area": "Fixture Bay", "region": null, "hint": "Underwater fixture spot.", "conditions": [], "sources": ["fixture"], "verifiedInGame": false, "tags": ["underwater"],
+      "coords": { "system": "leonida-m", "x": 1000, "y": 1000, "precision": "area", "source": "fixture" } },
+    { "id": "tc-all-scans--pier", "kind": "required", "place": "Fixture pier", "area": "Fixture Bay", "region": null, "hint": "Second fixture spot.", "conditions": [], "sources": ["fixture"], "verifiedInGame": false,
+      "availability": { "fromChapter": 4, "untilChapter": 4, "missable": "temporary", "sources": ["fixture"] }, "coords": null }
+   ]
+  },
+  {
+   "id": "tc-no-marker", "name": "No marker item", "group": "set-a", "spoiler": false, "sources": ["fixture"], "notes": [],
+   "related": ["tc-all-scans", "test-contracts/set-a"],
+   "spawns": [ { "id": "tc-no-marker--somewhere", "kind": "primary", "place": "Somewhere", "area": null, "region": null, "hint": "Area hint only.", "conditions": [], "sources": ["fixture"], "verifiedInGame": false, "coords": null } ]
+  },
+  { "id": "tc-reward", "name": "Reward item", "group": "set-a", "spoiler": false, "sources": ["fixture"], "notes": [], "stages": ["collected"],
+    "acquisition": { "method": "reward", "text": "Given as a fixture reward.", "sources": ["fixture"] }, "spawns": [] }
+ ]
+}

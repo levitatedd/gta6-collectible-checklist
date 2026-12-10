@@ -10,6 +10,8 @@ import { openSheet } from '../ui/sheet.js';
 import { prefs } from '../prefs.js';
 import { BUILD_INFO } from '../build-info.js';
 import { toggleWithUndo } from '../actions.js';
+import { itemIcon, precisionNote } from '../catalog/types.js';
+import { canGoBack } from '../router.js';
 
 let leafletPromise;
 const loadLeaflet = () => (leafletPromise ||= import('../../vendor/leaflet/leaflet-src.esm.js'));
@@ -35,12 +37,21 @@ export function mappedSpawns(catalog) {
   return out;
 }
 
-const mapPrefs = () => ({ hideDone: false, collections: 'all', ...(prefs.get().map || {}) });
+export function mappedPlaces(catalog) {
+  return (catalog.places || []).filter((p) => p.coords?.system === 'leonida-m');
+}
+
+const mapPrefs = () => ({ hideDone: false, collections: 'all', places: true, ...(prefs.get().map || {}) });
 const setMapPrefs = (patch) => prefs.update({ map: { ...mapPrefs(), ...patch } });
 
 export function createMapView({ catalog, progress }) {
-  const all = mappedSpawns(catalog);
-  const totalSpots = catalog.collections.reduce((n, c) => n + c.items.reduce((m, it) => m + it.spawns.length, 0), 0);
+  const allSpawns = mappedSpawns(catalog);
+  const places = mappedPlaces(catalog);
+  const shownCollections = () => prefs.visibleCollections(catalog);
+  const inShown = (s) => shownCollections().includes(s.item.collection);
+  let all = allSpawns.filter(inShown);
+  const totalSpots = () => shownCollections().reduce((n, c) => n + c.items.reduce((m, it) => m + it.spawns.length, 0), 0);
+  let arrivedFromLink = false;
   let state = mapPrefs();
   let map = null;
   let L = null;
@@ -56,41 +67,63 @@ export function createMapView({ catalog, progress }) {
   const listBtn = h('button', { type: 'button', class: 'map-fab', 'aria-expanded': 'false', 'aria-controls': 'map-list', onclick: () => toggleList() }, icon('list', { size: 20 }), h('span', { text: 'List' }));
   const notice = h('div', { class: 'map-notice' });
 
+  const placeVisible = (p) => state.places && (state.collections === 'all' || p.collections.includes(state.collections)) && p.collections.some((id) => shownCollections().some((c) => c.id === id));
   const visible = (s) => {
+    if (!inShown(s)) return false;
     if (state.collections !== 'all' && s.item.collection.id !== state.collections) return false;
     if (state.hideDone && progress.isDone(s.item.id)) return false;
     return true;
   };
 
   function renderFilters() {
+    const cols = shownCollections();
     const doneCount = all.filter((s) => progress.isDone(s.item.id)).length;
+    const hideLabel = cols.length === 1 ? `Hide ${cols[0].completion.label.toLowerCase()}` : 'Hide completed';
     set(filters,
-      chip({ label: 'Hide delivered', pressed: state.hideDone, count: doneCount, onClick: () => { state = { ...state, hideDone: !state.hideDone }; setMapPrefs(state); refresh(); } }),
-      catalog.collections.length > 1 && chip({ label: 'All', pressed: state.collections === 'all', onClick: () => { state = { ...state, collections: 'all' }; setMapPrefs(state); refresh(); } }),
-      ...catalog.collections.map((c) => chip({
+      chip({ label: hideLabel, pressed: state.hideDone, count: doneCount, onClick: () => { state = { ...state, hideDone: !state.hideDone }; setMapPrefs(state); refresh(); } }),
+      places.length ? chip({ label: 'Places', pressed: state.places, count: places.filter(placeVisible).length, onClick: () => { state = { ...state, places: !state.places }; setMapPrefs(state); refresh(); } }) : null,
+      cols.length > 1 && chip({ label: 'All', pressed: state.collections === 'all', onClick: () => { state = { ...state, collections: 'all' }; setMapPrefs(state); refresh(); } }),
+      ...cols.map((c) => chip({
         label: c.shortTitle, pressed: state.collections === 'all' || state.collections === c.id,
         count: all.filter((s) => s.item.collection === c).length,
-        onClick: () => { state = { ...state, collections: state.collections === c.id && catalog.collections.length > 1 ? 'all' : c.id }; setMapPrefs(state); refresh(); },
+        onClick: () => { state = { ...state, collections: state.collections === c.id && cols.length > 1 ? 'all' : c.id }; setMapPrefs(state); refresh(); },
       })));
   }
 
   function markerIcon(s) {
     const done = progress.isDone(s.item.id);
-    const cls = ['pin', s.kind === 'primary' ? 'pin-primary' : 'pin-alt', done && 'pin-done', selected === s.id && 'pin-selected'].filter(Boolean).join(' ');
+    const under = s.tags?.includes('underwater');
+    const cls = ['pin', s.kind === 'alternate' ? 'pin-alt' : 'pin-primary', under && 'pin-underwater', done && 'pin-done', selected === s.id && 'pin-selected'].filter(Boolean).join(' ');
     // divIcon html is a DOM node (no inline styles or innerHTML strings).
-    const node = h('span', { class: cls }, h('span', { class: 'pin-dot' }, icon(done ? 'check' : 'car', { size: 16 })));
+    const node = h('span', { class: cls }, h('span', { class: 'pin-dot' }, icon(done ? 'check' : under ? 'dive' : itemIcon(s.item.collection), { size: 16 })));
     return L.divIcon({ className: 'pin-wrap', html: node, iconSize: [44, 44], iconAnchor: [22, 22] });
   }
 
   function markerLabel(s) {
     const done = progress.isDone(s.item.id);
-    return `${displayName(s.item)}, ${s.place}${s.kind === 'primary' ? '' : ' (alternate spot)'}${done ? `, ${s.item.collection.completion.label.toLowerCase()}` : ''}`;
+    return `${displayName(s.item)}, ${s.place}${s.kind === 'alternate' ? ' (alternate spot)' : ''}${s.tags?.includes('underwater') ? ', underwater' : ''}${done ? `, ${s.item.collection.completion.label.toLowerCase()}` : ''}`;
   }
 
   function refresh() {
     renderFilters();
     if (!map) return;
+    all = allSpawns.filter(inShown);
     let shown = 0;
+    for (const p of places) {
+      const m = markers.get(p.id);
+      if (placeVisible(p)) {
+        m.setIcon(placeIcon(p));
+        const elm = m.getElement();
+        if (elm) { elm.setAttribute('aria-label', `${p.name} (place, not a collectible)`); elm.setAttribute('role', 'button'); elm.dataset.place = p.id; }
+        if (!map.hasLayer(m)) m.addTo(map);
+      } else if (map.hasLayer(m)) {
+        m.remove();
+        if (selected === p.id) closeCard();
+      }
+    }
+    for (const s of allSpawns) {
+      if (!all.includes(s)) { const m = markers.get(s.id); if (map.hasLayer(m)) m.remove(); if (selected === s.id) closeCard(); }
+    }
     for (const s of all) {
       const m = markers.get(s.id);
       if (visible(s)) {
@@ -104,9 +137,9 @@ export function createMapView({ catalog, progress }) {
         if (selected === s.id) closeCard();
       }
     }
-    status.textContent = `${shown} spot${shown === 1 ? '' : 's'} shown · ${all.length} of ${totalSpots} reported spots have a map position`;
+    status.textContent = `${shown} spot${shown === 1 ? '' : 's'} shown · ${all.length} of ${totalSpots()} reported spots have a map position`;
     if (!listPanel.hidden) renderList();
-    if (selected) renderCard(catalog.spawns.get(selected));
+    if (selected) (catalog.spawns.has(selected) ? renderCard(catalog.spawns.get(selected)) : renderPlaceCard(places.find((p) => p.id === selected)));
   }
 
   function select(s, { pan = true } = {}) {
@@ -123,10 +156,40 @@ export function createMapView({ catalog, progress }) {
     map.panTo(map.unproject(pt, map.getZoom()), { animate });
   }
 
+  function selectPlace(p) {
+    if (!p) return;
+    selected = p.id;
+    renderPlaceCard(p);
+    refresh();
+  }
+
   function closeCard() {
     selected = null;
     card.hidden = true;
     if (map) refresh();
+  }
+
+  function placeIcon(p) {
+    const cls = ['pin', 'pin-place', selected === p.id && 'pin-selected'].filter(Boolean).join(' ');
+    return L.divIcon({ className: 'pin-wrap', html: h('span', { class: cls }, h('span', { class: 'pin-dot' }, icon('pin', { size: 16 }))), iconSize: [44, 44], iconAnchor: [22, 22] });
+  }
+
+  const backButton = () => (arrivedFromLink && canGoBack()
+    ? h('button', { type: 'button', class: 'btn btn-ghost', dataset: { mapBack: '' }, onclick: () => history.back() }, icon('back', { size: 20 }), 'Back')
+    : null);
+
+  function renderPlaceCard(p) {
+    if (!p) return;
+    card.hidden = false;
+    set(card,
+      h('div', { class: 'map-card-head' },
+        h('div', { class: 'map-card-title' }, h('p', { class: 'item-maker', text: p.kind === 'service' ? 'Service' : 'Point of interest' }), h('p', { class: 'item-name', text: p.name })),
+        h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Close', onclick: closeCard }, icon('close'))),
+      h('p', { class: 'map-card-place' }, icon('pin', { size: 16 }), h('span', { text: [p.area, p.region].filter(Boolean).join(' · ') || 'Area unknown' })),
+      h('div', { class: 'item-tags' }, badge('Not a collectible'), p.coords.precision !== 'exact' ? badge('Approximate', 'warn', precisionNote({ coords: p.coords })) : null,
+        p.collections.map((id) => catalog.byId.get(id)?.shortTitle).filter(Boolean).map((t) => badge(t))),
+      h('p', { class: 'map-card-hint', text: p.hint }),
+      backButton() && h('div', { class: 'map-card-actions' }, backButton()));
   }
 
   function renderCard(s) {
@@ -139,19 +202,22 @@ export function createMapView({ catalog, progress }) {
         h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Close', onclick: closeCard }, icon('close'))),
       h('p', { class: 'map-card-place' }, icon('pin', { size: 16 }), h('span', { text: [s.place, s.area].filter(Boolean).join(' · ') })),
       h('div', { class: 'item-tags' },
-        s.kind === 'primary' ? badge('Main spot', 'hot') : badge('Alternate'),
+        s.kind === 'primary' ? badge('Main spot', 'hot') : s.kind === 'alternate' ? badge('Alternate') : null,
+        s.tags?.includes('underwater') ? badge('Underwater') : null,
         guidesBadge(s),
-        s.coords.precision === 'landmark' ? badge('At landmark', 'neutral', `Marker is at ${s.coords.landmark}; the car is nearby`) : null,
         it.spawns.length > 1 ? badge(`${it.spawns.length} spots in total`) : null),
+      h('p', { class: ['map-action-note', s.coords.precision !== 'exact' && 'is-approx'], dataset: { precision: s.coords.precision } },
+        s.coords.precision === 'exact' ? badge('Exact', 'good') : badge('Approximate', 'warn'),
+        h('span', { text: ` ${precisionNote(s).replace(/^Approximate: /, '')}` })),
       h('p', { class: 'map-card-hint', text: it.spoiler && !prefs.isRevealed(it.id) ? 'Late-game spoiler. Open details to reveal it.' : s.hint }),
       h('div', { class: 'map-card-actions' },
         toggleButton(it, progress, { compact: false, onToggle: (item) => toggleWithUndo(item, progress) }),
-        h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => openSheet(it, { progress, onToggle: (item) => (item ? toggleWithUndo(item, progress) : refresh()), mapHref: null }) }, 'Details')));
+        backButton() || h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => openSheet(it, { progress, onToggle: (item) => (item ? toggleWithUndo(item, progress) : refresh()), mapHref: null }) }, 'Details')));
   }
 
   function renderList() {
     const rows = all.filter(visible).sort((a, b) => displayName(a.item).localeCompare(displayName(b.item)));
-    const unmapped = catalog.collections.flatMap((c) => c.items).filter((it) => !it.spawns.some((s) => s.coords));
+    const unmapped = shownCollections().flatMap((c) => c.items).filter((it) => !it.spawns.some((s) => s.coords));
     set(listPanel,
       h('h2', { class: 'section-title', text: 'Spots on the map' }),
       rows.length ? h('ul', { class: 'map-list-items' }, rows.map((s) => h('li', {},
@@ -197,19 +263,27 @@ export function createMapView({ catalog, progress }) {
       set(notice, h('p', { text: 'The base map is not included in this build. Markers are shown on a plain background.' }));
     }
     map.fitBounds(bounds, { animate: false });
-    for (const s of all) {
+    for (const s of allSpawns) {
       const m = L.marker([s.coords.y, s.coords.x], { icon: markerIcon(s), keyboard: true, title: '', riseOnHover: true, alt: markerLabel(s) });
       m.on('click', () => select(s, { pan: false }));
       markers.set(s.id, m);
     }
+    for (const p of places) {
+      const m = L.marker([p.coords.y, p.coords.x], { icon: placeIcon(p), keyboard: true, title: '', alt: p.name });
+      m.on('click', () => selectPlace(p));
+      markers.set(p.id, m);
+    }
     map.on('click', () => { if (selected) closeCard(); });
     // Keyboard: Enter or Space on a focused marker opens it.
     canvas.addEventListener('keydown', (e) => {
-      const spot = e.target.closest?.('.leaflet-marker-icon')?.dataset.spot;
-      if (!spot || (e.key !== 'Enter' && e.key !== ' ')) return;
+      const elm = e.target.closest?.('.leaflet-marker-icon');
+      const spot = elm?.dataset.spot;
+      const place = elm?.dataset.place;
+      if ((!spot && !place) || (e.key !== 'Enter' && e.key !== ' ')) return;
       e.preventDefault();
       e.stopPropagation();
-      select(catalog.spawns.get(spot), { pan: true });
+      if (spot) select(catalog.spawns.get(spot), { pan: true });
+      else selectPlace(places.find((p) => p.id === place));
     });
     refresh();
     if (pendingFocus) focusSpot(pendingFocus);
@@ -222,7 +296,7 @@ export function createMapView({ catalog, progress }) {
     if (!s?.coords) return;
     if (!map) { pendingFocus = id; return; }
     pendingFocus = null;
-    if (!visible(s)) { state = { ...state, hideDone: false, collections: 'all' }; setMapPrefs(state); }
+    if (!visible(s) && inShown(s)) { state = { ...state, hideDone: false, collections: 'all' }; setMapPrefs(state); }
     map.setView([s.coords.y, s.coords.x], Math.max(4, map.getZoom()), { animate: false });
     select(s, { pan: false });
     centreAboveCard(s, false);
@@ -242,6 +316,7 @@ export function createMapView({ catalog, progress }) {
     fullBleed: true,
     update(route) {
       const spot = route.query.get('spot');
+      arrivedFromLink = Boolean(spot) && canGoBack();
       if (spot) focusSpot(spot);
       else requestAnimationFrame(() => map?.invalidateSize());
     },

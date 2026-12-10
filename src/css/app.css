@@ -377,6 +377,33 @@ button { cursor: pointer; }
 .spawn-place { font-weight: 750; }
 .spawn-hint { margin: 0; color: var(--text-2); font-size: 14px; }
 .spawn-meta { margin: 6px 0 0; font-size: 12px; color: var(--muted); }
+
+/* Map action (#22): a standalone, thumb-sized button per location, labelled
+   for the collectible, with the marker's precision right beside it. */
+.map-action { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 10px; }
+.btn-map { background: var(--teal); color: #062a27; min-height: 48px; padding: 10px 20px; font-size: 15px; }
+.btn-map:hover { background: #5af0e3; }
+.map-action-note { margin: 0; flex: 1 1 180px; font-size: 12px; color: var(--text-2); line-height: 1.35; }
+.map-action-none { display: flex; align-items: center; gap: 6px; margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+.map-card .map-action-note { margin-top: 8px; }
+
+/* Sub-steps: stages and required locations. Ticks never count as completion. */
+.steps { display: flex; flex-direction: column; gap: 6px; }
+.step-tick {
+  display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 10px 4px 4px; margin-top: 8px; width: 100%;
+  border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text-2); font-weight: 650; text-align: left;
+}
+.steps .step-tick { margin-top: 0; }
+.step-tick .toggle-box { width: 30px; height: 30px; border-radius: 9px; }
+.step-tick .icon-check { opacity: 0; }
+.step-tick[aria-pressed="true"] { color: var(--text); border-color: rgba(47, 230, 214, 0.5); }
+.step-tick[aria-pressed="true"] .toggle-box { background: var(--teal); border-color: var(--teal); color: #062a27; }
+.step-tick[aria-pressed="true"] .icon-check { opacity: 1; }
+.acquisition { padding: 12px 14px; margin-bottom: 12px; }
+.acquisition p { margin: 0 0 6px; }
+.conflicts-inline { padding: 10px 14px; margin-top: 12px; }
+.conflicts-inline p { margin: 0; font-size: 13px; }
+.goal-card { cursor: default; }
 .conditions { margin: 6px 0 0; padding-left: 18px; font-size: 13px; color: var(--text-2); }
 .notes { margin: 0; padding-left: 18px; color: var(--text-2); font-size: 14px; }
 .notes li + li { margin-top: 4px; }
@@ -531,6 +558,8 @@ details > summary::-webkit-details-marker { color: var(--muted); }
 }
 .pin-alt .pin-dot { width: 26px; height: 26px; background: #1a0f2e; color: var(--sun); border-color: var(--sun); }
 .pin-alt .icon { width: 14px; height: 14px; }
+.pin-underwater .pin-dot { background: linear-gradient(180deg, #5fd4ff, #1f6fd1); color: #04142b; }
+.pin-place .pin-dot { width: 28px; height: 28px; border-radius: 9px; background: #f7f1ff; color: #1a0f2e; border-color: var(--violet); }
 .pin-done .pin-dot { background: var(--teal); color: #062a27; border-color: #e6fffc; }
 .pin-selected .pin-dot { transform: scale(1.25); box-shadow: 0 0 0 4px rgba(255, 211, 110, 0.6), 0 4px 14px rgba(0, 0, 0, 0.5); }
 .leaflet-marker-icon:focus-visible { outline: none; }

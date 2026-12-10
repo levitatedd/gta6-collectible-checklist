@@ -60,17 +60,51 @@ function progressSection({ catalog, progress }) {
   return box;
 }
 
-function credits(catalog) {
-  return h('div', { class: 'card prose' },
-    h('p', { text: 'Locations are summarised in our own words from the guides below. Each spot in the app lists the guides that report it. Spots marked "1 guide" have no second source yet, and nothing is marked as checked in-game until someone has checked it.' }),
-    ...catalog.collections.map((c) => h('div', {},
-      h('p', { class: 'setting-title', text: c.title }),
-      h('ul', { class: 'sources' }, c.sources.map((s) => h('li', {},
-        h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, `${s.publisher}: ${s.title}`),
-        s.license ? ` (${s.license})` : '',
-        s.note ? h('span', { class: 'muted', text: ` ${s.note}` }) : null))))),
-    h('p', {}, 'Map data: ', h('a', { href: 'https://map.gtadb.org', target: '_blank', rel: 'noopener noreferrer' }, 'GTADB'), ' landmark positions, ',
-      h('a', { href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener noreferrer' }, 'CC BY 4.0'), '.'));
+const ext = (url, text) => h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, text);
+
+// Guide sources, deduplicated by URL and grouped by the first collection that
+// cites them (#23). Detail sheets no longer repeat them.
+export function sourceGroups(catalog) {
+  const byUrl = new Map();
+  const add = (s, group) => {
+    const e = byUrl.get(s.url);
+    if (e) { if (!e.groups.includes(group)) e.groups.push(group); } else byUrl.set(s.url, { source: s, groups: [group] });
+  };
+  for (const c of catalog.collections) for (const s of c.sources) add(s, c.title);
+  for (const s of catalog.placeSources || []) add(s, 'Map places');
+  const groups = new Map();
+  for (const e of byUrl.values()) {
+    const g = e.groups[0];
+    if (!groups.has(g)) groups.set(g, []);
+    groups.get(g).push(e);
+  }
+  return { count: byUrl.size, groups: [...groups.entries()].map(([title, entries]) => ({ title, entries })) };
+}
+
+// Credits that licences or source owners ask for stay visible, never collapsed.
+function requiredCredits(catalog) {
+  const seen = new Set();
+  const asked = catalog.collections.flatMap((c) => c.sources).concat(catalog.placeSources || [])
+    .filter((s) => (s.credit || s.license) && !seen.has(s.url) && seen.add(s.url));
+  return h('div', { class: 'card prose credits-required', dataset: { testid: 'required-credits' } },
+    h('p', {}, 'Base map: ', ext('https://map.gtadb.org', 'GTADB'), ' tiles and landmark positions, ', ext('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0'), '. Map art © Rockstar Games.'),
+    asked.filter((s) => !s.url.startsWith('https://map.gtadb.org')).map((s) => h('p', {}, `${s.publisher}: `, ext(s.url, s.title), s.license ? ` (${s.license})` : '')));
+}
+
+function sourcesList(catalog) {
+  const { count, groups } = sourceGroups(catalog);
+  return h('details', { class: 'card sources-details', id: 'sources' },
+    h('summary', {}, h('span', { class: 'summary-text' }, h('span', { class: 'summary-label', text: 'Guide sources' }), h('span', { class: 'summary-count', text: `${count} guides and data sets` }))),
+    h('div', { class: 'prose' },
+      h('p', { class: 'muted', text: 'Locations are summarised in our own words from these guides. In the app, each spot shows how many guides report it; "1 guide" means there is no second source yet, and nothing is marked as checked in-game until someone has checked it.' }),
+      groups.map((g) => h('div', { class: 'source-group' },
+        h('h3', { class: 'setting-title', text: g.title }),
+        h('ul', { class: 'sources' }, g.entries.map(({ source: s, groups: also }) => h('li', {},
+          ext(s.url, `${s.publisher}: ${s.title}`),
+          s.license ? h('span', { class: 'muted', text: ` ${s.license}.` }) : null,
+          s.retrieved || s.note ? null : h('span', { class: 'muted', text: ' Not compared yet.' }),
+          s.note ? h('span', { class: 'muted', text: ` ${s.note}` }) : null,
+          also.length > 1 ? h('span', { class: 'muted', text: ` Also used for ${also.slice(1).join(', ')}.` }) : null)))))));
 }
 
 export function renderSettings({ catalog, progress } = {}) {
@@ -81,7 +115,7 @@ export function renderSettings({ catalog, progress } = {}) {
       switchRow({ id: 'show-spoilers', title: 'Show spoilers', desc: 'Reveal late-game entries everywhere. Off by default.', checked: prefs.get().showSpoilers, onChange: (v) => prefs.update({ showSpoilers: v, revealed: v ? prefs.get().revealed : [] }) }))),
     catalog && section('Progress', progressSection({ catalog, progress })),
     catalog && (() => { const b = renderBackup({ catalog, progress }); return b && section('Backup and restore', b); })(),
-    catalog && section('Sources and credits', credits(catalog)),
+    catalog && section('Sources and credits', requiredCredits(catalog), sourcesList(catalog)),
     section('About',
       h('div', { class: 'card prose' },
         h('p', { text: 'An unofficial fan-made companion for tracking GTA VI collectibles. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.' }),
@@ -93,4 +127,19 @@ export function renderSettings({ catalog, progress } = {}) {
         h('dt', { text: 'Version' }), h('dd', { 'data-testid': 'app-version', text: BUILD_INFO.version }),
         h('dt', { text: 'Build' }), h('dd', { text: BUILD_INFO.build }),
         h('dt', { text: 'Environment' }), h('dd', {}, badge(ENV_LABEL[BUILD_INFO.env] || BUILD_INFO.env, BUILD_INFO.env === 'production' ? 'neutral' : 'warn')))));
+}
+
+export function createSettingsView(ctx) {
+  const el = renderSettings(ctx);
+  return {
+    el, key: 'settings', title: 'Settings',
+    update(route) {
+      // #/settings?section=sources opens the sources list (linked from detail sheets).
+      if (route.query.get('section') !== 'sources') return;
+      const d = el.querySelector('#sources');
+      if (!d) return;
+      d.open = true;
+      requestAnimationFrame(() => d.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+    },
+  };
 }

@@ -58,6 +58,7 @@ export function validateCollection(c, { seenIds = new Set() } = {}) {
     if (!isStr(s.publisher) || !isStr(s.title)) err(`.sources.${s.id}`, 'needs publisher and title');
     if (!/^https:\/\/[^\s]+$/.test(s.url || '')) err(`.sources.${s.id}`, 'url must be https');
     if (s.retrieved !== null && !/^\d{4}-\d{2}-\d{2}$/.test(s.retrieved || '')) err(`.sources.${s.id}`, 'retrieved must be YYYY-MM-DD or null');
+    if (s.credit !== undefined && typeof s.credit !== 'boolean') err(`.sources.${s.id}`, 'credit must be true or false');
   }
   if (!sources.size) err('.sources', 'at least one source is required');
   const groups = new Set();

@@ -73,3 +73,14 @@ test('toggle, reset and restore (undo) round-trip', () => {
   assert.equal(storage.data.progress.items.a.done, true);
   assert.deepEqual(seen.slice(0, 3), [['a'], ['b'], ['b']]);
 });
+
+test('catalog revision 2 moves Cypher progress from the mistyped revision 1 ID', async () => {
+  const { loadCatalogFiles } = await import('../../tools/catalog-files.mjs');
+  const { indexCatalog } = await import('../../src/js/catalog/load.js');
+  const { index, collections } = loadCatalogFiles();
+  const cat = indexCatalog(index, collections);
+  const storage = memoryStorage({ progress: { schema: 1, items: { 'rwl-bermacht-cypher': { done: true, at: 't' } } } });
+  const p = createProgress({ storage, replacements: cat.replacements });
+  assert.ok(p.isDone('rwl-ubermacht-cypher'));
+  assert.ok(cat.items.has('rwl-ubermacht-cypher'));
+});

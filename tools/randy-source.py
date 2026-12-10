@@ -21,7 +21,9 @@ def landmark(name):
     return {'system': 'leonida-m', 'x': round(x, 1), 'y': round(y, 1), 'precision': 'landmark',
             'landmark': name, 'source': 'gtadb-landmarks', 'sourceRef': lid}
 
+import unicodedata
 def slug(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9]+', '-', s.lower().replace("'", '')).strip('-')
 
 V, PS, GG, KG, BB, OZ, NIA, GR, GF, G6 = 'vgc', 'pushsquare', 'gamesgg', 'keengamer', 'beebom', 'ofzen', 'niadb', 'gamesradar', 'gtaforever', 'grandsix'
@@ -204,10 +206,15 @@ sources = [
   {'id': GR, 'publisher': 'GamesRadar+', 'title': "GTA 6 Randy's cars", 'url': 'https://www.gamesradar.com/games/grand-theft-auto/gta-6-randy-cars/', 'retrieved': '2026-12-10', 'note': 'Used for list membership only.'},
 ]
 
+# Revision 1 dropped the "U" from Ubermacht in these IDs. Progress moves to the new ID.
+RETIRED = [{'id': 'rwl-bermacht-cypher', 'replacedBy': 'rwl-ubermacht-cypher', 'reason': 'ID typo (missing u) fixed in revision 2'}] + [
+  {'id': f'rwl-bermacht-cypher--{k}', 'replacedBy': None, 'reason': 'ID typo (missing u) fixed in revision 2'}
+  for k in ['southside-dealership', 'shore-drive-hotel', 'cirque-de-cuisine', 'vice-dock-car-meet']]
+
 collection = {
   'schema': 1,
   'id': 'randys-wish-list',
-  'revision': 1,
+  'revision': 2,
   'updated': '2026-12-10',
   'category': 'vehicles',
   'title': "Randy's Wish List",
@@ -229,7 +236,7 @@ collection = {
     {'id': 'final', 'label': 'Final requests', 'description': 'Added near the end of the list. Hidden by default to avoid spoilers.'},
   ],
   'sources': sources,
-  'retired': [],
+  'retired': RETIRED,
   'items': items,
 }
 json.dump(collection, sys.stdout, ensure_ascii=False, indent=1)

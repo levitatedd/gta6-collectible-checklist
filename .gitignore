@@ -3,3 +3,4 @@ dist/
 test-results/
 screenshots-local/
 .DS_Store
+.cache/

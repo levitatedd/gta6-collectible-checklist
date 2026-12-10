@@ -37,6 +37,11 @@ jobs:
         run: |
           node scripts/build.mjs --env production --version 0.0.0 --build 0000000 --out dist/production
           node scripts/build.mjs --env staging --version 0.0.0-staging --build 0000000 --out dist/staging
+      - name: Cache base map tiles
+        uses: actions/cache@v4
+        with:
+          path: .cache/tiles
+          key: map-tiles-${{ hashFiles('src/data/maps/leonida.json') }}
       - name: Browser checks (phone and desktop)
         if: hashFiles('tests/e2e/run.mjs') != ''
         run: |
@@ -146,13 +151,21 @@ jobs:
             && echo "Other environment before: $(cat "$RUNNER_TEMP/other-before.json")" \
             || { echo "The other environment has no version.json yet."; rm -f "$RUNNER_TEMP/other-before.json"; }
 
+      - name: Cache base map tiles
+        if: steps.cfg.outputs.ready == 'true'
+        uses: actions/cache@v4
+        with:
+          path: .cache/tiles
+          key: map-tiles-${{ hashFiles('src/data/maps/leonida.json') }}
+
       - name: Build
         if: steps.cfg.outputs.ready == 'true'
         run: |
+          node scripts/fetch-map-tiles.mjs --cache .cache/tiles
           BUILD="${GITHUB_SHA::12}"
           APP_VERSION="$(.github/scripts/app-version.sh "$GITHUB_REF_NAME")"
           APP_VERSION="$APP_VERSION" node .github/scripts/changelog.mjs "$GITHUB_REF_NAME" > "$RUNNER_TEMP/changelog.json"
-          node scripts/build.mjs --env "$APP_ENV" --version "$APP_VERSION" --build "$BUILD" --changelog "$RUNNER_TEMP/changelog.json" --out dist/site
+          node scripts/build.mjs --env "$APP_ENV" --version "$APP_VERSION" --build "$BUILD" --changelog "$RUNNER_TEMP/changelog.json" --tiles .cache/tiles --out dist/site
           [ ! -e dist/site/staging ] || { echo "::error::The build must not contain a staging/ folder."; exit 1; }
           echo "BUILD=$BUILD" >> "$GITHUB_ENV"
           echo "APP_VERSION=$APP_VERSION" >> "$GITHUB_ENV"
@@ -164,6 +177,9 @@ jobs:
           # New and changed files are uploaded; nothing on the server is deleted.
           # Production also excludes staging/ explicitly, so it can never touch the
           # staging site even if cleanup (--delete) is added later.
+          # Map tiles (thousands of small files in a folder named after their
+          # pinned source commit, so they never change) go up in a second pass
+          # that compares sizes only; the app files are compared by time too.
           if [ "$APP_ENV" = production ]; then
             MKDIR=""; EXCLUDE="--exclude ^staging/ --exclude ^staging\$"
           else
@@ -175,7 +191,9 @@ jobs:
             open --env-password --user '$SFTP_USER' 'sftp://$HOST';
             cd '$ROOT'; $MKDIR
             cd '$TARGET';
-            mirror --reverse --verbose --no-perms --parallel=4 $EXCLUDE dist/site/ .;
+            mirror --reverse --verbose --no-perms --parallel=4 $EXCLUDE --exclude ^tiles/ dist/site/ .;
+            mkdir -p -f tiles;
+            mirror --reverse --no-perms --parallel=8 --ignore-time dist/site/tiles/ tiles/;
           "; then
             echo "::error::Upload to $TARGET failed."
             exit 1
@@ -191,7 +209,8 @@ jobs:
             sleep 6
           done
           $ok || { echo "::error::${URL}version.json does not report build $BUILD for $APP_ENV. Got: $live"; exit 1; }
-          for path in "" "js/main.js" "css/app.css"; do
+          TILE="$(node -e "const m=require('./src/data/maps/leonida.json');console.log(m.tiles.path.replace(/\\{z\\}/g,'0').replace('{y}','1').replace('{x}','1'))")"
+          for path in "" "js/main.js" "css/app.css" "data/catalog.json" "vendor/leaflet/leaflet-src.esm.js" "$TILE"; do
             code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 "${URL}${path}")"
             [ "$code" = 200 ] || { echo "::error::${URL}${path} answered HTTP $code."; exit 1; }
           done

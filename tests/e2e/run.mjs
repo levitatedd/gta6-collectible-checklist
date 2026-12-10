@@ -8,6 +8,7 @@
 //
 // Screenshots go to test-results/. Exit code is non-zero if any check fails.
 import { createRequire } from 'node:module';
+import { execFileSync } from 'node:child_process';
 import { mkdirSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -21,7 +22,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const out = join(root, 'test-results');
 mkdirSync(out, { recursive: true });
 
-buildSite({ src: join(root, 'src'), out: join(root, 'dist', 'e2e-production'), env: 'production', version: '0.0.0', build: '0000000' });
+// The map checks need the real base map tiles (fetched once into .cache/tiles).
+const tiles = join(root, '.cache', 'tiles');
+execFileSync(process.execPath, [join(root, 'scripts', 'fetch-map-tiles.mjs'), '--cache', tiles], { stdio: 'inherit' });
+buildSite({ src: join(root, 'src'), out: join(root, 'dist', 'e2e-production'), env: 'production', version: '0.0.0', build: '0000000', tiles });
 buildSite({ src: join(root, 'src'), out: join(root, 'dist', 'e2e-staging'), env: 'staging', version: '0.0.0-staging', build: '0000000' });
 const server = await startServer({ mounts: { '/': join(root, 'dist', 'e2e-production'), '/staging/': join(root, 'dist', 'e2e-staging') } });
 const origin = `http://127.0.0.1:${server.address().port}`;
@@ -80,7 +84,7 @@ try {
     try {
       await mod.default(ctx);
     } catch (e) {
-      check(`${file} ran to the end`, false, e.message.split('\n')[0]);
+      check(`${file} ran to the end`, false, e.message.split('\n').slice(0, 4).join(' '));
     }
   }
 } finally {

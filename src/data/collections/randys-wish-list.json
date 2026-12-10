@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "randys-wish-list",
- "revision": 1,
+ "revision": 2,
  "updated": "2026-12-10",
  "category": "vehicles",
  "title": "Randy's Wish List",
@@ -142,7 +142,33 @@
    "note": "Used for list membership only."
   }
  ],
- "retired": [],
+ "retired": [
+  {
+   "id": "rwl-bermacht-cypher",
+   "replacedBy": "rwl-ubermacht-cypher",
+   "reason": "ID typo (missing u) fixed in revision 2"
+  },
+  {
+   "id": "rwl-bermacht-cypher--southside-dealership",
+   "replacedBy": null,
+   "reason": "ID typo (missing u) fixed in revision 2"
+  },
+  {
+   "id": "rwl-bermacht-cypher--shore-drive-hotel",
+   "replacedBy": null,
+   "reason": "ID typo (missing u) fixed in revision 2"
+  },
+  {
+   "id": "rwl-bermacht-cypher--cirque-de-cuisine",
+   "replacedBy": null,
+   "reason": "ID typo (missing u) fixed in revision 2"
+  },
+  {
+   "id": "rwl-bermacht-cypher--vice-dock-car-meet",
+   "replacedBy": null,
+   "reason": "ID typo (missing u) fixed in revision 2"
+  }
+ ],
  "items": [
   {
    "id": "rwl-granforma-zorrusso",
@@ -955,7 +981,7 @@
    ]
   },
   {
-   "id": "rwl-bermacht-cypher",
+   "id": "rwl-ubermacht-cypher",
    "name": "Cypher",
    "manufacturer": "Übermacht",
    "group": "free-roam",
@@ -973,7 +999,7 @@
    "notes": [],
    "spawns": [
     {
-     "id": "rwl-bermacht-cypher--southside-dealership",
+     "id": "rwl-ubermacht-cypher--southside-dealership",
      "kind": "primary",
      "place": "Übermacht dealership, El Joven Blvd",
      "area": "Southside",
@@ -1000,7 +1026,7 @@
      }
     },
     {
-     "id": "rwl-bermacht-cypher--shore-drive-hotel",
+     "id": "rwl-ubermacht-cypher--shore-drive-hotel",
      "kind": "alternate",
      "place": "Outside Dominion Hotel, Shore Dr",
      "area": "Ocean Beach",
@@ -1023,7 +1049,7 @@
      }
     },
     {
-     "id": "rwl-bermacht-cypher--cirque-de-cuisine",
+     "id": "rwl-ubermacht-cypher--cirque-de-cuisine",
      "kind": "alternate",
      "place": "Outside Cirque de Cuisine, Shore Dr",
      "area": "Ocean Beach",
@@ -1046,7 +1072,7 @@
      }
     },
     {
-     "id": "rwl-bermacht-cypher--vice-dock-car-meet",
+     "id": "rwl-ubermacht-cypher--vice-dock-car-meet",
      "kind": "alternate",
      "place": "Vice Dock car meet",
      "area": "Downtown",

@@ -19,7 +19,9 @@ npm run lint && npm test && npm run build
 npm run serve   # http://127.0.0.1:8790/
 ```
 
-Deployment and secrets: [docs/deployment.md](docs/deployment.md).
+Deployment and secrets: [docs/deployment.md](docs/deployment.md). Catalog format and sources: [docs/catalog.md](docs/catalog.md). Map, tiles and calibration: [docs/map.md](docs/map.md).
+
+Third-party: Leaflet 1.9.4 (BSD-2-Clause, `src/vendor/leaflet/LICENSE.txt`); GTADB map tiles and landmark positions (CC BY 4.0, https://map.gtadb.org).
 
 - [Project backlog (#1)](https://github.com/levitatedd/gta6-collectible-checklist/issues/1)
 - [Working rules for Claude](CLAUDE.md)

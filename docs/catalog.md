@@ -61,9 +61,10 @@ Never rename, reuse or delete an ID. To drop an entry, remove it and add it to `
 - `precision`: `exact` (the car's parking spot, checked in-game), `landmark` (the named place the guides mention; the car is nearby), `area` (a rough area).
 - Current Randy markers are `landmark` positions from GTADB's CC BY 4.0 landmark data (github.com/rolux/gtadb.org, `map/data/6/landmarks.json`, commit `12a297d7fabe`). They mark the business or building named by the guides, not the exact parking spot.
 
-## Randy's Wish List provenance (revision 1, 10 Dec 2026)
+## Randy's Wish List provenance (revision 2, 10 Dec 2026)
 
 - Generated once from `tools/randy-source.py`, which keeps our per-spot notes with their source IDs. From now on, edit the JSON directly.
 - Sources: VGC, Push Square, games.gg, KeenGamer, Beebom, Of Zen and Computing, GTA Forever, GrandSix (locations), NiaDB and GamesRadar+ (list membership only), and GTADB (landmark positions). The IGN guide Mike supplied blocks automated access and has not been compared yet. It is listed with `retrieved: null`.
 - Counts: most guides list 20 cars plus 2 final requests (22). Exceptions are recorded in the collection's `conflicts`.
 - Credits required: GTADB data (CC BY 4.0) and NiaDB both ask for attribution links. The app shows them under Settings › Sources and credits.
+- Revision 2 fixed the Cypher IDs: revision 1 had `rwl-bermacht-cypher` (the "Ü" was dropped). The old IDs are retired, and saved progress moves to `rwl-ubermacht-cypher` automatically. A unit test covers this migration.

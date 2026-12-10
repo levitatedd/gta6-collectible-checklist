@@ -11,7 +11,15 @@ A mobile-first, unofficial companion for tracking collectibles while playing GTA
 
 ## Development
 
-Proposed architecture: lightweight static web app, local browser storage, DreamHost hosting; no account or backend for the MVP. Implementation and hosting are not set up yet.
+Lightweight static web app (plain ES modules, no framework or bundler), local browser storage, DreamHost hosting; no account or backend.
+
+```sh
+npm ci
+npm run lint && npm test && npm run build
+npm run serve   # http://127.0.0.1:8790/
+```
+
+Deployment and secrets: [docs/deployment.md](docs/deployment.md).
 
 - [Project backlog (#1)](https://github.com/levitatedd/gta6-collectible-checklist/issues/1)
 - [Working rules for Claude](CLAUDE.md)

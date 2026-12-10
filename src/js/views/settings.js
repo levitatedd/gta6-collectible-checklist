@@ -1,7 +1,10 @@
-import { h } from '../dom.js';
+import { h, set, clear } from '../dom.js';
 import { pageHeader, section, badge } from '../ui/components.js';
 import { BUILD_INFO } from '../build-info.js';
 import { storageAvailable } from '../storage.js';
+import { prefs } from '../prefs.js';
+import { confirmDialog } from '../ui/dialog.js';
+import { toast } from '../ui/toast.js';
 
 const ENV_LABEL = { production: 'Production', staging: 'Staging', dev: 'Development' };
 
@@ -10,7 +13,7 @@ function whatsNew() {
   fetch('changelog.json', { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))))
     .then((notes) => {
-      box.replaceChildren();
+      clear(box);
       const releases = [notes.upcoming, ...(notes.releases || [])].filter(Boolean);
       if (!releases.length) { box.append(h('p', { class: 'muted', text: 'No release notes yet.' })); return; }
       for (const r of releases.slice(0, 6)) {
@@ -22,14 +25,59 @@ function whatsNew() {
         ));
       }
     })
-    .catch(() => box.replaceChildren(h('p', { class: 'muted', text: 'What\'s new is not available in this build.' })));
+    .catch(() => set(box, h('p', { class: 'muted', text: 'What\'s new is not available in this build.' })));
   return box;
 }
 
-export function renderSettings({ extraSections = [] } = {}) {
+function switchRow({ id, title, desc, checked, onChange }) {
+  return h('div', { class: 'setting' },
+    h('label', { class: 'setting-text', for: id }, h('p', { class: 'setting-title', text: title }), desc && h('p', { class: 'setting-desc', text: desc })),
+    h('span', { class: 'switch' }, h('input', { type: 'checkbox', role: 'switch', id, checked, onchange: (e) => onChange(e.target.checked) }), h('span', { class: 'switch-track', 'aria-hidden': 'true' })));
+}
+
+function progressSection({ catalog, progress }) {
+  const box = h('div', { class: 'card' });
+  const render = () => set(box, ...catalog.collections.map((c) => {
+    const ids = c.items.map((it) => it.id);
+    const done = progress.count(c.items);
+    return h('div', { class: 'setting' },
+      h('div', { class: 'setting-text' }, h('p', { class: 'setting-title', text: c.title }), h('p', { class: 'setting-desc', text: `${done} of ${c.items.length} ${c.completion.label.toLowerCase()}` })),
+      h('button', {
+        type: 'button', class: 'btn btn-ghost', disabled: !done, dataset: { reset: c.id },
+        onclick: async () => {
+          const ok = await confirmDialog({ title: `Reset ${c.shortTitle}?`, body: `This clears ${done} ${c.completion.label.toLowerCase()} mark${done === 1 ? '' : 's'} on this device. You can undo straight afterwards.`, confirmLabel: 'Reset', danger: true });
+          if (!ok) return;
+          const snap = progress.snapshot(ids);
+          progress.reset(ids);
+          toast(`${c.shortTitle} progress reset`, { actionLabel: 'Undo', onAction: () => progress.restore(snap), timeout: 10000 });
+        },
+      }, 'Reset'));
+  }));
+  render();
+  progress.subscribe(render);
+  return box;
+}
+
+function credits(catalog) {
+  return h('div', { class: 'card prose' },
+    h('p', { text: 'Locations are summarised in our own words from the guides below. Each spot in the app lists the guides that report it. Spots marked "1 guide" have no second source yet, and nothing is marked as checked in-game until someone has checked it.' }),
+    ...catalog.collections.map((c) => h('div', {},
+      h('p', { class: 'setting-title', text: c.title }),
+      h('ul', { class: 'sources' }, c.sources.map((s) => h('li', {},
+        h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, `${s.publisher}: ${s.title}`),
+        s.license ? ` (${s.license})` : '',
+        s.note ? h('span', { class: 'muted', text: ` ${s.note}` }) : null))))),
+    h('p', {}, 'Map data: ', h('a', { href: 'https://map.gtadb.org', target: '_blank', rel: 'noopener noreferrer' }, 'GTADB'), ' landmark positions, ',
+      h('a', { href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener noreferrer' }, 'CC BY 4.0'), '.'));
+}
+
+export function renderSettings({ catalog, progress } = {}) {
   return h('div', { class: 'view' },
     pageHeader({ title: 'Settings', kicker: 'App' }),
-    ...extraSections,
+    section('Preferences', h('div', { class: 'card' },
+      switchRow({ id: 'show-spoilers', title: 'Show spoilers', desc: 'Reveal late-game entries everywhere. Off by default.', checked: prefs.get().showSpoilers, onChange: (v) => prefs.update({ showSpoilers: v, revealed: v ? prefs.get().revealed : [] }) }))),
+    catalog && section('Progress', progressSection({ catalog, progress })),
+    catalog && section('Sources and credits', credits(catalog)),
     section('About',
       h('div', { class: 'card prose' },
         h('p', { text: 'An unofficial fan-made companion for tracking GTA VI collectibles. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.' }),

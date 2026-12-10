@@ -65,6 +65,8 @@ const ctx = {
       const style = getComputedStyle(el);
       if (!r.width || !r.height || style.visibility === 'hidden' || el.closest('[hidden], .leaflet-control-attribution, .skip-link')) return false;
       if (el.matches('input[type="checkbox"]') && el.closest('.switch')) return false;
+      // Links inside a sentence are exempt (WCAG 2.5.8 inline exception).
+      if (el.matches('p a, li > span a')) return false;
       return Math.max(r.width, r.height) < 44 || Math.min(r.width, r.height) < 40;
     }).map((el) => `${el.tagName.toLowerCase()}.${el.className} "${(el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 30)}"`), selector);
   },

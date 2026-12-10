@@ -35,6 +35,12 @@ export function svg(tag, attrs = {}, ...children) {
   return el;
 }
 
+// Like el.replaceChildren(), but skips null/false (so `cond && node` works).
+export function set(el, ...children) {
+  clear(el);
+  return append(el, children);
+}
+
 export function clear(el) {
   while (el.firstChild) el.firstChild.remove();
   return el;

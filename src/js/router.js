@@ -16,7 +16,16 @@ export function go(...parts) {
   location.hash = href(...parts);
 }
 
+let navigations = 0;
+// True once the user has moved within the app, so Back stays inside it.
+export const canGoBack = () => navigations > 0;
+
+export function back(...fallback) {
+  if (canGoBack()) history.back();
+  else location.replace(href(...fallback));
+}
+
 export function onRoute(fn) {
-  window.addEventListener('hashchange', () => fn(parseHash()));
+  window.addEventListener('hashchange', () => { navigations++; fn(parseHash()); });
   fn(parseHash());
 }

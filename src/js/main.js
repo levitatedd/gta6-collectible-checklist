@@ -1,16 +1,20 @@
-import { h, clear } from './dom.js';
+import { h, clear, set } from './dom.js';
 import { icon, brandMark } from './ui/icons.js';
-import { mountToasts } from './ui/toast.js';
+import { mountToasts, toast } from './ui/toast.js';
 import { onRoute, href } from './router.js';
 import { BUILD_INFO } from './build-info.js';
-import { renderHome } from './views/home.js';
-import { renderChecklist } from './views/checklist.js';
+import { key } from './storage.js';
+import { loadCatalog } from './catalog/load.js';
+import { createProgress } from './progress.js';
+import { createHomeView } from './views/home.js';
+import { createChecklistIndex } from './views/checklist.js';
+import { createCollectionView } from './views/collection.js';
 import { renderSettings } from './views/settings.js';
 
 const TABS = [
-  { name: 'home', label: 'Home', icon: 'home', render: renderHome },
-  { name: 'checklist', label: 'Checklist', icon: 'list', render: renderChecklist },
-  { name: 'settings', label: 'Settings', icon: 'settings', render: renderSettings },
+  { name: 'home', label: 'Home', icon: 'home' },
+  { name: 'checklist', label: 'Checklist', icon: 'list' },
+  { name: 'settings', label: 'Settings', icon: 'settings' },
 ];
 
 function shell() {
@@ -32,20 +36,57 @@ function shell() {
   return { view, tabs };
 }
 
-function start() {
+function viewFor(route, ctx) {
+  switch (route.name) {
+    case 'checklist':
+      if (route.params[0]) return createCollectionView({ ...ctx, collectionId: route.params[0] });
+      return createChecklistIndex(ctx);
+    case 'settings':
+      return { el: renderSettings(ctx), key: 'settings', title: 'Settings' };
+    default:
+      return createHomeView(ctx);
+  }
+}
+
+const viewKey = (route) => (route.name === 'checklist' && route.params[0] ? `collection:${route.params[0]}` : TABS.some((t) => t.name === route.name) ? route.name : 'home');
+
+async function start() {
   const { view, tabs } = shell();
+  set(view, h('p', { class: 'loading muted', text: 'Loading collections…' }));
+  let catalog;
+  try {
+    catalog = await loadCatalog();
+  } catch (e) {
+    set(view, h('div', { class: 'view' }, h('div', { class: 'empty' },
+      h('p', { class: 'empty-title', text: 'Could not load the collections' }),
+      h('p', { class: 'empty-body', text: 'Check your connection and reload. Your saved progress is safe.' }),
+      h('button', { type: 'button', class: 'btn btn-primary', onclick: () => location.reload() }, 'Reload'))));
+    console.error(e);
+    return;
+  }
+  const progress = createProgress({ replacements: catalog.replacements });
+  if (progress.notes.includes('malformed')) toast('Saved progress could not be read, so this list starts empty. The unreadable copy was kept.');
+  if (progress.readOnly) toast('Progress was saved by a newer version of the app. Reload to update before making changes.');
+  // Another tab of the same environment changed progress.
+  window.addEventListener('storage', (e) => { if (e.key === key('progress')) progress.reload(); });
+  const ctx = { catalog, progress };
+
   let current = null;
   onRoute((route) => {
-    const tab = TABS.find((t) => t.name === route.name) || TABS[0];
+    const k = viewKey(route);
+    const tabName = k.startsWith('collection:') ? 'checklist' : k;
     for (const a of tabs) {
-      if (a.dataset.tab === tab.name) a.setAttribute('aria-current', 'page');
+      if (a.dataset.tab === tabName) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     }
-    const changedTab = current !== tab.name;
-    current = tab.name;
-    view.replaceChildren(tab.render({ route }));
-    document.title = `${tab.label} · GTA VI Collectibles (unofficial)`;
-    if (changedTab) window.scrollTo(0, 0);
+    if (!current || current.key !== k) {
+      current?.destroy?.();
+      current = viewFor(route, ctx) || createChecklistIndex(ctx);
+      set(view, current.el);
+      window.scrollTo(0, 0);
+    }
+    current.update?.(route);
+    document.title = `${current.title} · GTA VI Collectibles (unofficial)`;
   });
 }
 

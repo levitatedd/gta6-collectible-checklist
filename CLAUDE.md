@@ -1,6 +1,6 @@
 # GTA VI Collectible Checklist: working rules for Claude
 
-An unofficial mobile-first companion app for finding and tracking GTA VI collectibles while playing. Mike is the project owner. Prefer a lightweight static web app with browser-local progress and GitHub Pages hosting. These are proposed architecture choices; hosting, CI and app code are not yet implemented.
+An unofficial mobile-first companion app for finding and tracking GTA VI collectibles while playing. Mike is the project owner. Prefer a lightweight static web app with browser-local progress and DreamHost hosting. These are proposed architecture choices; hosting, CI and app code are not yet implemented.
 
 ## The backlog
 
@@ -76,3 +76,9 @@ An unofficial mobile-first companion app for finding and tracking GTA VI collect
 - Include screenshots for UI changes; 402px phone width is the main target, desktop secondary.
 - Keep progress notes on the relevant issue for multi-session tasks. If interrupted, record what was completed, checks run, remaining work and the next action. Resume from verified state, not assumptions.
 - Avoid unrelated changes, unnecessary complexity and duplicate issues. Report inability to verify honestly.
+
+## DreamHost and initial delivery
+
+- Deploy to DreamHost, not GitHub Pages. Proposed URLs: `gta6.mikethoene.com` and `gta6-test.mikethoene.com` (pending owner confirmation). See #5; consult ThoeneFit's workflow for structure, never reuse its deployment directories or expose secrets. Separate web roots, HTTPS, SSH/SFTP and verified builds. No hosting is provisioned yet.
+- Randy's car list (#12) is the first collection. Start with the IGN reference linked in the issue; independently verify car names, spawn conditions and locations. One completion state per car, potentially multiple spawn markers. Do not copy guide prose or screenshots without permission.
+- Interactive map (#8) is an initial priority. Prefer Leaflet CRS.Simple, a permitted base map, normalized coordinates and shared checklist progress. Document map calibration and provenance; never fabricate markers or ship unlicensed third-party tiles. Keep the checklist useful while map coverage is incomplete.

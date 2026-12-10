@@ -21,6 +21,8 @@ Unofficial fan project; not affiliated with Rockstar Games or Take-Two. Do not a
 
 ## Hosting and initial collection
 
-Proposed DreamHost URLs: `gta6.mikethoene.com` (main), `gta6-test.mikethoene.com` (staging). Provisioning is pending owner confirmation and hosting access. See #5.
+DreamHost URLs: `gta6.mikethoene.com` (main), `gta6.mikethoene.com/staging/` (staging). Subdomain provisioning is underway; deployment credentials and live verification are pending. See #5.
 
 Randy's car list is the first collection (#12). Starting reference: [IGN static car locations](https://www.ign.com/wikis/gta-6/Randy%27s_Car_List_-_Static_Car_Locations). Interactive map (#8) uses Leaflet with a permitted base map and independent marker data.
+
+Deployment isolation: main publishes to the configured site root; staging publishes only to its staging/ child. Production upload must exclude and preserve staging/ even during cleanup. Build with the appropriate base path (/ or /staging/), use branch-specific version.json checks, and namespace browser storage and any service worker caches/scopes by environment because both URLs share one origin. Never let a production service worker control staging; test this explicitly or defer service workers. Use a dedicated DreamHost site user and repository Actions secrets SFTP_HOST, SFTP_USER, SFTP_PASSWORD, SFTP_PATH and SFTP_KNOWN_HOSTS (verified SSH host key). Do not expose credentials.

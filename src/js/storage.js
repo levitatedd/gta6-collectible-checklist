@@ -31,7 +31,7 @@ export const key = (name) => `${BUILD_INFO.storagePrefix}.${name}`;
 
 export function readJSON(name, fallback = null) {
   const k = key(name);
-  let raw = null;
+  let raw;
   try {
     raw = get() ? get().getItem(k) : memory.get(k) ?? null;
   } catch (e) {

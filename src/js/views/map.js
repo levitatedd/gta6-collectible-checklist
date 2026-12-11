@@ -10,7 +10,7 @@ import { openSheet } from '../ui/sheet.js';
 import { prefs } from '../prefs.js';
 import { BUILD_INFO } from '../build-info.js';
 import { toggleWithUndo } from '../actions.js';
-import { itemIcon, precisionNote, locationNoun } from '../catalog/types.js';
+import { itemIcon, precisionNote, locationNoun, isExactPosition } from '../catalog/types.js';
 import { canGoBack } from '../router.js';
 
 let leafletPromise;
@@ -208,7 +208,7 @@ export function createMapView({ catalog, progress }) {
         h('div', { class: 'map-card-title' }, h('p', { class: 'item-maker', text: p.kind === 'service' ? 'Service' : 'Point of interest' }), h('p', { class: 'item-name', text: p.name })),
         h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Close', onclick: closeCard }, icon('close'))),
       h('p', { class: 'map-card-place' }, icon('pin', { size: 16 }), h('span', { text: [p.area, p.region].filter(Boolean).join(' · ') || 'Area unknown' })),
-      h('div', { class: 'item-tags' }, badge('Not a collectible'), p.coords.precision !== 'exact' ? badge('Approximate', 'warn', precisionNote({ coords: p.coords })) : null,
+      h('div', { class: 'item-tags' }, badge('Not a collectible'), !isExactPosition(p.coords) ? badge('Approx. location', 'warn', precisionNote({ coords: p.coords })) : null,
         p.collections.map((id) => catalog.byId.get(id)?.shortTitle).filter(Boolean).map((t) => badge(t))),
       h('p', { class: 'map-card-hint', text: p.hint }),
       backButton() && h('div', { class: 'map-card-actions' }, backButton()));
@@ -228,9 +228,8 @@ export function createMapView({ catalog, progress }) {
         s.tags?.includes('underwater') ? badge('Underwater') : null,
         guidesBadge(s),
         it.spawns.length > 1 ? badge(`${it.spawns.length} ${locationNoun(it.collection).many} in total`) : null),
-      h('p', { class: ['map-action-note', s.coords.precision !== 'exact' && 'is-approx'], dataset: { precision: s.coords.precision } },
-        s.coords.precision === 'exact' ? badge('Exact', 'good') : badge('Approximate', 'warn'),
-        h('span', { text: ` ${precisionNote(s).replace(/^Approximate: /, '')}` })),
+      h('p', { class: ['map-action-note', !isExactPosition(s.coords) && 'is-approx'], dataset: { precision: s.coords.precision } },
+        isExactPosition(s.coords) ? badge('Exact location', 'good', precisionNote(s)) : badge('Approx. location', 'warn', precisionNote(s))),
       h('p', { class: 'map-card-hint', text: prefs.hiddenReason(it) === 'chapter' ? 'From a later chapter. Open details to reveal it.' : prefs.isHidden(it) ? 'Late-game spoiler. Open details to reveal it.' : s.hint }),
       h('div', { class: 'map-card-actions' },
         toggleButton(it, progress, { compact: false, onToggle: (item) => toggleWithUndo(item, progress) }),

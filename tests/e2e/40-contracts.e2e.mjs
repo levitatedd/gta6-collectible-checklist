@@ -15,7 +15,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   check('item-level conflicts are shown', (await sheet()).includes('Guides disagree: Fixture conflict.'));
   check('per-location availability distinguishes temporary windows', (await page.textContent('.sheet .spawn[data-spawn="tc-all-scans--pier"]')).includes('Chapter 4 only')
     && (await page.textContent('.sheet .spawn[data-spawn="tc-all-scans--pier"]')).includes('Temporarily unavailable'));
-  check('the map action uses the collection\'s label', ((await page.textContent('.sheet a.btn-map')) || '').trim() === 'Show wreck');
+  check('an area position gets the standard approximate map label (#65)', ((await page.textContent('.sheet a.btn-map')) || '').trim() === 'Show Approx. Location On Map');
   check('an underwater location is tagged', (await page.textContent('.sheet .spawn[data-spawn="tc-all-scans--reef"]')).includes('Underwater'));
   check('"find all" items count their locations', (await sheet()).includes('Find all 2 scans · 0 found'));
 
@@ -88,7 +88,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   // Map: collection icon, underwater marker, non-collectible place.
   await page.goto(page.url().replace(/#.*/, '#/map?spot=tc-all-scans--reef'));
   await page.waitForSelector('.map-card:not([hidden])');
-  check('map card says an area position is approximate', (await page.textContent('.map-card .map-action-note')).includes('rough area'));
+  check('map card says an area position is approximate', (await page.textContent('.map-card .map-action-note')).includes('Approx. location')
+    && (await page.getAttribute('.map-card .map-action-note .badge', 'title')) === 'Approximate: rough area only');
   check('underwater locations get their own marker style', (await page.$$eval('.pin-underwater', (e) => e.length)) === 1);
   check('places show as their own markers', (await page.$$eval('.pin-place', (e) => e.length)) === 1);
   await page.click('.leaflet-marker-icon[data-place="place-fixture-shop"]');

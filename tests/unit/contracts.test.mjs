@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { validateCatalog, validateCollection, checkIdRegistry, publishedIds } from '../../src/js/catalog/validate.js';
 import { indexCatalog } from '../../src/js/catalog/load.js';
-import { progressKeys, stagesOf, stageKey, mapActionLabel, precisionNote, locationNoun } from '../../src/js/catalog/types.js';
+import { progressKeys, stagesOf, stageKey, mapActionLabel, precisionNote, locationNoun, isExactPosition } from '../../src/js/catalog/types.js';
 import { createProgress } from '../../src/js/progress.js';
 import { loadCatalogFiles } from '../../tools/catalog-files.mjs';
 
@@ -104,16 +104,35 @@ test('indexing resolves goals, places and stage helpers', () => {
   assert.equal(cat.places[0].sourceList[0].publisher, 'Fixture');
   const c = cat.byId.get('test-contracts');
   assert.deepEqual(stagesOf(cat.items.get('tc-reward')).map((s) => s.id), ['collected']);
-  assert.equal(mapActionLabel(c), 'Show wreck');
-  assert.equal(mapActionLabel(cat.byId.get('randys-wish-list')), 'Show car');
   assert.deepEqual(locationNoun(cat.byId.get('randys-wish-list')), { one: 'spot', many: 'spots' });
   assert.deepEqual(progressKeys(c), [
     'tc-all-scans', stageKey('tc-all-scans', 'fee-paid'), stageKey('tc-all-scans', 'collected'), 'tc-all-scans--reef', 'tc-all-scans--pier',
     'tc-no-marker', 'tc-no-marker::fee-paid', 'tc-no-marker::collected',
     'tc-reward', 'tc-reward::collected',
   ]);
-  assert.match(precisionNote(cat.spawns.get('rwl-bravado-banshee--sunrise-premium-autos')), /^Approximate: .*the car is nearby$/);
+  assert.equal(precisionNote(cat.spawns.get('rwl-bravado-banshee--sunrise-premium-autos')), 'Approximate: marked at a nearby landmark');
   assert.equal(precisionNote(cat.spawns.get('tc-all-scans--pier')), 'No map position yet');
+});
+
+// #65: one wording for every collection, from coords.precision alone.
+test('map button wording comes only from coordinate precision', () => {
+  const at = (precision, extra = {}) => ({ coords: { system: 'leonida-m', x: 0, y: 0, precision }, ...extra });
+  assert.equal(mapActionLabel(at('exact')), 'Show Location On Map');
+  assert.equal(mapActionLabel(at('landmark')), 'Show Approx. Location On Map');
+  assert.equal(mapActionLabel(at('area')), 'Show Approx. Location On Map');
+  assert.equal(mapActionLabel(at(undefined)), 'Show Approx. Location On Map', 'unknown precision is treated as approximate');
+  assert.equal(mapActionLabel(at('bogus')), 'Show Approx. Location On Map');
+  assert.equal(mapActionLabel({ coords: null }), null, 'no position, no button');
+  // Not driven by in-game verification or by the collection's old mapAction.
+  assert.equal(mapActionLabel(at('landmark', { verifiedInGame: true })), 'Show Approx. Location On Map');
+  assert.equal(mapActionLabel(at('exact', { verifiedInGame: false, item: { collection: { mapAction: 'Show car', itemNoun: { one: 'car' } } } })), 'Show Location On Map');
+  assert.equal(isExactPosition({ precision: 'exact' }), true);
+  assert.equal(isExactPosition(null), false);
+  const { index, cols, places } = catalogWith();
+  const cat = indexCatalog(index, cols, places);
+  const labels = new Set([...cat.spawns.values()].map(mapActionLabel));
+  for (const l of labels) assert.ok([null, 'Show Location On Map', 'Show Approx. Location On Map'].includes(l), String(l));
+  for (const s of cat.spawns.values()) if (s.coords) assert.equal(mapActionLabel(s) === 'Show Location On Map', s.coords.precision === 'exact', s.id);
 });
 
 const memoryStorage = (initial) => {

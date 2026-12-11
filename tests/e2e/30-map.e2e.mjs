@@ -41,7 +41,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.goto(`${origin}/#/map?spot=rwl-bravado-banshee--sunrise-premium-autos`);
   await page.waitForSelector('.map-card:not([hidden])');
   check('a spot link focuses the marker and shows its card', (await page.textContent('.map-card')).includes('Banshee') && (await page.textContent('.map-card')).includes('Sunrise Premium Autos'));
-  check('card says the marker is approximate, at a landmark', (await page.textContent('.map-card .map-action-note')).includes('Approximate') && (await page.textContent('.map-card .map-action-note')).includes('the car is nearby'));
+  check('card says the marker is approximate, without the landmark sentence', (await page.textContent('.map-card .map-action-note')).trim() === 'Approx. location' && !(await page.textContent('.map-card')).includes('is nearby'));
   await shot(page, 'phone-402-map-card');
   await page.click('.map-card .btn-done');
   check('marking delivered on the map updates the marker', (await page.$$eval('.pin-done', (p) => p.length)) >= 1);
@@ -94,7 +94,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await p2.waitForSelector('dialog.sheet[open]');
   await p2.click('.sheet a.btn-map[data-map-action="rwl-pfister-growler--southside-dealership"]');
   await p2.waitForSelector('.map-card:not([hidden])');
-  check('"Show car" opens the map at that spot', (await p2.textContent('.map-card')).includes('Growler') && (await p2.textContent('.map-card')).includes('Southside'));
+  check('the map button opens the map at that spot', (await p2.textContent('.map-card')).includes('Growler') && (await p2.textContent('.map-card')).includes('Southside'));
   check('the marker for that spot is the selected one', (await p2.$$eval('.pin-selected', (p) => p.length)) === 1);
   check('no sheet is left open over the map', (await p2.$('dialog.sheet[open]')) === null);
   check('the map card offers Back to the details', (await p2.$('.map-card [data-map-back]')) !== null);

@@ -30,7 +30,7 @@ Validation lives in `src/js/catalog/validate.js`. The browser refuses a catalog 
 | `total` | `count` + `status`: `confirmed` (checked in-game), `reported` (guides agree), `unknown` (count must be `null`). The UI never presents a `reported` total as confirmed game completion. |
 | `unlock` | How the collection becomes available (optional). |
 | `groups` | Optional sub-groups (`id`, `label`, `description`). |
-| `sources` | Every source cited anywhere in the file: `id`, `publisher`, `title`, `url` (https), `retrieved` (date or `null` if never retrieved), optional `note`, `license`. |
+| `sources` | Every source cited anywhere in the file: `id`, `publisher`, `title`, `url` (https), `retrieved` (date or `null` if never retrieved), optional `note`, `license`, and `credit: true` when the source asks for a visible credit (it then stays visible in Settings while the full list is collapsed). |
 | `conflicts` | Known disagreements between sources, shown in the app. |
 | `retired` | IDs no longer in use: `{ id, replacedBy, reason }`. `replacedBy` moves saved progress to another item. |
 | `items` | The collectibles. |
@@ -63,7 +63,7 @@ Never rename, reuse or delete an ID. To drop an entry, remove it and add it to `
 - `precision`: `exact` (the car's parking spot, checked in-game), `landmark` (the named place the guides mention; the car is nearby), `area` (a rough area).
 - Current Randy markers are `landmark` positions from GTADB's CC BY 4.0 landmark data (github.com/rolux/gtadb.org, `map/data/6/landmarks.json`, commit `12a297d7fabe`). They mark the business or building named by the guides, not the exact parking spot.
 
-## Randy's Wish List provenance (revision 3, 10 Dec 2026)
+## Randy's Wish List provenance (revision 4, 10 Dec 2026)
 
 - Generated once from `tools/randy-source.py`, which keeps our per-spot notes with their source IDs. From now on, edit the JSON directly.
 - Sources: VGC, Push Square, games.gg, KeenGamer, Beebom, Of Zen and Computing, GTA Forever, GrandSix (locations), NiaDB and GamesRadar+ (list membership only), and GTADB (landmark positions). The IGN guide Mike supplied blocks automated access and has not been compared yet. It is listed with `retrieved: null`.
@@ -71,3 +71,4 @@ Never rename, reuse or delete an ID. To drop an entry, remove it and add it to `
 - Credits required: GTADB data (CC BY 4.0) and NiaDB both ask for attribution links. The app shows them under Settings › Sources and credits.
 - Revision 2 fixed the Cypher IDs: revision 1 had `rwl-bermacht-cypher` (the "Ü" was dropped). The old IDs are retired, and saved progress moves to `rwl-ubermacht-cypher` automatically. A unit test covers this migration.
 - Revision 3 only adds display fields (`icon`, `kicker`, `mapAction`); no data changed.
+- Revision 4 marks NiaDB with `credit: true`, so its credit link stays visible in Settings while the full source list is collapsed.

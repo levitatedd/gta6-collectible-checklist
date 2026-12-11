@@ -105,7 +105,7 @@
    "credit": true
   },
   {
-   "id": "gamesfuze",
+   "id": "gamesfuze-watches",
    "publisher": "GamesFuze",
    "title": "GTA 6: How to Get a Luxury Watch (Locations)",
    "url": "https://gamesfuze.com/locations/gta-6-how-to-get-a-luxury-watch-locations/",
@@ -533,7 +533,7 @@
     "stealthy",
     "thegameswiki",
     "gamertag",
-    "gamesfuze"
+    "gamesfuze-watches"
    ],
    "notes": [],
    "character": "jason",
@@ -545,7 +545,7 @@
      "stealthy",
      "thegameswiki",
      "gamertag",
-     "gamesfuze"
+     "gamesfuze-watches"
     ]
    },
    "spawns": [
@@ -562,7 +562,7 @@
       "stealthy",
       "thegameswiki",
       "gamertag",
-      "gamesfuze"
+      "gamesfuze-watches"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -716,7 +716,7 @@
     "thegameswiki",
     "gamertag",
     "powerpyx",
-    "gamesfuze"
+    "gamesfuze-watches"
    ],
    "notes": [],
    "character": "jason",
@@ -729,7 +729,7 @@
      "thegameswiki",
      "gamertag",
      "powerpyx",
-     "gamesfuze"
+     "gamesfuze-watches"
     ]
    },
    "spawns": [
@@ -747,7 +747,7 @@
       "thegameswiki",
       "gamertag",
       "powerpyx",
-      "gamesfuze"
+      "gamesfuze-watches"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -1109,7 +1109,7 @@
     "gamertag",
     "powerpyx",
     "sortiraparis",
-    "gamesfuze"
+    "gamesfuze-watches"
    ],
    "notes": [],
    "character": "lucia",
@@ -1123,7 +1123,7 @@
      "gamertag",
      "powerpyx",
      "sortiraparis",
-     "gamesfuze"
+     "gamesfuze-watches"
     ]
    },
    "spawns": [
@@ -1142,7 +1142,7 @@
       "gamertag",
       "powerpyx",
       "sortiraparis",
-      "gamesfuze"
+      "gamesfuze-watches"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -1256,7 +1256,7 @@
     "stealthy",
     "thegameswiki",
     "gamertag",
-    "gamesfuze"
+    "gamesfuze-watches"
    ],
    "notes": [],
    "character": null,
@@ -1268,7 +1268,7 @@
      "stealthy",
      "thegameswiki",
      "gamertag",
-     "gamesfuze"
+     "gamesfuze-watches"
     ]
    },
    "conflicts": [
@@ -1327,7 +1327,7 @@
     "stealthy",
     "thegameswiki",
     "gamertag",
-    "gamesfuze"
+    "gamesfuze-watches"
    ],
    "notes": [],
    "character": "jason",
@@ -1339,7 +1339,7 @@
      "stealthy",
      "thegameswiki",
      "gamertag",
-     "gamesfuze"
+     "gamesfuze-watches"
     ]
    },
    "spawns": [
@@ -1356,7 +1356,7 @@
       "stealthy",
       "thegameswiki",
       "gamertag",
-      "gamesfuze"
+      "gamesfuze-watches"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -1431,7 +1431,7 @@
     "niadb-watches",
     "sortiraparis",
     "powerpyx",
-    "gamesfuze"
+    "gamesfuze-watches"
    ],
    "notes": [],
    "character": "jason",
@@ -1446,7 +1446,7 @@
      "niadb-watches",
      "sortiraparis",
      "powerpyx",
-     "gamesfuze"
+     "gamesfuze-watches"
     ]
    },
    "availability": {
@@ -1476,7 +1476,7 @@
       "niadb-watches",
       "sortiraparis",
       "powerpyx",
-      "gamesfuze"
+      "gamesfuze-watches"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -1633,7 +1633,7 @@
     "thegameswiki",
     "gamertag",
     "niadb-watches",
-    "gamesfuze"
+    "gamesfuze-watches"
    ],
    "notes": [],
    "character": "lucia",
@@ -1646,7 +1646,7 @@
      "thegameswiki",
      "gamertag",
      "niadb-watches",
-     "gamesfuze"
+     "gamesfuze-watches"
     ]
    },
    "spawns": [
@@ -1664,7 +1664,7 @@
       "thegameswiki",
       "gamertag",
       "niadb-watches",
-      "gamesfuze"
+      "gamesfuze-watches"
      ],
      "verifiedInGame": false,
      "coords": null

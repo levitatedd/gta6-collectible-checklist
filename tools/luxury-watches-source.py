@@ -67,7 +67,7 @@ watch('bg-ark-royal-ashore-rose-gold-black', 'B&G', 'Ark Royal Ashore (Rose Gold
       conflicts=["Guides give the street as Mamey Cir or Mamey Cr."])
 watch('bg-ark-royal-quantum-titanium-blue', 'B&G', 'Ark Royal Quantum (Titanium & Blue)', 'jason', 'pickup',
       'In a mansion garage.', 'Mansion garage, Delamore Dr', 'Leaf Links', 'Vice Beach',
-      'Mansion near the bridge. Side entrance into the garage; cabinet in the far corner.', ALL5 + ['gamesfuze'])
+      'Mansion near the bridge. Side entrance into the garage; cabinet in the far corner.', ALL5 + ['gamesfuze-watches'])
 watch('crowex-octane-kaleidoscope', 'Crowex', "Octane 'Kaleidoscope' (Gold & Sapphire)", 'jason', 'pickup',
       'On a table in an upstairs bedroom of a waterfront mansion.', 'Mansion, Rialto Cswy', 'Casanova Island', 'Vice Beach',
       'White and green villa on the north side. Upstairs, round table by the balcony.', ALL5 + ['powerpyx'])
@@ -80,7 +80,7 @@ watch('crowex-ambassador-gold-diamond', 'Crowex', 'Ambassador (Gold & Diamond)',
 watch('crowex-submerge-ratface', 'Crowex', "Submerge 'Ratface' (Steel & Black)", 'jason', 'pickup',
       'On the penthouse roof terrace.', 'Luxx Artemis Heights penthouse', 'Ocean Beach', 'Vice Beach',
       'Take the west elevator to the penthouse and go out to the terrace. By the couch and shopping bags.',
-      ALL5 + ['powerpyx', 'gamesfuze'], coords=landmark('L118', 'Luxx Artemis Heights, Ocean Beach, Vice Beach'))
+      ALL5 + ['powerpyx', 'gamesfuze-watches'], coords=landmark('L118', 'Luxx Artemis Heights, Ocean Beach, Vice Beach'))
 watch('novak-laurent-haute-grandeur-platinum-green', 'Novak Laurent', 'Haute Grandeur (Platinum & Lacquered Green)', 'jason', 'pickup',
       'On the roof terrace of a tower.', 'Condatis roof terrace', 'Ocean Beach', 'Vice Beach',
       'South-west side of the roof terrace, on the grey L-shaped couch.', ALL5,
@@ -113,7 +113,7 @@ watch('crowex-ambassador-breakfast', 'Crowex', "Ambassador 'Breakfast' (Platinum
       'In a stairwell safe at a hotel. The code (reported as 955214) is on a note on the roof after a short scripted sequence.',
       'Marbelle Hotel stairwell safe', 'Crosstown', 'Vice City',
       'Enter by the back door and go upstairs. Collect the code from the roof, then open the ground-floor stairwell safe.',
-      ALL5 + ['powerpyx', 'sortiraparis', 'gamesfuze'], coords=landmark('L1690', 'Marbelle Hotel, Crosstown, Vice City'))
+      ALL5 + ['powerpyx', 'sortiraparis', 'gamesfuze-watches'], coords=landmark('L1690', 'Marbelle Hotel, Crosstown, Vice City'))
 watch('novak-laurent-argonaut-rose-gold-blue', 'Novak Laurent', 'Argonaut (Rose Gold & Blue)', 'jason', 'safe',
       'In the back-office safe of an accounting firm.', "Augie's Accounting Solutions", 'Rockridge', 'Vice City',
       'Intimidate the staff and open the cabinet safe in the main office.', ALL5)
@@ -123,7 +123,7 @@ watch('novak-laurent-haute-grandeur-gold-white', 'Novak Laurent', 'Haute Grandeu
 watch('bg-ark-royal-quantum-vr-gamer', 'B&G', 'Ark Royal Quantum (VR gamer’s house)', None, 'safe',
       "In the safe of a house where a resident plays VR. He has to be home; if not, leave and come back.",
       "VR gamer's house", None, None,
-      'Guides disagree on where this house is. Check the spots below.', ALL5 + ['gamesfuze'],
+      'Guides disagree on where this house is. Check the spots below.', ALL5 + ['gamesfuze-watches'],
       conflicts=['Guides disagree on the finish (Titanium & Gray or Red) and on which character wears it.',
                  'Guides disagree on where the house is: Key Lento near the marina, or Reservoir St in Ambrosia.'],
       availability={'fromChapter': None, 'untilChapter': None, 'missable': 'unknown',
@@ -133,7 +133,7 @@ watch('bg-ark-royal-quantum-vr-gamer', 'B&G', 'Ark Royal Quantum (VR gamer’s h
 OP = 'Clear the {gang} operation here and take the watch as a Key Valuable.'
 watch('bg-ark-royal-quantum-titanium-black', 'B&G', 'Ark Royal Quantum (Titanium & Black)', 'jason', 'operation',
       OP.format(gang='La Polilla Negra'), 'Watson Bay Safehouse', 'Watson Bay', None,
-      'Second floor, on the desk with the security monitors.', ALL5 + ['gamesfuze'])
+      'Second floor, on the desk with the security monitors.', ALL5 + ['gamesfuze-watches'])
 watch('crowex-octane-elite-bobby-ambrose', 'Crowex', "Octane 'Elite' 'Bobby Ambrose' (Gold & Green)", None, 'operation',
       OP.format(gang='La Polilla Negra'), 'Palmer Fishing warehouse', 'Bobcat Key', None,
       'North building, upstairs office, on the table in the middle of the room.', ALL5 + ['sortiraparis', 'powerpyx'],
@@ -141,7 +141,7 @@ watch('crowex-octane-elite-bobby-ambrose', 'Crowex', "Octane 'Elite' 'Bobby Ambr
                  "One guide also lists it as a reward from a story mission."])
 watch('crowex-octane-orca', 'Crowex', "Octane 'Orca' (Steel & Black)", 'jason', 'operation',
       OP.format(gang='Kolt & Associates'), 'Kingpin Bowling back room', 'Port Gellhorn', None,
-      'South-side office of the bowling alley, on a small side table.', ALL5 + ['niadb-watches', 'sortiraparis', 'powerpyx', 'gamesfuze'],
+      'South-side office of the bowling alley, on a small side table.', ALL5 + ['niadb-watches', 'sortiraparis', 'powerpyx', 'gamesfuze-watches'],
       availability={'fromChapter': 2, 'untilChapter': None, 'missable': 'no',
                     'note': 'Reported: if you leave the watch behind, the bowling alley stays available as an operation.',
                     'sources': ['thegameswiki', 'gamertag']})
@@ -157,7 +157,7 @@ watch('crowex-octane-midas', 'Crowex', "Octane 'Midas' (Gold & Diamond)", 'lucia
       'Garage office desk. Enter by the west garage or the south-east ladder to the roof.', ALL5 + ['powerpyx'])
 watch('novak-laurent-argonaut-platinum-diamond', 'Novak Laurent', 'Argonaut (Platinum & Diamond)', 'lucia', 'operation',
       OP.format(gang='PTT Youngin$'), 'Kamar Devon Community Center', 'Southside', 'Vice City',
-      'Past the entrance, on the table with the TV and games console.', ALL5 + ['niadb-watches', 'gamesfuze'])
+      'Past the entrance, on the table with the TV and games console.', ALL5 + ['niadb-watches', 'gamesfuze-watches'])
 watch('bg-ark-royal-ashore-rose-gold-blue', 'B&G', 'Ark Royal Ashore (Rose Gold & Blue)', 'jason', 'operation',
       OP.format(gang='PTT Youngin$'), 'Trap house by Xero Car Wash', 'Southside', 'Vice City',
       'On the kitchen counter.', ALL5)
@@ -239,7 +239,7 @@ collection = {
           note='Work in progress (29 of 34) when retrieved; gives counties only.'),
         S('niadb-watches', 'NiaDB', 'GTA 6 watches', 'https://meowdb.com/gta6/watches',
           note='Used for list membership only. NiaDB asks for a credit link when its data is used.', credit=True),
-        S('gamesfuze', 'GamesFuze', 'GTA 6: How to Get a Luxury Watch (Locations)', 'https://gamesfuze.com/locations/gta-6-how-to-get-a-luxury-watch-locations/'),
+        S('gamesfuze-watches', 'GamesFuze', 'GTA 6: How to Get a Luxury Watch (Locations)', 'https://gamesfuze.com/locations/gta-6-how-to-get-a-luxury-watch-locations/'),
         S('sortiraparis', 'Sortiraparis', 'Luxury Watches in GTA 6: where to find them', 'https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/359164-luxury-watches-in-gta-6-where-to-find-them-and-the-first-locations'),
         S('gtadb-landmarks', 'GTADB', 'GTA VI Landmarks Data (CC BY 4.0)', 'https://map.gtadb.org', license='CC BY 4.0',
           licenseUrl='https://creativecommons.org/licenses/by/4.0/',

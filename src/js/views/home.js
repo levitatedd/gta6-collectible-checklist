@@ -19,13 +19,17 @@ export function collectionCard(c, progress) {
 
 // A goal that spans collections, e.g. "Read 30 of the 34 reading items".
 export function goalCard(g, progress) {
-  const done = g.items.filter((it) => progress.isDone(it.id)).length;
-  const target = g.required ?? g.items.length;
+  const isGroups = g.unit === 'groups';
+  const units = isGroups ? g.groups : g.items;
+  const unitDone = (u) => (isGroups ? u.items.length > 0 && u.items.every((it) => progress.isDone(it.id)) : progress.isDone(u.id));
+  const done = units.filter(unitDone).length;
+  const target = g.required ?? units.length;
+  const noun = isGroups ? 'sets' : 'items';
   return h('div', { class: 'collection-card goal-card', dataset: { goal: g.id } },
     ring({ done: Math.min(done, target), total: target, label: g.title, size: 'sm' }),
     h('div', { class: 'collection-body' },
       h('h3', { class: 'collection-title', text: g.title }),
-      h('p', { class: 'collection-meta', text: `${done} of ${target} needed${g.required && g.required < g.items.length ? ` · ${g.items.length} count towards it` : ''}` }),
+      h('p', { class: 'collection-meta', text: `${done} of ${target} ${isGroups ? 'sets ' : ''}needed${g.required && g.required < units.length ? ` · ${units.length} ${noun} count towards it` : ''}` }),
       g.note && h('p', { class: 'collection-meta muted', text: g.note }),
       g.status !== 'confirmed' && badge(g.status === 'reported' ? 'Reported' : 'Unconfirmed', 'warn', 'Not confirmed in-game')));
 }
@@ -42,6 +46,7 @@ export function createHomeView({ catalog, progress }) {
     const goals = (catalog.goals || []).filter((g) => g.items.some((it) => cols.includes(it.collection)));
     set(el, 
       h('section', { class: 'hero', 'aria-labelledby': 'hero-title' },
+        h('img', { class: 'hero-logo', src: 'img/brand/logo-full-1024.webp', srcset: 'img/brand/logo-full-640.webp 640w, img/brand/logo-full-1024.webp 1024w, img/brand/logo-full-1536.webp 1536w', sizes: '(min-width: 760px) 380px, 80vw', width: '1536', height: '1024', alt: 'atlasVI: Explore. Collect. Complete.', decoding: 'async' }),
         h('p', { class: 'kicker', text: 'Leonida field guide' }),
         h('h1', { id: 'hero-title', class: 'hero-title' }, 'Track every ', h('span', { class: 'grad-text', text: 'collectible' })),
         h('div', { class: 'hero-stats' },

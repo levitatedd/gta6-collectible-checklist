@@ -3,7 +3,7 @@
 import { readJSON, writeJSON } from './storage.js';
 
 const NAME = 'prefs';
-const defaults = () => ({ schema: 1, showSpoilers: false, hideEditionExclusive: false, chapter: null, hideLaterChapters: true, revealed: [], filters: {}, map: {} });
+const defaults = () => ({ schema: 1, showSpoilers: false, hideEditionExclusive: false, chapter: null, hideLaterChapters: true, revealed: [], filters: {}, map: {}, lastCollection: null });
 
 function load() {
   const raw = readJSON(NAME);

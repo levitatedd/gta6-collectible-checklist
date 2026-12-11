@@ -339,6 +339,8 @@ export function createMapView({ catalog, progress }) {
     fullBleed: true,
     update(route) {
       const spot = route.query.get('spot');
+      // #/map?show=remaining (Home's "Explore Leonida", #58): uncollected spots in every visible collection.
+      if (route.query.get('show') === 'remaining') { state = { ...state, hideDone: true, collections: 'all' }; setMapPrefs(state); refresh(); }
       arrivedFromLink = Boolean(spot) && canGoBack();
       if (spot) focusSpot(spot);
       else requestAnimationFrame(() => map?.invalidateSize());

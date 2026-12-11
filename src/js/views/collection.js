@@ -19,6 +19,8 @@ const STATUS = [
 export function createCollectionView({ catalog, progress, collectionId, mapHref }) {
   const c = catalog.byId.get(collectionId);
   if (!c) return null;
+  // Home's "Continue collecting" (#58) returns to the last collection opened.
+  if (prefs.get().lastCollection !== c.id) prefs.update({ lastCollection: c.id });
   let f = prefs.filters(c.id);
   const isDone = (id) => progress.isDone(id);
   const toggle = (item) => toggleWithUndo(item, progress);

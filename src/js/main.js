@@ -9,7 +9,7 @@ import { createProgress } from './progress.js';
 import { createHomeView } from './views/home.js';
 import { createChecklistIndex } from './views/checklist.js';
 import { createCollectionView } from './views/collection.js';
-import { renderSettings } from './views/settings.js';
+import { createSettingsView } from './views/settings.js';
 import { createMapView, mapHref } from './views/map.js';
 
 const TABS = [
@@ -48,7 +48,7 @@ function viewFor(route, ctx) {
     case 'map':
       return createMapView(ctx);
     case 'settings':
-      return { el: renderSettings(ctx), key: 'settings', title: 'Settings' };
+      return createSettingsView(ctx);
     default:
       return createHomeView(ctx);
   }

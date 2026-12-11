@@ -27,12 +27,12 @@ SOURCES = [
     {'id': 'rockstar-editions', 'publisher': 'Rockstar Games Support', 'title': 'Grand Theft Auto VI Platforms, Editions, and Versions',
      'url': 'https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/', 'retrieved': RD,
      'note': 'Official. Lists the Classic Car Collection and the \'67 Vapid Dominator Buggy as Ultimate Edition content. Does not name Wyman.'},
-    {'id': 'pushsquare', 'publisher': 'Push Square', 'title': "GTA 6: Wyman's classic car locations",
+    {'id': 'pushsquare-wyman', 'publisher': 'Push Square', 'title': "GTA 6: Wyman's classic car locations",
      'url': 'https://pushsquare.com/guides/gta-6-wymans-classic-car-locations', 'retrieved': RD},
-    {'id': 'vgc', 'publisher': 'VGC', 'title': 'GTA 6: Full Find Cars for Wyman mission walkthrough',
+    {'id': 'vgc-wyman', 'publisher': 'VGC', 'title': 'GTA 6: Full Find Cars for Wyman mission walkthrough',
      'url': 'https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/', 'retrieved': RD,
      'note': 'Does not mention the edition restriction.'},
-    {'id': 'gamesradar', 'publisher': 'GamesRadar+', 'title': "GTA 6 Wyman's cars",
+    {'id': 'gamesradar-wyman', 'publisher': 'GamesRadar+', 'title': "GTA 6 Wyman's cars",
      'url': 'https://www.gamesradar.com/games/grand-theft-auto/gta-6-wymans-cars/', 'retrieved': RD,
      'note': 'Cars, edition and process only; no wreck locations.'},
     {'id': 'gtawiki', 'publisher': 'GTA Wiki', 'title': "Wyman's Cars",
@@ -52,7 +52,7 @@ SOURCES = [
      'note': f'Marker positions for named landmarks, from github.com/rolux/gtadb.org at {GTADB_COMMIT[:12]} (map/data/6/landmarks.json). Positions are the landmark, not the wreck.'},
 ]
 
-PS, V, GR, GW, GH, GF, MF, DG = 'pushsquare', 'vgc', 'gamesradar', 'gtawiki', 'gameshedge', 'gamesfuze', 'metaforge', 'droidguy'
+PS, V, GR, GW, GH, GF, MF, DG = 'pushsquare-wyman', 'vgc-wyman', 'gamesradar-wyman', 'gtawiki', 'gameshedge', 'gamesfuze', 'metaforge', 'droidguy'
 LOC = [PS, GW, GH, GF, MF, DG]          # guides that give every wreck location
 LOC_V = LOC + [V]
 KC, MC, VC = 'Kelly County', 'Mariana County', 'Vice City'

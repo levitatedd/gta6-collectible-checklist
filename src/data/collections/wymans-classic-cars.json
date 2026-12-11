@@ -51,8 +51,8 @@
   "note": "Standard Edition players can meet Wyman but not do his cars; guides say upgrading later still lets you start. In-game progress: Exploration › Find Cars for Wyman.",
   "sources": [
    "rockstar-editions",
-   "pushsquare",
-   "gamesradar",
+   "pushsquare-wyman",
+   "gamesradar-wyman",
    "gtawiki",
    "gameshedge",
    "gamesfuze",
@@ -76,14 +76,14 @@
    "note": "Official. Lists the Classic Car Collection and the '67 Vapid Dominator Buggy as Ultimate Edition content. Does not name Wyman."
   },
   {
-   "id": "pushsquare",
+   "id": "pushsquare-wyman",
    "publisher": "Push Square",
    "title": "GTA 6: Wyman's classic car locations",
    "url": "https://pushsquare.com/guides/gta-6-wymans-classic-car-locations",
    "retrieved": "2026-12-10"
   },
   {
-   "id": "vgc",
+   "id": "vgc-wyman",
    "publisher": "VGC",
    "title": "GTA 6: Full Find Cars for Wyman mission walkthrough",
    "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
@@ -91,7 +91,7 @@
    "note": "Does not mention the edition restriction."
   },
   {
-   "id": "gamesradar",
+   "id": "gamesradar-wyman",
    "publisher": "GamesRadar+",
    "title": "GTA 6 Wyman's cars",
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wymans-cars/",
@@ -153,9 +153,9 @@
    "manufacturer": "Sirius",
    "spoiler": false,
    "sources": [
-    "pushsquare",
-    "vgc",
-    "gamesradar",
+    "pushsquare-wyman",
+    "vgc-wyman",
+    "gamesradar-wyman",
     "gtawiki",
     "gameshedge",
     "gamesfuze",
@@ -169,8 +169,8 @@
     "method": "scan",
     "text": "Scan all three wrecks with the WAiNK phone app, in any order. Pay Wyman's mechanic fee when he asks for it through BuckMe, then pick up the restored car at his scrapyard.",
     "sources": [
-     "pushsquare",
-     "vgc",
+     "pushsquare-wyman",
+     "vgc-wyman",
      "gameshedge",
      "gamesfuze",
      "droidguy"
@@ -187,13 +187,13 @@
      "hint": "On a concrete pad in the middle of the trailer park, a short walk north-west of Dunk's trailer. Pigs wander nearby.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -215,13 +215,13 @@
      "hint": "Northern Port Gellhorn: an open garage behind a blue house decorated with sunflowers.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -235,13 +235,13 @@
      "hint": "Southern tip of town, down the dirt road past Dirt Merchants. The wreck is behind a small wooden building by the back fence.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null,
@@ -257,9 +257,9 @@
    "manufacturer": "Vapid",
    "spoiler": false,
    "sources": [
-    "pushsquare",
-    "vgc",
-    "gamesradar",
+    "pushsquare-wyman",
+    "vgc-wyman",
+    "gamesradar-wyman",
     "gtawiki",
     "gameshedge",
     "gamesfuze",
@@ -273,8 +273,8 @@
     "method": "scan",
     "text": "Scan all three wrecks with the WAiNK phone app, in any order. Pay Wyman's mechanic fee when he asks for it through BuckMe, then pick up the restored car at his scrapyard.",
     "sources": [
-     "pushsquare",
-     "vgc",
+     "pushsquare-wyman",
+     "vgc-wyman",
      "gameshedge",
      "gamesfuze",
      "droidguy"
@@ -296,13 +296,13 @@
       "Police are close by."
      ],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null,
@@ -319,13 +319,13 @@
      "hint": "Cross from Key Lento to Southwind and head for the water past the Xero station. The wreck is under a stilt house carport.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -349,13 +349,13 @@
       "Guides warn of heavy police patrols here."
      ],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null,
@@ -371,9 +371,9 @@
    "manufacturer": "Declasse",
    "spoiler": false,
    "sources": [
-    "pushsquare",
-    "vgc",
-    "gamesradar",
+    "pushsquare-wyman",
+    "vgc-wyman",
+    "gamesradar-wyman",
     "gtawiki",
     "gameshedge",
     "gamesfuze",
@@ -387,8 +387,8 @@
     "method": "scan",
     "text": "Scan all four wrecks with the WAiNK phone app, in any order. Pay Wyman's mechanic fee when he asks for it through BuckMe, then pick up the restored car at his scrapyard.",
     "sources": [
-     "pushsquare",
-     "vgc",
+     "pushsquare-wyman",
+     "vgc-wyman",
      "gameshedge",
      "gamesfuze",
      "droidguy"
@@ -408,13 +408,13 @@
      "hint": "Lone farmhouse on a hill north of Leonida State Prison. Open the separate garage.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -428,13 +428,13 @@
      "hint": "Walk into the alley behind the shops south of the Xero station and open the garage door about halfway along.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -456,13 +456,13 @@
      "hint": "Half sunk in the small pond beside the dirt track. You can scan it from the bank.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -484,13 +484,13 @@
      "hint": "Old road near Bonanza and Buck Creek. Climb down to the water under the collapsed wooden bridge.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -503,9 +503,9 @@
    "manufacturer": "Reynolds",
    "spoiler": false,
    "sources": [
-    "pushsquare",
-    "vgc",
-    "gamesradar",
+    "pushsquare-wyman",
+    "vgc-wyman",
+    "gamesradar-wyman",
     "gtawiki",
     "gameshedge",
     "gamesfuze",
@@ -519,8 +519,8 @@
     "method": "scan",
     "text": "Scan all five wrecks with the WAiNK phone app, in any order. Pay Wyman's mechanic fee when he asks for it through BuckMe, then pick up the restored car at his scrapyard.",
     "sources": [
-     "pushsquare",
-     "vgc",
+     "pushsquare-wyman",
+     "vgc-wyman",
      "gameshedge",
      "gamesfuze",
      "droidguy"
@@ -541,13 +541,13 @@
      "hint": "Locked garage north of the 7th Avenue Garage. Breaking in sets off an alarm.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -561,13 +561,13 @@
      "hint": "North side of the island, beside an empty plot. Push open the gate to reach the wreck.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -581,13 +581,13 @@
      "hint": "West of Port Gellhorn past the airstrip: a lone Scoop shipping container on the shore. Cut it open.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -623,13 +623,13 @@
      "hint": "In the alley behind the shop, next to the Pay 'n' Spray.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -651,13 +651,13 @@
      "hint": "Upscale street opposite a construction site. Break into the garage at the end of the driveway.",
      "conditions": [],
      "sources": [
-      "pushsquare",
+      "pushsquare-wyman",
       "gtawiki",
       "gameshedge",
       "gamesfuze",
       "metaforge",
       "droidguy",
-      "vgc"
+      "vgc-wyman"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -670,8 +670,8 @@
    "manufacturer": "Schyster",
    "spoiler": false,
    "sources": [
-    "pushsquare",
-    "gamesradar",
+    "pushsquare-wyman",
+    "gamesradar-wyman",
     "gtawiki",
     "gameshedge",
     "metaforge",
@@ -684,8 +684,8 @@
     "method": "purchase",
     "text": "No wrecks. Some time after the Kit Car, Wyman calls with an offer. Pay his BuckMe request, then open the barn door at his scrapyard to get the car.",
     "sources": [
-     "pushsquare",
-     "gamesradar",
+     "pushsquare-wyman",
+     "gamesradar-wyman",
      "gameshedge",
      "metaforge",
      "droidguy"

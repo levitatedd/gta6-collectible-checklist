@@ -21,7 +21,10 @@ export async function loadCatalog(base = 'data/') {
 }
 
 export function indexCatalog(index, collections, placesFile = null) {
-  const list = index.collections.map((e) => collections[e.id]);
+  const list = index.collections.map((e) => {
+    if (!collections[e.id]) throw new Error(`indexCatalog: collection "${e.id}" is listed in catalog.json but was not loaded`);
+    return collections[e.id];
+  });
   const items = new Map();
   const spawns = new Map();
   for (const c of list) {

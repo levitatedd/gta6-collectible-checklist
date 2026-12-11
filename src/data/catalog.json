@@ -1,7 +1,11 @@
 {
  "schema": 1,
  "collections": [
-  { "id": "randys-wish-list", "file": "collections/randys-wish-list.json" },
+  {
+   "id": "randys-wish-list",
+   "file": "collections/randys-wish-list.json"
+  },
   { "id": "wymans-classic-cars", "file": "collections/wymans-classic-cars.json" }
- ]
+ ],
+ "places": "places.json"
 }

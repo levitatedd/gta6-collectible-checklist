@@ -14,8 +14,8 @@ Issue #24. The data is in `src/data/collections/wymans-classic-cars.json`. It wa
 | ID | Used for |
 |---|---|
 | `rockstar-editions` (Rockstar Support) | Official: lists "Classic Car Collection" and the '67 Vapid Dominator Buggy as Ultimate Edition content. It does not name Wyman, so the link to Wyman comes from the guides. |
-| `pushsquare`, `vgc`, `gtawiki`, `gameshedge`, `gamesfuze`, `metaforge`, `droidguy` | Wreck locations. Every wreck is listed by all seven, apart from the noted landmark differences. |
-| `gamesradar` | Car list, edition and process. It gives no locations. |
+| `pushsquare-wyman`, `vgc-wyman`, `gtawiki`, `gameshedge`, `gamesfuze`, `metaforge`, `droidguy` | Wreck locations. Every wreck is listed by all seven, apart from the noted landmark differences. |
+| `gamesradar-wyman` | Car list, edition and process. It gives no locations. |
 | `gtawiki`, `metaforge` | Manufacturers and years (Sirius, Vapid, Declasse, Reynolds, Schyster). |
 | `metaforge` (+ `gameshedge` for the Deviant) | Names of the restored variants. These are stored as notes and marked as coming from one guide. |
 | `gtadb-landmarks` (CC BY 4.0) | Marker positions. |
@@ -35,7 +35,7 @@ Six of the 15 wrecks have a position, each tied to a GTADB landmark that the gui
 | Kit Car, Wild Hog Point container | L3434 Wild Hog Point | area |
 | Kit Car, behind Donnie's Auto Repair | L776 Donnie's Auto Repair | landmark |
 
-The other nine wrecks are deliberately left without a position. Their guide landmarks are either missing from GTADB (Willie's Service Center, Grassrivers Cafe & Deli), only directional ("north of the state prison", "north of Buck Creek"), or only a street. Wyman's scrapyard (GTADB L1494, which GTADB tags as unconfirmed) goes into `places.json` once the lead adds that file.
+The other nine wrecks are deliberately left without a position. Their guide landmarks are either missing from GTADB (Willie's Service Center, Grassrivers Cafe & Deli), only directional ("north of the state prison", "north of Buck Creek"), or only a street. Wyman's scrapyard (GTADB L1494, which GTADB tags as unconfirmed) is a non-collectible place in `places.json`.
 
 ## Conflicts and unknowns (shown in the app)
 

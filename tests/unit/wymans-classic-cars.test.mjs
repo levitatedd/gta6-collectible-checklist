@@ -69,3 +69,9 @@ test('markers sit only on cited GTADB landmarks; other wrecks have no position',
   }
   assert.equal(c.items.flatMap((it) => it.spawns).filter((s) => !s.coords).length, 9);
 });
+test("Wyman's scrapyard is a place, not a collectible", () => {
+  const p = places.places.find((x) => x.id === 'wymans-world-auto-salvage');
+  assert.equal(p.kind, 'service');
+  assert.deepEqual(p.collections, ['wymans-classic-cars']);
+  assert.equal(p.coords.source, 'gtadb-landmarks');
+});

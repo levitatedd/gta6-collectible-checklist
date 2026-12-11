@@ -5,7 +5,18 @@
    "id": "randys-wish-list",
    "file": "collections/randys-wish-list.json"
   },
-  { "id": "wymans-classic-cars", "file": "collections/wymans-classic-cars.json" }
+  {
+   "id": "wymans-classic-cars",
+   "file": "collections/wymans-classic-cars.json"
+  },
+  {
+   "id": "kentons-treasures",
+   "file": "collections/kentons-treasures.json"
+  },
+  {
+   "id": "underwater-discoveries",
+   "file": "collections/underwater-discoveries.json"
+  }
  ],
  "places": "places.json"
 }

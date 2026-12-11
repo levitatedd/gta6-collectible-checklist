@@ -29,5 +29,5 @@ To update the tiles, change the commit and tile `id` in `leonida.json` (a new fo
 
 ## Known limits
 
-- 85 of 316 catalog locations have a position (27%), all from GTADB landmarks: `landmark` when the item is at the named place, `area` when guides give directions from it. Kenton's dive sites and underwater discoveries have none yet because the only maps with them (GTABase and others) publish no reuse licence. See [map-coverage.md](map-coverage.md) for the per-collection audit and `node tools/map-coverage.mjs` for current numbers.
+- 126 of 316 catalog locations have a position (40%): GTADB landmarks (`landmark` at the named place, `area` for a street or nearby place) plus 20 `area` positions we derived from guide directions on the base map (source `atlasvi-derived`). Most dive sites still have none. See [map-coverage.md](map-coverage.md) for the per-collection audit and `node tools/map-coverage.mjs` for current numbers.
 - Tile coverage and accuracy are GTADB's. Report problems upstream.

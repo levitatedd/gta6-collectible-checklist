@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "wymans-classic-cars",
- "revision": 2,
+ "revision": 3,
  "updated": "2026-12-11",
  "category": "vehicles",
  "title": "Wyman's Classic Cars",
@@ -224,7 +224,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -6288.8,
+      "y": 4494.9,
+      "precision": "area",
+      "landmark": "?, Gellhorn Ave, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L967"
+     }
     },
     {
      "id": "wcc-sirius-transgressor--south-port-gellhorn",
@@ -244,7 +252,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6350.9,
+      "y": 2735.6,
+      "precision": "area",
+      "landmark": "Eager Beaver Express, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L91"
+     },
      "conflicts": [
       "VGC describes this spot from Bargain World and Eager Beaver Express instead of Dirt Merchants."
      ]
@@ -358,7 +374,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2594.3,
+      "y": -4510.7,
+      "precision": "area",
+      "landmark": "?, Old Fort Rd, Mariana County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5270"
+     },
      "conflicts": [
       "GTA Wiki places it north of the Grassrivers Visitor Center; other guides say north of Grassrivers Cafe & Deli."
      ]

@@ -2,24 +2,41 @@
 
 Audit date: 11 Dec 2026, against `staging` at `29cc89e` (all nine collections, including Unique Playlists after #33).
 
-Regenerate the table at any time with `node tools/map-coverage.mjs`. `tests/unit/map-coverage.test.mjs` fails if coverage drops below the numbers here, if a position has no licensed source, or if a published position is marked exact or checked in-game.
+Regenerate the coverage table at any time with `node tools/map-coverage.mjs`. `tests/unit/map-coverage.test.mjs` fails if coverage drops below the numbers here, if a position has no licensed source, or if a published position is marked exact or checked in-game.
 
 ## Result
 
-| Collection | Before | After | Items with a marker (before → after) | Added |
-|---|---:|---:|---:|---|
-| Randy's Wish List | 20/82 (24%) | 27/82 (33%) | 13 → 16 of 22 | 3 landmark, 4 area |
-| Wyman's Classic Cars | 6/15 (40%) | 7/15 (47%) | 4 → 4 of 5 | 1 area |
-| Kenton's Treasures | 0/41 | 0/41 | 0 of 41 | none (blocked, see below) |
-| Underwater Discoveries | 0/33 | 0/33 | 0 of 33 | none (blocked, see below) |
-| Luxury Watches | 3/35 (9%) | 5/35 (14%) | 3 → 5 of 34 | 2 landmark |
-| Magazines, Books & Comics | 22/70 (31%) | 32/70 (46%) | 17 → 20 of 27 | 7 landmark, 3 area |
-| Book Swaps | 0/7 | 1/7 (14%) | 0 → 1 of 7 | 1 landmark |
-| Style Magazines | 7/28 (25%) | 11/28 (39%) | 7 → 11 of 28 | 3 landmark, 1 area |
-| Unique Playlists | 2/5 (40%) | 2/5 (40%) | 2 of 2 | none found |
-| **All** | **60/316 (19%)** | **85/316 (27%)** | 46 → 59 of 199 | 16 landmark, 9 area |
+| Collection | Audit (10 Dec) | After PR #64 | After second pass | Items with a marker |
+|---|---:|---:|---:|---:|
+| Randy's Wish List | 20/82 (24%) | 27/82 | 29/82 (35%) | 13 → 16 of 22 |
+| Wyman's Classic Cars | 6/15 (40%) | 7/15 | 10/15 (67%) | 4 of 5 |
+| Kenton's Treasures | 0/41 | 0/41 | 17/41 (41%) | 0 → 17 of 41 |
+| Underwater Discoveries | 0/33 | 0/33 | 4/33 (12%) | 0 → 4 of 33 |
+| Luxury Watches | 3/35 (9%) | 5/35 | 10/35 (29%) | 3 → 10 of 34 |
+| Magazines, Books & Comics | 22/70 (31%) | 32/70 | 32/70 (46%) | 17 → 20 of 27 |
+| Book Swaps | 0/7 | 1/7 | 5/7 (71%) | 0 → 5 of 7 |
+| Style Magazines | 7/28 (25%) | 11/28 | 17/28 (61%) | 7 → 17 of 28 |
+| Unique Playlists | 2/5 (40%) | 2/5 | 2/5 (40%) | 2 of 2 |
+| **All** | **60/316 (19%)** | **85/316 (27%)** | **126/316 (40%)** | 46 → 95 of 199 |
 
-"Locations" are catalog spawns (primary, alternate and required spots). No IDs were added, removed or renamed, so saved progress and backups are unaffected. Every new position is labelled "At landmark" or "Approximate" in the app and stays `verifiedInGame: false`.
+"Locations" are catalog spawns (primary, alternate and required spots). No IDs were added, removed or renamed, so saved progress and backups are unaffected. Every new position is `landmark` or `area` precision, so the app shows it as approximate, and stays `verifiedInGame: false`. Of the 126 positions, 76 are `landmark` and 50 are `area`.
+
+### Second pass (revised method, 11 Dec)
+
+Mike asked us to derive our own positions from evidence where no licensed dataset exists. Two kinds were added:
+
+1. **Street and nearby-place anchors (21 locations, source GTADB, including BURG Facility 3 below).** The guides name a street, a cul-de-sac or a place the spot is opposite or next to. The marker sits on a GTADB landmark on that street, as `area`. Examples: three spots on Dolphin Dr, Key Lento; two on Mamey Cir, Waning Sands; the Neptune Cir villas on Vespucci Island (north and south ends); Old Fort Rd north of the Grassrivers Visitor Center for Wyman's Riata. Uncertainty is the length of the street section, typically 50–300 m.
+2. **Derived from directions on the base map (20 locations at 4 sites, source `atlasvi-derived`).** Where guides agree on a direction from a feature we can identify on the GTADB base map, we read the point off the map with `tools/map-crop.py` (renders tiles with a metre grid). These are `area` and the marker's label repeats the directions.
+
+| Site | Position (x, y) | Evidence | Uncertainty |
+|---|---|---|---|
+| Urca de Cinco Torres (6 treasures + discovery) | −2600, −6750 | KeenGamer: just east of the small hooked island off south-east Key Lento, a short swim from Lujuriosa; Gfinity: off the Key Lento coast, near Lujuriosa. Hooked island identified at about (−2800, −6760). | ~300 m |
+| Nuestra Señora Lujuriosa (6 + discovery) | −2900, −6920 | KeenGamer: south-west of the hooked island, between it and the longer island to the south (about −2900, −7100); Gfinity: south of Key Lento near Cinco Torres. | ~300 m |
+| Belpoint Strait (5 treasures) | −8000, −1000 | KeenGamer: off the southern tip of Belpoint (lighthouse L1067 at −7977, −501), west of Bobcat Bight (L3443 at −7240, −1322). | ~500 m |
+| Bobcat Key Carcass (discovery) | −5950, −2700 | Gfinity and our hint: directly south of the Bobcat Key airstrip (visible at about −6000, −2400), north-west of Watson Bay. | ~300 m |
+| BURG Facility 3 (discovery) | GTADB L3434 | Off the west coast at Wild Hog Point (two guides); marker on the point itself. | ~500 m |
+
+Rejected in this pass, because the anchor is too large or ambiguous to place within a few hundred metres: the other Key Lento wrecks ("south/east of Key Lento" covers 15 km of coast), BURG 1, 2, 4 and 5, Coral Farm, Wrecked Galleon and the jets (anchored only on Mile Zero Air Station, Little Hardin Island or Key Lento), Selfie Circle, Trolley Car Reefs, Underwater Hotel and the Kraken Sculpture (no distance offshore), Capri Sound Carcass (GTADB's "Capri Sound" label disagrees with the guides' "east of southern Belpoint"), Wyman's prison farmhouse and Moreau bridge (several candidate buildings and crossings on the map), Wyman's Key Lento stilt house (only one guide gives a mappable anchor), and the Sweetbay Inn Banshee spot (the inn is not on GTADB; the street corner alone was too weak).
 
 ## Sources and permissions
 
@@ -49,13 +66,13 @@ Candidates came from matching every unmapped location's place name and hint agai
 
 ## Unresolved
 
-- **Kenton's Treasures (41) and Underwater Discoveries (33)**: all dive sites and wrecks are offshore with no GTADB landmark. The only positions found are on GTABase (and other proprietary maps). These stay without markers until GTABase (or another source) grants reuse, or someone records positions in-game.
+- **Remaining dive sites (24 treasures, 29 discoveries)**: guides only give a direction from Key Lento, Mile Zero Air Station or the open sea. Their in-game map screenshots and walkthrough videos would pin them down, but this environment's network policy blocks the image hosts (powerpyx.com, the Gfinity CDN) and video sites, so we could not view them. Allowing those hosts in the project's cloud environment, or a screenshot of Kenton's search circles from Mike's own game, would unblock most of them. GTABase was not used as a source.
 - **Driveways, mansions and street spawns** (most remaining Randy and Wyman spots, watches in houses, book swaps at street corners): GTADB has no named landmark, or only unnamed "?" buildings that can't be tied to the guide description.
 - **Named places missing from GTADB**: Kingpin Bowling, Casa Guardia, Saber Shipping, Leonida Carrier Warehouse, Kamar Devon Community Center, Augie's Accounting, Ron Stop'n'Snack, Quick Buck, Xero Food Mart, Decor Plaza, Lot6, Drip Drops, Aunt Zola's Soul Food, Twa Ponya Tattoo, Dalton Island Club and others. Re-run the candidate review when GTADB adds them.
 - **Discrepancies**: GTABase marker counts were not compared with our item counts because the map could not be read. Catalog counts are unchanged.
 
 ## Next steps
 
-1. Ask GTABase for written permission to reuse its GTA VI collectible coordinates with credit. If granted, calibrate and import as described above, starting with Kenton's dive sites and underwater discoveries.
+1. Allow guide image hosts (e.g. www.powerpyx.com) in the cloud environment, then derive the remaining dive sites from their map screenshots with `tools/map-crop.py`. Alternatively ask GTABase for written permission to reuse its GTA VI collectible coordinates with credit. If granted, calibrate and import as described above, starting with Kenton's dive sites and underwater discoveries.
 2. Re-run the GTADB review after each GTADB data update.
 3. Positions checked in-game can be recorded as `precision: "exact"` with their own source.

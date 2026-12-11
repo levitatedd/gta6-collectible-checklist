@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "randys-wish-list",
- "revision": 5,
+ "revision": 6,
  "updated": "2026-12-11",
  "category": "vehicles",
  "title": "Randy's Wish List",
@@ -676,7 +676,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2590.9,
+      "y": -3290.3,
+      "precision": "area",
+      "landmark": "Ramon's Groceries, Cicada Ave & Galerina St, Hamlet",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1582"
+     }
     },
     {
      "id": "rwl-bravado-gauntlet-hellfire--capri-hotel-parking",
@@ -1301,7 +1309,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 1852.7,
+      "y": 823.9,
+      "precision": "area",
+      "landmark": "Blue Lobster Restaurant, Atlantic Ave & Fig St, Ocean Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4827"
+     }
     },
     {
      "id": "rwl-pfister-growler--north-capri-homes",

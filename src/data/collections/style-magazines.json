@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "style-magazines",
- "revision": 2,
+ "revision": 3,
  "updated": "2026-12-11",
  "category": "styles",
  "title": "Style Magazines",
@@ -105,7 +105,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2004.1,
+      "y": -5189.8,
+      "precision": "area",
+      "landmark": "Hamilton Private Health Clinic, Dolphin Dr, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L875"
+     }
     }
    ]
   },
@@ -265,7 +273,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -307.5,
+      "y": 950.7,
+      "precision": "area",
+      "landmark": "Gemini Tower, Delphino Cir, Bayside",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L182"
+     }
     }
    ]
   },
@@ -547,7 +563,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -4820.9,
+      "y": -2935.2,
+      "precision": "area",
+      "landmark": "?, Kingston Rd, Watson Bay",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4540"
+     }
     }
    ]
   },
@@ -854,7 +878,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -138.1,
+      "y": 2265.1,
+      "precision": "area",
+      "landmark": "Giles Hunt Creative Arts Center, NE 6th Ave, Decor District",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5161"
+     }
     }
    ]
   },
@@ -1016,7 +1048,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2645.9,
+      "y": -3531.3,
+      "precision": "landmark",
+      "landmark": "Hamlet Police Department, Palmetto Ave, Hamlet",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3252"
+     }
     }
    ]
   },
@@ -1192,7 +1232,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1868.3,
+      "y": 352.6,
+      "precision": "area",
+      "landmark": "Auto Body Shop, NW 17th St, Balsero",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5974"
+     }
     }
    ]
   },

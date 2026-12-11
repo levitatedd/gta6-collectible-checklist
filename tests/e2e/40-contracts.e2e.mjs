@@ -2,7 +2,12 @@
 // test-only collection served at /fixture/ (see run.mjs). Not game data.
 export const title = 'Collection contract (fixture collection)';
 
+import { loadCatalogFiles } from '../../tools/catalog-files.mjs';
+
 const LIST = '#/checklist/test-contracts';
+// The fixture adds one underwater marker to those in the shipped catalog (#60).
+const UNDERWATER = 1 + Object.values(loadCatalogFiles().collections)
+  .flatMap((c) => c.items.flatMap((it) => it.spawns)).filter((s) => s.coords && s.tags?.includes('underwater')).length;
 
 export default async function ({ page: newPage, check, shot, noHorizontalOverflow, smallTargets }) {
   const page = await newPage({ width: 402, base: '/fixture/', hash: `${LIST}/tc-all-scans` });
@@ -90,7 +95,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.waitForSelector('.map-card:not([hidden])');
   check('map card says an area position is approximate', (await page.textContent('.map-card .map-action-note')).includes('Approx. location')
     && (await page.getAttribute('.map-card .map-action-note .badge', 'title')) === 'Approximate: rough area only');
-  check('underwater locations get their own marker style', (await page.$$eval('.pin-underwater', (e) => e.length)) === 1);
+  check('underwater locations get their own marker style', (await page.$$eval('.pin-underwater', (e) => e.length)) === UNDERWATER);
   check('places show as their own markers', (await page.$$eval('.pin-place', (e) => e.length)) === 1);
   await page.click('.leaflet-marker-icon[data-place="place-fixture-shop"]');
   await page.waitForSelector('.map-card:not([hidden])');

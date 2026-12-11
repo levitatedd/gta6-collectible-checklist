@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "id": "underwater-discoveries",
- "revision": 1,
- "updated": "2026-12-10",
+ "revision": 2,
+ "updated": "2026-12-11",
  "category": "exploration",
  "title": "Underwater Discoveries",
  "shortTitle": "Underwater discoveries",
@@ -109,6 +109,25 @@
    "title": "GTA 6 underwater treasure guide: hidden wrecks and all 33 discoveries",
    "url": "https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733",
    "retrieved": "2026-12-10"
+  },
+  {
+   "id": "atlasvi-derived",
+   "publisher": "atlasVI",
+   "title": "Positions derived from guide directions on the GTADB base map",
+   "url": "https://github.com/levitatedd/gta6-collectible-checklist/blob/staging/docs/map-coverage.md",
+   "retrieved": "2026-12-11",
+   "license": "Our own work (no third-party coordinates)",
+   "note": "Approximate positions we read off the GTADB base map where guides agree on directions to a recognisable feature. Method and uncertainty per location: docs/map-coverage.md."
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-11",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org (map/data/6/landmarks.json). Positions are the landmark, not the exact spot. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
   }
  ],
  "items": [
@@ -243,7 +262,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7562.9,
+      "y": 3276.6,
+      "precision": "area",
+      "landmark": "Wild Hog Point, Kelly County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3434"
+     }
     }
    ]
   },
@@ -525,7 +552,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2900,
+      "y": -6920,
+      "precision": "area",
+      "landmark": "Between the hooked island and the long island south of it, off south-east Key Lento",
+      "source": "atlasvi-derived",
+      "sourceRef": "keengamer-kenton gfinity"
+     },
      "sameAs": "kt-lujuriosa-ceremonial-bowl--dive-site"
     }
    ],
@@ -575,7 +610,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2600,
+      "y": -6750,
+      "precision": "area",
+      "landmark": "Just east of the small hooked island off south-east Key Lento",
+      "source": "atlasvi-derived",
+      "sourceRef": "keengamer-kenton gfinity"
+     },
      "sameAs": "kt-cinco-torres-ancient-ceremonial-mask--dive-site"
     }
    ],
@@ -719,7 +762,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -5950,
+      "y": -2700,
+      "precision": "area",
+      "landmark": "South of the Bobcat Key airstrip, north-west of Watson Bay",
+      "source": "atlasvi-derived",
+      "sourceRef": "gfinity"
+     }
     }
    ]
   },

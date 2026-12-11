@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "luxury-watches",
- "revision": 2,
+ "revision": 3,
  "updated": "2026-12-11",
  "category": "accessories",
  "title": "Luxury Watches",
@@ -177,7 +177,15 @@
       "powerpyx"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2004.1,
+      "y": -5189.8,
+      "precision": "area",
+      "landmark": "Hamilton Private Health Clinic, Dolphin Dr, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L875"
+     }
     }
    ]
   },
@@ -518,7 +526,15 @@
       "gamertag"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -25,
+      "y": 3602.3,
+      "precision": "area",
+      "landmark": "?, Mamey Cir, Waning Sands",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4156"
+     }
     }
    ]
   },
@@ -612,7 +628,15 @@
       "powerpyx"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 823.5,
+      "y": 1342.5,
+      "precision": "area",
+      "landmark": "?, Rialto Cswy, Casanova Island",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4698"
+     }
     }
    ]
   },
@@ -656,7 +680,15 @@
       "gamertag"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 584.4,
+      "y": 1103.7,
+      "precision": "area",
+      "landmark": "?, Neptune Cir, Vespucci Island",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4717"
+     }
     }
    ]
   },
@@ -700,7 +732,15 @@
       "gamertag"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 498,
+      "y": 1406.9,
+      "precision": "area",
+      "landmark": "?, Neptune Cir, Vespucci Island",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L137"
+     }
     }
    ]
   },

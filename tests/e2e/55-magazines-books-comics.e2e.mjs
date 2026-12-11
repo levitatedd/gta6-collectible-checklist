@@ -55,7 +55,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     await go(page, '#/checklist/book-swaps/bs-killer-prom');
     await page.waitForFunction(() => document.querySelector('dialog.sheet[open] .acquisition')?.textContent.includes('little library'));
     check(`${tag}: a book swap explains how it counts`, (await page.textContent('dialog.sheet[open] .acquisition')).includes('Putting it back is what counts'));
-    check(`${tag}: book swaps have no map marker yet`, (await page.textContent('dialog.sheet[open]')).includes('No map position yet'));
+    check(`${tag}: this book swap has an approximate map position (#60)`, (await page.$$('dialog.sheet[open] a.btn-map')).length === 1);
     await shot(page, `magazines-books-comics-${tag}-book-swap`);
     await page.keyboard.press('Escape');
     // Closing a sheet steps back to the list; let that land before navigating on.

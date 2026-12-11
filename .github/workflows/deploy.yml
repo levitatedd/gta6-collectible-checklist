@@ -1,0 +1,233 @@
+name: Test and deploy
+
+# Pull requests run the Checks job only. Pushes to staging deploy
+# https://gta6.mikethoene.com/staging/ and pushes to main deploy
+# https://gta6.mikethoene.com/. See docs/deployment.md.
+
+on:
+  push:
+    branches: [main, staging]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    name: Checks
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install
+        run: npm ci --no-audit --no-fund
+      - name: Lint
+        run: npm run lint
+      - name: Unit and data checks
+        run: npm test
+      - name: Build both environments
+        run: |
+          node scripts/build.mjs --env production --version 0.0.0 --build 0000000 --out dist/production
+          node scripts/build.mjs --env staging --version 0.0.0-staging --build 0000000 --out dist/staging
+      - name: Cache base map tiles
+        uses: actions/cache@v4
+        with:
+          path: .cache/tiles
+          key: map-tiles-${{ hashFiles('src/data/maps/leonida.json') }}
+      - name: Browser checks (phone and desktop)
+        if: hashFiles('tests/e2e/run.mjs') != ''
+        run: |
+          set -o pipefail
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          node "$NODE_PATH/playwright/cli.js" install --with-deps chromium
+          node tests/e2e/run.mjs | tee "$RUNNER_TEMP/e2e.log"
+      - name: Upload browser check screenshots
+        if: always() && hashFiles('tests/e2e/run.mjs') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: test-results/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  deploy:
+    name: Upload to DreamHost
+    needs: test
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/staging')
+    runs-on: ubuntu-24.04
+    # Production and staging share one web root, so their uploads never overlap.
+    concurrency:
+      group: dreamhost-gta6-web-root
+      cancel-in-progress: false
+    env:
+      SFTP_HOST: ${{ secrets.SFTP_HOST }}
+      SFTP_USER: ${{ secrets.SFTP_USER }}
+      LFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+      SFTP_PATH: ${{ secrets.SFTP_PATH }}
+      SFTP_KNOWN_HOSTS: ${{ secrets.SFTP_KNOWN_HOSTS }}
+      SITE_URL: https://gta6.mikethoene.com/
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # The version number counts releases on main, so it needs main's full history.
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Check the deployment settings
+        id: cfg
+        run: |
+          missing=()
+          for name in SFTP_HOST SFTP_USER LFTP_PASSWORD SFTP_PATH SFTP_KNOWN_HOSTS; do
+            [ -n "${!name}" ] || missing+=("${name/LFTP_PASSWORD/SFTP_PASSWORD}")
+          done
+          if [ ${#missing[@]} -gt 0 ]; then
+            # Never upload without a verified host key. The app is still tested; only the upload waits.
+            echo "::warning::Deploy skipped: repository secret(s) not set: ${missing[*]}. Add them (see docs/deployment.md) and re-run this workflow."
+            { echo "### Deploy skipped"; echo "Missing repository secret(s): ${missing[*]}. Nothing was uploaded."; } >> "$GITHUB_STEP_SUMMARY"
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          TARGET="$(node scripts/deploy-target.mjs "$GITHUB_REF_NAME")"
+          HOST="$(printf '%s' "$SFTP_HOST" | tr -d '[:space:]')"
+          HOST="${HOST#*://}"; HOST="${HOST#*@}"; HOST="${HOST%%/*}"; HOST="${HOST%%:*}"
+          if [ "$GITHUB_REF_NAME" = main ]; then
+            ENV=production; URL="$SITE_URL"; OTHER_URL="${SITE_URL}staging/"
+          else
+            ENV=staging; URL="${SITE_URL}staging/"; OTHER_URL="$SITE_URL"
+          fi
+          {
+            echo "HOST=$HOST"; echo "TARGET=$TARGET"; echo "ROOT=${SFTP_PATH%/}"
+            echo "APP_ENV=$ENV"; echo "URL=$URL"; echo "OTHER_URL=$OTHER_URL"
+          } >> "$GITHUB_ENV"
+          echo "Deploying $GITHUB_REF_NAME as $ENV to $URL"
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+
+      - name: Verify the server's SSH host key
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          KH=~/.ssh/known_hosts_dreamhost
+          printf '%s\n' "$SFTP_KNOWN_HOSTS" > "$KH"
+          chmod 600 "$KH"
+          if ! ssh-keygen -F "$HOST" -f "$KH" >/dev/null; then
+            echo "::error::SFTP_KNOWN_HOSTS has no key for $HOST. Add the line from 'ssh-keyscan -t ed25519 $HOST' after checking its fingerprint (docs/deployment.md)."
+            exit 1
+          fi
+          echo "KH=$KH" >> "$GITHUB_ENV"
+          # ubuntu-24.04 is pinned: lftp could not be installed on the ubuntu-26.04 image (10 Dec 2026).
+          command -v lftp >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq lftp; }
+          # Every lftp connection below goes through this: unknown or changed host keys are refused.
+          echo "LFTP_SSH=ssh -a -x -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$KH -o GlobalKnownHostsFile=/dev/null" >> "$GITHUB_ENV"
+
+      - name: Check the connection and destination
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          if ! lftp -c "
+            set cmd:fail-exit yes; set sftp:auto-confirm no; set sftp:connect-program '$LFTP_SSH';
+            set net:max-retries 2; set net:timeout 30;
+            open --env-password --user '$SFTP_USER' 'sftp://$HOST';
+            cd '$ROOT';
+            cls -1 > /dev/null;
+          "; then
+            echo "::error::Could not open $ROOT over SFTP with a verified host key. Check SFTP_HOST, SFTP_USER, SFTP_PASSWORD, SFTP_PATH and SFTP_KNOWN_HOSTS."
+            exit 1
+          fi
+          echo "Connected with a verified host key; the web root exists."
+
+      - name: Record the other environment's live version
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          .github/scripts/http-get.sh "${OTHER_URL}version.json?t=$(date +%s)" > "$RUNNER_TEMP/other-before.json" \
+            && echo "Other environment before: $(cat "$RUNNER_TEMP/other-before.json")" \
+            || { echo "The other environment has no version.json yet."; rm -f "$RUNNER_TEMP/other-before.json"; }
+
+      - name: Cache base map tiles
+        if: steps.cfg.outputs.ready == 'true'
+        uses: actions/cache@v4
+        with:
+          path: .cache/tiles
+          key: map-tiles-${{ hashFiles('src/data/maps/leonida.json') }}
+
+      - name: Build
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          node scripts/fetch-map-tiles.mjs --cache .cache/tiles
+          BUILD="${GITHUB_SHA::12}"
+          APP_VERSION="$(.github/scripts/app-version.sh "$GITHUB_REF_NAME")"
+          APP_VERSION="$APP_VERSION" node .github/scripts/changelog.mjs "$GITHUB_REF_NAME" > "$RUNNER_TEMP/changelog.json"
+          node scripts/build.mjs --env "$APP_ENV" --version "$APP_VERSION" --build "$BUILD" --changelog "$RUNNER_TEMP/changelog.json" --tiles .cache/tiles --out dist/site
+          [ ! -e dist/site/staging ] || { echo "::error::The build must not contain a staging/ folder."; exit 1; }
+          echo "BUILD=$BUILD" >> "$GITHUB_ENV"
+          echo "APP_VERSION=$APP_VERSION" >> "$GITHUB_ENV"
+          echo "Version $APP_VERSION, build $BUILD"
+
+      - name: Upload over SFTP
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          # New and changed files are uploaded; nothing on the server is deleted.
+          # Production also excludes staging/ explicitly, so it can never touch the
+          # staging site even if cleanup (--delete) is added later.
+          # Map tiles (thousands of small files in a folder named after their
+          # pinned source commit, so they never change) go up in a second pass
+          # that compares sizes only; the app files are compared by time too.
+          if [ "$APP_ENV" = production ]; then
+            MKDIR=""; EXCLUDE="--exclude ^staging/ --exclude ^staging\$"
+          else
+            MKDIR="mkdir -p -f staging;"; EXCLUDE=""
+          fi
+          if ! lftp -c "
+            set cmd:fail-exit yes; set sftp:auto-confirm no; set sftp:connect-program '$LFTP_SSH';
+            set net:max-retries 2; set net:timeout 30;
+            open --env-password --user '$SFTP_USER' 'sftp://$HOST';
+            cd '$ROOT'; $MKDIR
+            cd '$TARGET';
+            mirror --reverse --verbose --no-perms --parallel=4 $EXCLUDE --exclude ^tiles/ dist/site/ .;
+            mkdir -p -f tiles;
+            mirror --reverse --no-perms --parallel=8 --ignore-time dist/site/tiles/ tiles/;
+          "; then
+            echo "::error::Upload to $TARGET failed."
+            exit 1
+          fi
+
+      - name: Check the live site
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          ok=false
+          for i in $(seq 1 10); do
+            live="$(.github/scripts/http-get.sh "${URL}version.json?t=$(date +%s)" || true)"
+            if [ "$(printf '%s' "$live" | jq -r '"\(.build) \(.env)"' 2>/dev/null)" = "$BUILD $APP_ENV" ]; then ok=true; break; fi
+            sleep 6
+          done
+          $ok || { echo "::error::${URL}version.json does not report build $BUILD for $APP_ENV. Got: $live"; exit 1; }
+          TILE="$(node -e "const m=require('./src/data/maps/leonida.json');console.log(m.tiles.path.replace(/\\{z\\}/g,'0').replace('{y}','1').replace('{x}','1'))")"
+          for path in "" "js/main.js" "css/app.css" "data/catalog.json" "vendor/leaflet/leaflet-src.esm.js" "$TILE"; do
+            code="$(.github/scripts/http-get.sh --status "${URL}${path}")"
+            [ "$code" = 200 ] || { echo "::error::${URL}${path} answered HTTP $code."; exit 1; }
+          done
+          echo "${URL} serves version $APP_VERSION, build $BUILD over HTTPS."
+
+      - name: Check the other environment was left alone
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          if [ ! -f "$RUNNER_TEMP/other-before.json" ]; then echo "Nothing to compare yet."; exit 0; fi
+          after="$(.github/scripts/http-get.sh "${OTHER_URL}version.json?t=$(date +%s)")" || { echo "::error::${OTHER_URL}version.json stopped answering after this deploy."; exit 1; }
+          before="$(cat "$RUNNER_TEMP/other-before.json")"
+          [ "$before" = "$after" ] || { echo "::error::${OTHER_URL} changed during this deploy: $before -> $after"; exit 1; }
+          echo "${OTHER_URL} unchanged: $after"
+
+      - name: Summary
+        if: steps.cfg.outputs.ready == 'true'
+        run: |
+          { echo "### Deployed $APP_ENV"; echo "Version **$APP_VERSION**, build \`$BUILD\` at $URL"; } >> "$GITHUB_STEP_SUMMARY"
+          echo "::notice::Deployed $APP_ENV: version $APP_VERSION, build $BUILD at $URL"

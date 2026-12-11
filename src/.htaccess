@@ -1,0 +1,39 @@
+# Served by DreamHost (Apache). The same file is uploaded to the site root and to
+# staging/, and both copies are safe to apply to the nested staging/ folder.
+Options -Indexes
+DirectoryIndex index.html
+
+# Always use HTTPS.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteCond %{REQUEST_URI} !^/\.well-known/
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Hide dotfiles (except .well-known, which certificate renewal uses).
+<IfModule mod_rewrite.c>
+    RewriteRule "(^|/)\.(?!well-known/)" - [F]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "same-origin"
+    Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    Header always set Strict-Transport-Security "max-age=15552000"
+
+    # Re-check app files on every load so a deploy reaches phones straight away.
+    <FilesMatch "\.(html|js|css|json|webmanifest|svg|png|webp|ico)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType application/manifest+json .webmanifest
+</IfModule>

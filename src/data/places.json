@@ -1,0 +1,55 @@
+{
+ "sources": [],
+ "places": [
+  {
+   "id": "wymans-world-auto-salvage",
+   "kind": "service",
+   "name": "Wyman's World Auto Salvage",
+   "area": "Capri",
+   "region": null,
+   "hint": "Wyman's scrapyard. Pick up restored cars here; unregistered ones wait here too.",
+   "collections": [
+    "wymans-classic-cars"
+   ],
+   "sources": [
+    "pushsquare-wyman",
+    "gameshedge",
+    "gtadb-landmarks"
+   ],
+   "coords": {
+    "system": "leonida-m",
+    "x": -5974.9,
+    "y": -172.7,
+    "precision": "landmark",
+    "landmark": "Wyman's World Auto Salvage Co., Mariana County",
+    "source": "gtadb-landmarks",
+    "sourceRef": "L1494"
+   }
+  },
+  {
+   "id": "kentons-shop",
+   "kind": "service",
+   "name": "Island Dreams Boat Charters (Kenton)",
+   "area": "Key Lento",
+   "region": "Mariana County",
+   "hint": "Kenton's dive shop: Island Dreams starts here, and he buys the treasure you recover.",
+   "collections": [
+    "kentons-treasures",
+    "underwater-discoveries"
+   ],
+   "sources": [
+    "gtadb-landmarks",
+    "keengamer-kenton"
+   ],
+   "coords": {
+    "system": "leonida-m",
+    "x": -2005.8,
+    "y": -5709.9,
+    "precision": "landmark",
+    "landmark": "Island Dreams Boat Charters, Key Lento",
+    "source": "gtadb-landmarks",
+    "sourceRef": "L4394"
+   }
+  }
+ ]
+}

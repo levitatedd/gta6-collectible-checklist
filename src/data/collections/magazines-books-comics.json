@@ -1,0 +1,2413 @@
+{
+ "schema": 1,
+ "id": "magazines-books-comics",
+ "revision": 2,
+ "updated": "2026-12-11",
+ "category": "reading",
+ "title": "Magazines, Books & Comics",
+ "shortTitle": "Reading",
+ "icon": "book",
+ "kicker": "Reading collection",
+ "mapAction": "Show copy",
+ "description": "Titles to read. Each title counts once, and any one copy of it is enough. Copies in story places only stay while the story gives you access; every title has other copies too.",
+ "itemNoun": {
+  "one": "title",
+  "many": "titles"
+ },
+ "locationNoun": {
+  "one": "copy",
+  "many": "copies"
+ },
+ "completion": {
+  "label": "Read",
+  "action": "Mark read",
+  "undoAction": "Mark not read"
+ },
+ "total": {
+  "count": 27,
+  "status": "reported",
+  "note": "Guides agree on 27 titles. Not yet confirmed in-game for this app. The game shows only a count, not which titles you have read."
+ },
+ "conflicts": [
+  "Guides list different copies for many titles. Each copy lists the guides that report it; copies reported by only one guide are marked as such.",
+  "Some pages give larger totals (one says 48) by counting copies or other printed items such as brochures and logbooks. Those do not count towards the 27."
+ ],
+ "unlock": "One guide says the category opens after the mission \"Gone Fishing\". Progress shows in the game under Collections › Exploration, as a count only.",
+ "groups": [
+  {
+   "id": "magazines",
+   "label": "Magazines",
+   "description": "On racks in stores and gas stations, and around homes."
+  },
+  {
+   "id": "books",
+   "label": "Books",
+   "description": "Mostly inside homes, offices and bars."
+  },
+  {
+   "id": "comics",
+   "label": "Comics",
+   "description": "On store magazine racks."
+  }
+ ],
+ "sources": [
+  {
+   "id": "powerpyx-reading",
+   "publisher": "PowerPyx",
+   "title": "GTA 6 All Magazines, Books & Comics Locations",
+   "url": "https://powerpyx.com/gta-6-all-magazines-books-comics-locations",
+   "retrieved": "2026-12-10",
+   "note": "The only guide we found that places all 27 titles. Says every title can still be found elsewhere after story events."
+  },
+  {
+   "id": "gtawiki-reading",
+   "publisher": "gta.wiki",
+   "title": "Magazines, Books & Comics",
+   "url": "https://gta.wiki/w/Magazines%2C_Books_%26_Comics",
+   "retrieved": "2026-12-10",
+   "note": "Community wiki. Used for titles, types and story copies."
+  },
+  {
+   "id": "finalboss-reading",
+   "publisher": "Final Boss",
+   "title": "GTA 6 Books, Magazines and Comics: Pickup Route and All 7 Book Swaps",
+   "url": "https://finalboss.io/gta-6-magazine-book-comic-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "thedroidguy-reading",
+   "publisher": "The Droid Guy",
+   "title": "GTA 6 Magazines, Books And Comics: How Many You Need",
+   "url": "https://thedroidguy.com/gta-6-magazines-books-comics-locations-1295275",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtaboss-reading",
+   "publisher": "GTABoss",
+   "title": "GTA 6 Collectibles: Magazines, Books & Comics",
+   "url": "https://www.gtaboss.gg/gta-6/collectibles/magazines-books-comics",
+   "retrieved": "2026-12-10",
+   "note": "Lists extra copies by place name only. States the 30 of 34 requirement for 100%."
+  },
+  {
+   "id": "niadb-reading",
+   "publisher": "NiaDB",
+   "title": "GTA 6 Magazines, Books & Comics",
+   "url": "https://meowdb.com/gta6/collectibles/magazines",
+   "retrieved": "2026-12-10",
+   "note": "Used for titles and the Jason's House copies. NiaDB asks for a credit link when its data is used.",
+   "credit": true
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-11",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact shelf or table. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
+  }
+ ],
+ "items": [
+  {
+   "id": "mbc-orca-a-whole-different-animal",
+   "name": "Orca: A Whole Different Animal",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-orca-a-whole-different-animal--chickys-tiki-bar",
+     "kind": "primary",
+     "place": "Chicky's Tiki Bar",
+     "area": "Southwind",
+     "region": "Mariana County",
+     "hint": "On a table at the bar.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6322.6,
+      "y": -6543.9,
+      "precision": "landmark",
+      "landmark": "Tiki Bar, Southwind",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4813"
+     }
+    },
+    {
+     "id": "mbc-orca-a-whole-different-animal--jasons-house",
+     "kind": "alternate",
+     "place": "Jason's House",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Living room, by the window.",
+     "conditions": [
+      "Only during Chapter 1. Other copies of this title stay available."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "niadb-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 1,
+      "untilChapter": 1,
+      "missable": "permanent",
+      "note": "This copy only. Other copies of the title stay available.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": -2351.5,
+      "y": -5530,
+      "precision": "landmark",
+      "landmark": "Jason's House, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L266"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-remote-strike-a-modern-military-memoir",
+   "name": "Remote Strike: A Modern Military Memoir",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-remote-strike-a-modern-military-memoir--southwind-dock",
+     "kind": "primary",
+     "place": "Dock building near Chicky's Tiki Bar",
+     "area": "Southwind",
+     "region": "Mariana County",
+     "hint": "Building on the dock northeast of the bar; table on the lower deck.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6322.6,
+      "y": -6543.9,
+      "precision": "area",
+      "landmark": "Tiki Bar, Southwind",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4813"
+     }
+    },
+    {
+     "id": "mbc-remote-strike-a-modern-military-memoir--ajax-gym",
+     "kind": "alternate",
+     "place": "Ajax Gym trauma room",
+     "area": "Vice Beach",
+     "region": "Vice Beach",
+     "hint": "In the trauma room at the gym.",
+     "conditions": [
+      "Reachable once Lucia has access to the gym (reported from Chapter 4)."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 4,
+      "untilChapter": null,
+      "missable": "unknown",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": 1420.2,
+      "y": 1766.1,
+      "precision": "landmark",
+      "landmark": "Ajax Gym, SW 4th St, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1869"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-dicked-down-in-deep-space",
+   "name": "Dicked Down in Deep Space",
+   "subtitle": "An Alien Love Saga",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-dicked-down-in-deep-space--coastal-auto-care",
+     "kind": "primary",
+     "place": "House east of Coastal Auto Care",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "On a table in the front yard.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -3091.1,
+      "y": -6615.9,
+      "precision": "area",
+      "landmark": "Coastal Auto Care, Sunbelt Hwy, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3492"
+     }
+    },
+    {
+     "id": "mbc-dicked-down-in-deep-space--lost-vista-trailers",
+     "kind": "alternate",
+     "place": "Lost Vista trailers",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "Trailer park northwest of the Port Gellhorn station garage.",
+     "conditions": [],
+     "sources": [
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6799.5,
+      "y": 3947.2,
+      "precision": "landmark",
+      "landmark": "Trailer Park, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1062"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-rx-men",
+   "name": "RX Men",
+   "subtitle": "Paging Dr. Placebo!",
+   "group": "comics",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "thedroidguy-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-rx-men--247-key-lento",
+     "kind": "primary",
+     "place": "247 Supermarket",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Magazine rack inside the store.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1992.7,
+      "y": -5344.9,
+      "precision": "landmark",
+      "landmark": "247 Supermarket, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L341"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-off-the-hook",
+   "name": "Off the Hook",
+   "subtitle": "Fishing magazine",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "gtaboss-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-off-the-hook--247-key-lento",
+     "kind": "primary",
+     "place": "247 Supermarket",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Magazine rack inside the store.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1992.7,
+      "y": -5344.9,
+      "precision": "landmark",
+      "landmark": "247 Supermarket, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L341"
+     }
+    },
+    {
+     "id": "mbc-off-the-hook--jasons-house",
+     "kind": "alternate",
+     "place": "Jason's House",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Workbench in the workshop under the stilt house.",
+     "conditions": [
+      "Only during Chapter 1. Other copies of this title stay available."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "niadb-reading",
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 1,
+      "untilChapter": 1,
+      "missable": "permanent",
+      "note": "This copy only. Other copies of the title stay available.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": -2351.5,
+      "y": -5530,
+      "precision": "landmark",
+      "landmark": "Jason's House, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L266"
+     }
+    },
+    {
+     "id": "mbc-off-the-hook--billies-gift-shop",
+     "kind": "alternate",
+     "place": "Billie's Key Lento Gift Shop",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Inside the gift shop.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2378.7,
+      "y": -5861.9,
+      "precision": "landmark",
+      "landmark": "Billie's Key Lento Gift Shop, US-1, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1186"
+     }
+    },
+    {
+     "id": "mbc-off-the-hook--wasteland-off-road",
+     "kind": "alternate",
+     "place": "Wasteland Off-Road",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "At the off-road shop.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6296.9,
+      "y": 4225.3,
+      "precision": "landmark",
+      "landmark": "Wasteland Off-Road, I-404, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L960"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-bombazo",
+   "name": "¡Bombazo!",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "gtaboss-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-bombazo--247-hamlet",
+     "kind": "primary",
+     "place": "247 store, Hamlet",
+     "area": "Hamlet",
+     "region": "Vice-Dale County",
+     "hint": "Magazine rack inside the store.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-bombazo--ron-stop-n-snack",
+     "kind": "alternate",
+     "place": "Ron Stop'n'Snack",
+     "area": "Washington Beach",
+     "region": "Vice Beach",
+     "hint": "Magazine rack.",
+     "conditions": [],
+     "sources": [
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-bombazo--euroform-automotive",
+     "kind": "alternate",
+     "place": "Euroform Automotive",
+     "area": "Little Cuba",
+     "region": "Vice City",
+     "hint": "Inside the dealership.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1164,
+      "y": -119,
+      "precision": "landmark",
+      "landmark": "Euroform Automotive, Little Cuba, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1369"
+     }
+    },
+    {
+     "id": "mbc-bombazo--zekes-gadgets",
+     "kind": "alternate",
+     "place": "Zekes Gadgets",
+     "area": "Hamlet",
+     "region": "Vice-Dale County",
+     "hint": "Inside the shop.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2595.1,
+      "y": -3166.9,
+      "precision": "landmark",
+      "landmark": "Zekes Gadgets, Cicada Ave, Hamlet",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5102"
+     }
+    },
+    {
+     "id": "mbc-bombazo--quick-buck",
+     "kind": "alternate",
+     "place": "Quick Buck",
+     "area": "La Perle",
+     "region": "Vice City",
+     "hint": "Inside the shop.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-special-friends-force",
+   "name": "Special Friends Force",
+   "group": "comics",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-special-friends-force--247-hamlet",
+     "kind": "primary",
+     "place": "247 store, Hamlet",
+     "area": "Hamlet",
+     "region": "Vice-Dale County",
+     "hint": "Magazine rack inside the store.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-special-friends-force--xero-food-mart-la-perle",
+     "kind": "alternate",
+     "place": "Xero Food Mart",
+     "area": "La Perle",
+     "region": "Vice City",
+     "hint": "Magazine rack.",
+     "conditions": [],
+     "sources": [
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-body-copy",
+   "name": "Body Copy",
+   "subtitle": "Bodybuilding magazine",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "gtaboss-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-body-copy--247-hamlet",
+     "kind": "primary",
+     "place": "247 store, Hamlet",
+     "area": "Hamlet",
+     "region": "Vice-Dale County",
+     "hint": "Magazine rack inside the store.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-body-copy--jasons-house",
+     "kind": "alternate",
+     "place": "Jason's House",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Back deck, next to the weights.",
+     "conditions": [
+      "Only during Chapter 1. Other copies of this title stay available."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "niadb-reading",
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 1,
+      "untilChapter": 1,
+      "missable": "permanent",
+      "note": "This copy only. Other copies of the title stay available.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": -2351.5,
+      "y": -5530,
+      "precision": "landmark",
+      "landmark": "Jason's House, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L266"
+     }
+    },
+    {
+     "id": "mbc-body-copy--ajax-gym",
+     "kind": "alternate",
+     "place": "Ajax Gym",
+     "area": "Vice Beach",
+     "region": "Vice Beach",
+     "hint": "Inside the gym.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1420.2,
+      "y": 1766.1,
+      "precision": "landmark",
+      "landmark": "Ajax Gym, SW 4th St, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1869"
+     }
+    },
+    {
+     "id": "mbc-body-copy--zenith",
+     "kind": "alternate",
+     "place": "Zenith",
+     "area": null,
+     "region": "Vice City",
+     "hint": "Reported at a place called Zenith.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-law-litigation-in-leonida",
+   "name": "Law & Litigation in Leonida",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-law-litigation-in-leonida--hamlet-apartment",
+     "kind": "primary",
+     "place": "Apartments west of Mariana's Cafeteria",
+     "area": "Hamlet",
+     "region": "Vice-Dale County",
+     "hint": "Middle building, second floor, left-hand apartment. Break in; the book is on a table just inside.",
+     "conditions": [
+      "The apartment door has to be broken open."
+     ],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2595.7,
+      "y": -3180,
+      "precision": "landmark",
+      "landmark": "Mariana's Cafeterial, Cicada Ave, Hamlet",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5100"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-two-pricks-in-the-bush",
+   "name": "Two Pricks in the Bush",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-two-pricks-in-the-bush--capri-house",
+     "kind": "primary",
+     "place": "House on the northwest road",
+     "area": "Capri",
+     "region": "Mariana County",
+     "hint": "Upstairs, right-hand bedroom, on the bed.",
+     "conditions": [
+      "The people inside turn hostile when you enter; you can knock them out."
+     ],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-two-pricks-in-the-bush--bayside-apartment",
+     "kind": "alternate",
+     "place": "Bayside apartment",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "Table in front of the TV.",
+     "conditions": [
+      "Only until the end of Chapter 3. Other copies stay available."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 3,
+      "untilChapter": 3,
+      "missable": "permanent",
+      "note": "This copy only. Other copies of the title stay available.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading",
+       "gtawiki-reading"
+      ]
+     },
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-drive-shaft",
+   "name": "Drive Shaft",
+   "subtitle": "Car magazine",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "gtaboss-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-drive-shaft--xero-food-mart-southside",
+     "kind": "primary",
+     "place": "Xero Food Mart",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Magazine rack.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-drive-shaft--draper-island-station",
+     "kind": "alternate",
+     "place": "Draper Island station",
+     "area": "Draper Island",
+     "region": "Kelly County",
+     "hint": "At the station.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -7318.6,
+      "y": 4847.1,
+      "precision": "landmark",
+      "landmark": "Train Station, Draper Island",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3149"
+     }
+    },
+    {
+     "id": "mbc-drive-shaft--cell-phone-zone",
+     "kind": "alternate",
+     "place": "Cell Phone Zone",
+     "area": null,
+     "region": "Vice City",
+     "hint": "Inside the phone shop.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-peche",
+   "name": "Pêche",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "thedroidguy-reading",
+    "gtaboss-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-peche--xero-food-mart-southside",
+     "kind": "primary",
+     "place": "Xero Food Mart",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Magazine rack.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-peche--marbles-key-lento",
+     "kind": "alternate",
+     "place": "Marbles",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Upstairs bedroom, on the bed.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2015.6,
+      "y": -5348.7,
+      "precision": "landmark",
+      "landmark": "Marbles, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1315"
+     }
+    },
+    {
+     "id": "mbc-peche--peacock-estates",
+     "kind": "alternate",
+     "place": "Peacock Estates",
+     "area": null,
+     "region": "Vice City",
+     "hint": "Reported in this area.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-peche--xero-gas-buckskin-swamp",
+     "kind": "alternate",
+     "place": "Xero Gas",
+     "area": "Buckskin Swamp",
+     "region": "Kelly County",
+     "hint": "At the gas station.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-high-rollerz",
+   "name": "High Rollerz",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "gtaboss-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-high-rollerz--tequesta-retreat-gazebo",
+     "kind": "primary",
+     "place": "Gazebo at Tequesta Retreat",
+     "area": "Tequesta Retreat",
+     "region": "Vice City",
+     "hint": "North tip of the island, on a table under the gazebo.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-high-rollerz--jack-of-hearts",
+     "kind": "alternate",
+     "place": "Jack of Hearts",
+     "area": "Crosstown",
+     "region": "Vice City",
+     "hint": "Upstairs corridor near the recording studios.",
+     "conditions": [],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -685.9,
+      "y": 1194.9,
+      "precision": "landmark",
+      "landmark": "Jack of Hearts, Miramar Dr, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L172"
+     }
+    },
+    {
+     "id": "mbc-high-rollerz--tides-bar",
+     "kind": "alternate",
+     "place": "Tides Bar",
+     "area": null,
+     "region": "Vice City",
+     "hint": "Inside the bar.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-high-rollerz--waxman-ferry",
+     "kind": "alternate",
+     "place": "Near the Waxman Island ferry terminal",
+     "area": null,
+     "region": "Vice City",
+     "hint": "Close to the ferry terminal.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-passion-b-c",
+   "name": "Passion B.C.",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-passion-b-c--little-cuba-motel",
+     "kind": "primary",
+     "place": "Motel east of Fast Cash",
+     "area": "Little Cuba",
+     "region": "Vice City",
+     "hint": "Second-floor room, on a table.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-passion-b-c--bayside-apartment",
+     "kind": "alternate",
+     "place": "Bayside apartment",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "In the bathroom, by the tub.",
+     "conditions": [
+      "Only until the end of Chapter 3. Other copies stay available."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 3,
+      "untilChapter": 3,
+      "missable": "permanent",
+      "note": "This copy only. Other copies of the title stay available.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading",
+       "gtawiki-reading"
+      ]
+     },
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-ratface",
+   "name": "Ratface",
+   "subtitle": "Legends of Ratface: Vermin Vigilante",
+   "group": "comics",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-ratface--ron-stop-n-snack-little-cuba",
+     "kind": "primary",
+     "place": "Ron Stop'n'Snack",
+     "area": "Little Cuba",
+     "region": "Vice City",
+     "hint": "Magazine rack.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-ratface--xero-food-mart-la-perle",
+     "kind": "alternate",
+     "place": "Xero Food Mart",
+     "area": "La Perle",
+     "region": "Vice City",
+     "hint": "Magazine rack.",
+     "conditions": [],
+     "sources": [
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-ashes-of-glory",
+   "name": "Ashes of Glory",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-ashes-of-glory--la-perle-house",
+     "kind": "primary",
+     "place": "House north of Tyrone's apartment",
+     "area": "La Perle",
+     "region": "Vice City",
+     "hint": "On the kitchen table.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-ashes-of-glory--jasons-house",
+     "kind": "alternate",
+     "place": "Jason's House",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Bedroom, beside the bed.",
+     "conditions": [
+      "Only during Chapter 1. Other copies of this title stay available."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "niadb-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 1,
+      "untilChapter": 1,
+      "missable": "permanent",
+      "note": "This copy only. Other copies of the title stay available.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": -2351.5,
+      "y": -5530,
+      "precision": "landmark",
+      "landmark": "Jason's House, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L266"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-lights-camera-affirmative-action",
+   "name": "Lights, Camera, Affirmative Action",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-lights-camera-affirmative-action--stockyard-office",
+     "kind": "primary",
+     "place": "Building next to Stockyard Speedshop",
+     "area": "Stockyard",
+     "region": "Vice City",
+     "hint": "Between the Lot6 bar and the Speedshop; table in the central office.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -241.5,
+      "y": 1953.8,
+      "precision": "landmark",
+      "landmark": "Stockyard Speedshop, Stockyard, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L2402"
+     }
+    },
+    {
+     "id": "mbc-lights-camera-affirmative-action--pegassi-penthouse",
+     "kind": "alternate",
+     "place": "Pegassi Residences penthouse",
+     "area": "Tequesta Retreat",
+     "region": "Vice City",
+     "hint": "Third level of the penthouse, on a table.",
+     "conditions": [
+      "Only while the story takes you there (reported in Chapter 5)."
+     ],
+     "sources": [
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 5,
+      "untilChapter": null,
+      "missable": "unknown",
+      "sources": [
+       "finalboss-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": 48.5,
+      "y": -1081.4,
+      "precision": "area",
+      "landmark": "Pegassi Residences South Tower, Tequesta Retreat",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L130"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-children-of-wizard-wang",
+   "name": "Children of Wizard Wang",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-children-of-wizard-wang--dr-froogal",
+     "kind": "primary",
+     "place": "Dr Froogal",
+     "area": "Stockyard",
+     "region": "Vice City",
+     "hint": "Clothing store; table in the back area.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-children-of-wizard-wang--starlet-motel",
+     "kind": "alternate",
+     "place": "Starlet Motel",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "Kitchen and cafeteria area.",
+     "conditions": [
+      "Chapter 2: read it before you check out."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 2,
+      "untilChapter": 2,
+      "missable": "unknown",
+      "note": "Guides say to read it before checking out; one guide says the motel can be revisited later.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": -5366.4,
+      "y": 3479.7,
+      "precision": "landmark",
+      "landmark": "Starlet Motel, Historic Route 628, Kelly County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L304"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-lethal-by-design",
+   "name": "Lethal By Design",
+   "subtitle": "A Liberty City Memoir",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-lethal-by-design--ocean-beach-apartment",
+     "kind": "primary",
+     "place": "Apartment block on the north side of the park",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Square building southwest of WHS; third-floor northeast apartment, in the bedroom.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-lethal-by-design--jasons-house",
+     "kind": "alternate",
+     "place": "Jason's House",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Living room table.",
+     "conditions": [
+      "Only during Chapter 1. Other copies of this title stay available."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading",
+      "niadb-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 1,
+      "untilChapter": 1,
+      "missable": "permanent",
+      "note": "This copy only. Other copies of the title stay available.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": -2351.5,
+      "y": -5530,
+      "precision": "landmark",
+      "landmark": "Jason's House, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L266"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-endowed",
+   "name": "Endowed",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "gtaboss-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-endowed--leaf-links-house",
+     "kind": "primary",
+     "place": "Northernmost house",
+     "area": "Leaf Links",
+     "region": "Vice Beach",
+     "hint": "Back of the house, on the couch by the pool.",
+     "conditions": [
+      "A guard is posted; get in and out quickly."
+     ],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-endowed--rialto-islands",
+     "kind": "alternate",
+     "place": "Rialto Islands",
+     "area": "Rialto Islands",
+     "region": "Vice Beach",
+     "hint": "Reported in this area.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-endowed--waning-sands-pay-n-spray",
+     "kind": "alternate",
+     "place": "Near the Pay 'n' Spray",
+     "area": "Waning Sands",
+     "region": "Leonard County",
+     "hint": "Close to the spray shop.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-endowed--washington-beach-xero",
+     "kind": "alternate",
+     "place": "Near Xero Gas",
+     "area": "Washington Beach",
+     "region": "Vice Beach",
+     "hint": "Close to the gas station.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-help-me-help-you-help-me",
+   "name": "Help Me Help You Help Me",
+   "subtitle": "The Pyramid of Success",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-help-me-help-you-help-me--belville-house",
+     "kind": "primary",
+     "place": "House north of Peewees",
+     "area": "Belville",
+     "region": "Leonard County",
+     "hint": "Living room of the house just right of Andy's.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1385.3,
+      "y": 2879.8,
+      "precision": "landmark",
+      "landmark": "Peewees, Belville",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3873"
+     }
+    },
+    {
+     "id": "mbc-help-me-help-you-help-me--starlet-motel",
+     "kind": "alternate",
+     "place": "Starlet Motel",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "In reception.",
+     "conditions": [
+      "Chapter 2: read it before you check out."
+     ],
+     "sources": [
+      "finalboss-reading",
+      "thedroidguy-reading"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": 2,
+      "untilChapter": 2,
+      "missable": "unknown",
+      "note": "Guides say to read it before checking out; one guide says the motel can be revisited later.",
+      "sources": [
+       "finalboss-reading",
+       "thedroidguy-reading"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": -5366.4,
+      "y": 3479.7,
+      "precision": "landmark",
+      "landmark": "Starlet Motel, Historic Route 628, Kelly County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L304"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-the-johnsons",
+   "name": "The Johnsons",
+   "subtitle": "Halloween Special",
+   "group": "comics",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-the-johnsons--alpha-gas",
+     "kind": "primary",
+     "place": "Alpha gas station store",
+     "area": "Gellhorn",
+     "region": "Kelly County",
+     "hint": "Magazine rack, northeast of the Starlet Motel.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -5281.1,
+      "y": 3587.5,
+      "precision": "landmark",
+      "landmark": "Alpha Gas Station, Historic Route 628, Kelly County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L308"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-11-59",
+   "name": "11:59",
+   "subtitle": "Survivalist Culture",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "gtaboss-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-11-59--eager-beaver-express",
+     "kind": "primary",
+     "place": "Eager Beaver Express",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "Magazine rack.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6350.9,
+      "y": 2735.6,
+      "precision": "landmark",
+      "landmark": "Eager Beaver Express, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L91"
+     }
+    },
+    {
+     "id": "mbc-11-59--a-roamer-wild-coffee",
+     "kind": "alternate",
+     "place": "A-Roamer Wild Coffee",
+     "area": "Mount Kalaga National Park",
+     "region": "Lummox County",
+     "hint": "At the coffee stand.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-11-59--peacock-bay-marina",
+     "kind": "alternate",
+     "place": "Near Peacock Bay Marina",
+     "area": "Peacock Bay",
+     "region": "Vice City",
+     "hint": "Close to the marina.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-foiled",
+   "name": "Foiled",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "gtaboss-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "conflicts": [
+    "Guides place Foiled in different spots; each spot lists the guides that report it."
+   ],
+   "spawns": [
+    {
+     "id": "mbc-foiled--eager-beaver-express",
+     "kind": "primary",
+     "place": "Eager Beaver Express",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "Magazine rack.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "gtawiki-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6350.9,
+      "y": 2735.6,
+      "precision": "landmark",
+      "landmark": "Eager Beaver Express, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L91"
+     }
+    },
+    {
+     "id": "mbc-foiled--belville-garage",
+     "kind": "alternate",
+     "place": "Garage west of Andy's house",
+     "area": "Belville",
+     "region": "Leonard County",
+     "hint": "Northern row; break into the garage, on the bed.",
+     "conditions": [
+      "The garage has to be broken open."
+     ],
+     "sources": [
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-foiled--gullet-marsh-compound",
+     "kind": "alternate",
+     "place": "Fishing compound west of Gullet Marsh",
+     "area": "Gullet Marsh",
+     "region": "Mariana County",
+     "hint": "Reported by one guide.",
+     "conditions": [],
+     "sources": [
+      "thedroidguy-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-foiled--belville-police",
+     "kind": "alternate",
+     "place": "Belville Police Station",
+     "area": "Belville",
+     "region": "Leonard County",
+     "hint": "Inside the station.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1451.8,
+      "y": 2860.5,
+      "precision": "landmark",
+      "landmark": "Belville Police, Belville",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3870"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-manly-gaze",
+   "name": "Manly Gaze",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "gtaboss-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-manly-gaze--scrumpys-orchard",
+     "kind": "primary",
+     "place": "Farmer Scrumpy's Apple Orchard",
+     "area": "Manifest Canyon",
+     "region": "Kelly County",
+     "hint": "Climb the tractor to reach the open back door of the main building; on a barrel.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading",
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "mbc-the-cowboys-prayer-is-to-die-young",
+   "name": "The Cowboy's Prayer Is to Die Young",
+   "group": "books",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "finalboss-reading",
+    "thedroidguy-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "conflicts": [
+    "Guides place this book in different spots; each spot lists the guides that report it."
+   ],
+   "spawns": [
+    {
+     "id": "mbc-the-cowboys-prayer-is-to-die-young--jacobs-tavern",
+     "kind": "primary",
+     "place": "Jacob's Tavern",
+     "area": "Millport",
+     "region": "Lummox County",
+     "hint": "On a table in the bar.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1103.4,
+      "y": 6481.4,
+      "precision": "landmark",
+      "landmark": "Jacob's Tavern Bar, Millport",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3398"
+     }
+    },
+    {
+     "id": "mbc-the-cowboys-prayer-is-to-die-young--moreau-taco-bomb",
+     "kind": "alternate",
+     "place": "Building north of Taco Bomb",
+     "area": "Moreau",
+     "region": "Lummox County",
+     "hint": "Unmarked building north of the West Kalaga Taco Bomb.",
+     "conditions": [],
+     "sources": [
+      "finalboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-the-cowboys-prayer-is-to-die-young--grayson-motel",
+     "kind": "alternate",
+     "place": "Grayson Motel",
+     "area": "Moreau",
+     "region": "Lummox County",
+     "hint": "In reception.",
+     "conditions": [],
+     "sources": [
+      "thedroidguy-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -4256.9,
+      "y": 7351.6,
+      "precision": "landmark",
+      "landmark": "Grayson Motel, Lummox County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mbc-trigger-happy",
+   "name": "Trigger Happy",
+   "subtitle": "Gun magazine",
+   "group": "magazines",
+   "spoiler": false,
+   "sources": [
+    "powerpyx-reading",
+    "gtawiki-reading",
+    "gtaboss-reading",
+    "niadb-reading"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Examine a copy and read it. Any one copy counts; extra copies add nothing.",
+    "sources": [
+     "powerpyx-reading",
+     "gtaboss-reading"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Copies tied to story places go away with their chapter, but every title has copies elsewhere.",
+    "sources": [
+     "powerpyx-reading"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "mbc-trigger-happy--millport-logging-camp",
+     "kind": "primary",
+     "place": "Logging camp north of Millport",
+     "area": "Millport",
+     "region": "Lummox County",
+     "hint": "Small construction office; on the counter.",
+     "conditions": [],
+     "sources": [
+      "powerpyx-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-trigger-happy--pollo-diablo-millport",
+     "kind": "alternate",
+     "place": "Pollo Diablo",
+     "area": "Millport",
+     "region": "Lummox County",
+     "hint": "At the restaurant.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-trigger-happy--key-lento-police",
+     "kind": "alternate",
+     "place": "Key Lento Police Station",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Inside the station.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "mbc-trigger-happy--port-gellhorn-house",
+     "kind": "alternate",
+     "place": "House on the west side",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "On a floral couch.",
+     "conditions": [],
+     "sources": [
+      "gtaboss-reading"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  }
+ ]
+}

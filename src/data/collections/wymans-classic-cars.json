@@ -1,0 +1,735 @@
+{
+ "schema": 1,
+ "id": "wymans-classic-cars",
+ "revision": 3,
+ "updated": "2026-12-11",
+ "category": "vehicles",
+ "title": "Wyman's Classic Cars",
+ "shortTitle": "Wyman's cars",
+ "description": "Classic project cars Wyman rebuilds from wrecks you scan. Each car counts once; its wreck scans, fee and pick-up are tracked as steps.",
+ "kicker": "Vehicle collection",
+ "icon": "car",
+ "mapAction": "Show wreck",
+ "itemNoun": {
+  "one": "car",
+  "many": "cars"
+ },
+ "locationNoun": {
+  "one": "wreck",
+  "many": "wrecks"
+ },
+ "completion": {
+  "label": "Restored",
+  "action": "Mark restored",
+  "undoAction": "Mark not restored"
+ },
+ "stages": [
+  {
+   "id": "fee-paid",
+   "label": "Fee paid"
+  },
+  {
+   "id": "collected",
+   "label": "Picked up from Wyman"
+  }
+ ],
+ "total": {
+  "count": 5,
+  "status": "reported",
+  "note": "Every guide lists five cars and 15 wrecks (3 + 3 + 4 + 5, and none for the Deviant). Not yet confirmed in-game for this app."
+ },
+ "availability": {
+  "fromChapter": 2,
+  "untilChapter": null,
+  "missable": "unknown",
+  "editions": [
+   "Ultimate Edition"
+  ],
+  "requires": [
+   "Meet Wyman at the Starlet Motel, finish the story mission \"Thrillbillies\", then collect the '67 Vapid Dominator Buggy from his garage in Watson Bay. He then texts about the first car."
+  ],
+  "note": "Standard Edition players can meet Wyman but not do his cars; guides say upgrading later still lets you start. In-game progress: Exploration › Find Cars for Wyman.",
+  "sources": [
+   "rockstar-editions",
+   "pushsquare-wyman",
+   "gamesradar-wyman",
+   "gtawiki",
+   "gameshedge",
+   "gamesfuze",
+   "metaforge",
+   "droidguy"
+  ]
+ },
+ "unlock": "Ultimate Edition only. Starts in Chapter 2 after \"Thrillbillies\", once you collect the Dominator Buggy from Wyman.",
+ "conflicts": [
+  "Scan payments differ: $50 per scan (GamesHedge) or $200 per part (GTA Wiki). Most guides give $1,500 per restored car.",
+  "Whether the collection counts toward 100% completion is unconfirmed: MetaForge says it does, Push Square doesn't list it.",
+  "One unconfirmed report (PowerPyx, via The Droid Guy) says starting the cars very late in the story, possibly Chapter 4, can block the first payment. Starting in Chapter 2 or 3 avoids the risk."
+ ],
+ "sources": [
+  {
+   "id": "rockstar-editions",
+   "publisher": "Rockstar Games Support",
+   "title": "Grand Theft Auto VI Platforms, Editions, and Versions",
+   "url": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/",
+   "retrieved": "2026-12-10",
+   "note": "Official. Lists the Classic Car Collection and the '67 Vapid Dominator Buggy as Ultimate Edition content. Does not name Wyman."
+  },
+  {
+   "id": "pushsquare-wyman",
+   "publisher": "Push Square",
+   "title": "GTA 6: Wyman's classic car locations",
+   "url": "https://pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "vgc-wyman",
+   "publisher": "VGC",
+   "title": "GTA 6: Full Find Cars for Wyman mission walkthrough",
+   "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
+   "retrieved": "2026-12-10",
+   "note": "Does not mention the edition restriction."
+  },
+  {
+   "id": "gamesradar-wyman",
+   "publisher": "GamesRadar+",
+   "title": "GTA 6 Wyman's cars",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wymans-cars/",
+   "retrieved": "2026-12-10",
+   "note": "Cars, edition and process only; no wreck locations."
+  },
+  {
+   "id": "gtawiki",
+   "publisher": "GTA Wiki",
+   "title": "Wyman's Cars",
+   "url": "https://gta.wiki/w/Wyman_Car_Collection",
+   "retrieved": "2026-12-10",
+   "note": "Community wiki; names the manufacturers and years."
+  },
+  {
+   "id": "gameshedge",
+   "publisher": "GamesHedge",
+   "title": "GTA 6 Wyman's car scans guide",
+   "url": "https://www.gameshedge.com/gta-6-wymans-cars-scans-guide/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gamesfuze",
+   "publisher": "GamesFuze",
+   "title": "GTA 6: All classic vehicle parts for Wyman locations",
+   "url": "https://gamesfuze.com/locations/gta-6-all-classic-vehicle-parts-for-wyman-locations/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "metaforge",
+   "publisher": "MetaForge",
+   "title": "GTA 6 Wyman's cars: classic car locations",
+   "url": "https://metaforge.app/gta-6/gta-6-wymans-cars-classic-car-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "droidguy",
+   "publisher": "The Droid Guy",
+   "title": "GTA 6 Wyman's Classic Cars: all 5 cars and scrap locations",
+   "url": "https://thedroidguy.com/gta-6-wymans-classic-cars-locations-1303879",
+   "retrieved": "2026-12-10",
+   "note": "Compares Push Square with PowerPyx; PowerPyx itself was not read directly."
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-11",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the wreck. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
+  }
+ ],
+ "items": [
+  {
+   "id": "wcc-sirius-transgressor",
+   "name": "'67 Transgressor",
+   "manufacturer": "Sirius",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-wyman",
+    "vgc-wyman",
+    "gamesradar-wyman",
+    "gtawiki",
+    "gameshedge",
+    "gamesfuze",
+    "metaforge",
+    "droidguy"
+   ],
+   "notes": [
+    "The restored car is reported as the \"Axanthic Transgressor\" (one guide)."
+   ],
+   "acquisition": {
+    "method": "scan",
+    "text": "Scan all three wrecks with the WAiNK phone app, in any order. Pay Wyman's mechanic fee when he asks for it through BuckMe, then pick up the restored car at his scrapyard.",
+    "sources": [
+     "pushsquare-wyman",
+     "vgc-wyman",
+     "gameshedge",
+     "gamesfuze",
+     "droidguy"
+    ]
+   },
+   "locationRule": "all",
+   "spawns": [
+    {
+     "id": "wcc-sirius-transgressor--tanglewood-trailer-park",
+     "kind": "required",
+     "place": "Tanglewood Ln trailer park",
+     "area": "Port Gellhorn",
+     "region": null,
+     "hint": "On a concrete pad in the middle of the trailer park, a short walk north-west of Dunk's trailer. Pigs wander nearby.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6434.7,
+      "y": 3690.3,
+      "precision": "landmark",
+      "landmark": "Dunk's Trailer, Tanglewood Ln, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3956"
+     }
+    },
+    {
+     "id": "wcc-sirius-transgressor--gellhorn-ave-garage",
+     "kind": "required",
+     "place": "Garage behind a blue house, Gellhorn Ave",
+     "area": "Port Gellhorn",
+     "region": null,
+     "hint": "Northern Port Gellhorn: an open garage behind a blue house decorated with sunflowers.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6288.8,
+      "y": 4494.9,
+      "precision": "area",
+      "landmark": "?, Gellhorn Ave, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L967"
+     }
+    },
+    {
+     "id": "wcc-sirius-transgressor--south-port-gellhorn",
+     "kind": "required",
+     "place": "Behind a hut, southern Port Gellhorn",
+     "area": "Port Gellhorn",
+     "region": null,
+     "hint": "Southern tip of town, down the dirt road past Dirt Merchants. The wreck is behind a small wooden building by the back fence.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6350.9,
+      "y": 2735.6,
+      "precision": "area",
+      "landmark": "Eager Beaver Express, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L91"
+     },
+     "conflicts": [
+      "VGC describes this spot from Bargain World and Eager Beaver Express instead of Dirt Merchants."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wcc-vapid-riata",
+   "name": "'70 Riata",
+   "manufacturer": "Vapid",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-wyman",
+    "vgc-wyman",
+    "gamesradar-wyman",
+    "gtawiki",
+    "gameshedge",
+    "gamesfuze",
+    "metaforge",
+    "droidguy"
+   ],
+   "notes": [
+    "The restored car is reported as the \"Survivor Riata\" (one guide)."
+   ],
+   "acquisition": {
+    "method": "scan",
+    "text": "Scan all three wrecks with the WAiNK phone app, in any order. Pay Wyman's mechanic fee when he asks for it through BuckMe, then pick up the restored car at his scrapyard.",
+    "sources": [
+     "pushsquare-wyman",
+     "vgc-wyman",
+     "gameshedge",
+     "gamesfuze",
+     "droidguy"
+    ],
+    "requires": [
+     "Wyman asks for one car at a time: finish the '67 Transgressor first."
+    ]
+   },
+   "locationRule": "all",
+   "spawns": [
+    {
+     "id": "wcc-vapid-riata--key-lento-stilt-house",
+     "kind": "required",
+     "place": "Under a stilt house, Key Lento",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Near the police station and impound on the main road. The wreck sits under a stilt house by the water.",
+     "conditions": [
+      "Police are close by."
+     ],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": null,
+     "conflicts": [
+      "Guides use different landmarks: the Christmas house and police impound, the Key Lento mini mart, or (VGC) west of the Wonder Whale shop."
+     ]
+    },
+    {
+     "id": "wcc-vapid-riata--southwind-carport",
+     "kind": "required",
+     "place": "Carport at the end of Cangrejo St",
+     "area": "Southwind",
+     "region": "Mariana County",
+     "hint": "Cross from Key Lento to Southwind and head for the water past the Xero station. The wreck is under a stilt house carport.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6378.2,
+      "y": -6399.7,
+      "precision": "landmark",
+      "landmark": "Xero Gas Station, Southwind",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4811"
+     }
+    },
+    {
+     "id": "wcc-vapid-riata--shoeless-keys-gas-station",
+     "kind": "required",
+     "place": "Abandoned gas station, Old Fort Rd",
+     "area": "Shoeless Keys",
+     "region": "Mariana County",
+     "hint": "Behind the old gas station building on Old Fort Rd, north of the Grassrivers cafe.",
+     "conditions": [
+      "Guides warn of heavy police patrols here."
+     ],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2594.3,
+      "y": -4510.7,
+      "precision": "area",
+      "landmark": "?, Old Fort Rd, Mariana County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L5270"
+     },
+     "conflicts": [
+      "GTA Wiki places it north of the Grassrivers Visitor Center; other guides say north of Grassrivers Cafe & Deli."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wcc-declasse-mamba-gt",
+   "name": "'64 Mamba GT",
+   "manufacturer": "Declasse",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-wyman",
+    "vgc-wyman",
+    "gamesradar-wyman",
+    "gtawiki",
+    "gameshedge",
+    "gamesfuze",
+    "metaforge",
+    "droidguy"
+   ],
+   "notes": [
+    "The restored car is reported as the \"Endurance Mamba GT\" (one guide)."
+   ],
+   "acquisition": {
+    "method": "scan",
+    "text": "Scan all four wrecks with the WAiNK phone app, in any order. Pay Wyman's mechanic fee when he asks for it through BuckMe, then pick up the restored car at his scrapyard.",
+    "sources": [
+     "pushsquare-wyman",
+     "vgc-wyman",
+     "gameshedge",
+     "gamesfuze",
+     "droidguy"
+    ],
+    "requires": [
+     "Wyman asks for one car at a time: finish the '70 Riata first."
+    ]
+   },
+   "locationRule": "all",
+   "spawns": [
+    {
+     "id": "wcc-declasse-mamba-gt--prison-farmhouse",
+     "kind": "required",
+     "place": "Farmhouse garage north of the state prison",
+     "area": "Gellhorn",
+     "region": "Kelly County",
+     "hint": "Lone farmhouse on a hill north of Leonida State Prison. Open the separate garage.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "wcc-declasse-mamba-gt--ambrosia-alley-garage",
+     "kind": "required",
+     "place": "Alley garage behind the Xero station",
+     "area": "Ambrosia",
+     "region": null,
+     "hint": "Walk into the alley behind the shops south of the Xero station and open the garage door about halfway along.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2667.2,
+      "y": 4148.8,
+      "precision": "landmark",
+      "landmark": "Xero Gas Station, Ambrosia",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L406"
+     }
+    },
+    {
+     "id": "wcc-declasse-mamba-gt--thrillbilly-pond",
+     "kind": "required",
+     "place": "Pond at the Thrillbilly Mud Club",
+     "area": "Thrillbilly Mud Club",
+     "region": "Kelly County",
+     "hint": "Half sunk in the small pond beside the dirt track. You can scan it from the bank.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -4006.6,
+      "y": 4756.3,
+      "precision": "landmark",
+      "landmark": "Thrillbilly Mud Club, Route 32, Kelly County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L512"
+     }
+    },
+    {
+     "id": "wcc-declasse-mamba-gt--moreau-broken-bridge",
+     "kind": "required",
+     "place": "Below the broken bridge, northern Moreau",
+     "area": "Moreau",
+     "region": null,
+     "hint": "Old road near Bonanza and Buck Creek. Climb down to the water under the collapsed wooden bridge.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "wcc-reynolds-kit-car",
+   "name": "Kit Car",
+   "manufacturer": "Reynolds",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-wyman",
+    "vgc-wyman",
+    "gamesradar-wyman",
+    "gtawiki",
+    "gameshedge",
+    "gamesfuze",
+    "metaforge",
+    "droidguy"
+   ],
+   "notes": [
+    "The restored car is reported as the \"Revival Kit Car\" (one guide)."
+   ],
+   "acquisition": {
+    "method": "scan",
+    "text": "Scan all five wrecks with the WAiNK phone app, in any order. Pay Wyman's mechanic fee when he asks for it through BuckMe, then pick up the restored car at his scrapyard.",
+    "sources": [
+     "pushsquare-wyman",
+     "vgc-wyman",
+     "gameshedge",
+     "gamesfuze",
+     "droidguy"
+    ],
+    "requires": [
+     "Wyman asks for one car at a time: finish the '64 Mamba GT first.",
+     "The Cut-Off Tool for the Wild Hog Point wreck (Chapter 3 mission \"Meet the Heders\")"
+    ]
+   },
+   "locationRule": "all",
+   "spawns": [
+    {
+     "id": "wcc-reynolds-kit-car--willies-service-center",
+     "kind": "required",
+     "place": "Willie's Service Center, SW 7th Ave",
+     "area": "Salton",
+     "region": "Vice City",
+     "hint": "Locked garage north of the 7th Avenue Garage. Breaking in sets off an alarm.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1405.9,
+      "y": -682.8,
+      "precision": "area",
+      "landmark": "7th Avenue Garage, 7th Ave, Salton",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1268"
+     }
+    },
+    {
+     "id": "wcc-reynolds-kit-car--casanova-island-gate",
+     "kind": "required",
+     "place": "Gated driveway, north Casanova Island",
+     "area": "Casanova Island",
+     "region": null,
+     "hint": "North side of the island, beside an empty plot. Push open the gate to reach the wreck.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "wcc-reynolds-kit-car--wild-hog-point-container",
+     "kind": "required",
+     "place": "Shipping container on the beach",
+     "area": "Wild Hog Point",
+     "region": "Kelly County",
+     "hint": "West of Port Gellhorn past the airstrip: a lone Scoop shipping container on the shore. Cut it open.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -7562.9,
+      "y": 3276.6,
+      "precision": "area",
+      "landmark": "Wild Hog Point, Kelly County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3434"
+     },
+     "availability": {
+      "fromChapter": 3,
+      "untilChapter": null,
+      "missable": "unknown",
+      "requires": [
+       "The Cut-Off Tool from the Chapter 3 story mission \"Meet the Heders\""
+      ],
+      "note": "The container stays shut until you have the tool.",
+      "sources": [
+       "gamesfuze",
+       "metaforge",
+       "droidguy"
+      ]
+     }
+    },
+    {
+     "id": "wcc-reynolds-kit-car--behind-donnies-auto-repair",
+     "kind": "required",
+     "place": "Behind Donnie's Auto Repair",
+     "area": "Watson Bay",
+     "region": "Mariana County",
+     "hint": "In the alley behind the shop, next to the Pay 'n' Spray.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -4953.5,
+      "y": -3459.8,
+      "precision": "landmark",
+      "landmark": "Donnie's Auto Repair, Watson Bay",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L776"
+     }
+    },
+    {
+     "id": "wcc-reynolds-kit-car--capri-garage",
+     "kind": "required",
+     "place": "Garage of a large house, north-west Capri",
+     "area": "Capri",
+     "region": null,
+     "hint": "Upscale street opposite a construction site. Break into the garage at the end of the driveway.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-wyman",
+      "gtawiki",
+      "gameshedge",
+      "gamesfuze",
+      "metaforge",
+      "droidguy",
+      "vgc-wyman"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "wcc-schyster-deviant",
+   "name": "'72 Deviant",
+   "manufacturer": "Schyster",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-wyman",
+    "gamesradar-wyman",
+    "gtawiki",
+    "gameshedge",
+    "metaforge",
+    "droidguy"
+   ],
+   "notes": [
+    "Reported as the \"Born Free Deviant\" (two guides)."
+   ],
+   "acquisition": {
+    "method": "purchase",
+    "text": "No wrecks. Some time after the Kit Car, Wyman calls with an offer. Pay his BuckMe request, then open the barn door at his scrapyard to get the car.",
+    "sources": [
+     "pushsquare-wyman",
+     "gamesradar-wyman",
+     "gameshedge",
+     "metaforge",
+     "droidguy"
+    ],
+    "requires": [
+     "Finish the Kit Car first and let some in-game time pass."
+    ]
+   },
+   "conflicts": [
+    "Guides disagree on the price: $1,000 (Push Square, PowerPyx) or $1,500 (GamesRadar+, GamesHedge)."
+   ],
+   "spawns": []
+  }
+ ]
+}

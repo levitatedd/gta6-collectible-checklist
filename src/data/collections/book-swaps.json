@@ -1,0 +1,417 @@
+{
+ "schema": 1,
+ "id": "book-swaps",
+ "revision": 3,
+ "updated": "2026-12-11",
+ "category": "reading",
+ "title": "Book Swaps",
+ "shortTitle": "Book swaps",
+ "icon": "book",
+ "kicker": "Reading collection",
+ "mapAction": "Show book swap",
+ "description": "Little libraries around Leonida, each holding one \"pick your path\" book by H. C. Griggs. Read it and put it back.",
+ "itemNoun": {
+  "one": "book swap",
+  "many": "book swaps"
+ },
+ "completion": {
+  "label": "Read",
+  "action": "Mark read",
+  "undoAction": "Mark not read"
+ },
+ "total": {
+  "count": 7,
+  "status": "reported",
+  "note": "Five guides agree on all seven. Not yet confirmed in-game for this app."
+ },
+ "conflicts": [
+  "None of the swap corners matches a GTADB landmark, so the swaps have no map markers yet. Use the street corners in each hint."
+ ],
+ "unlock": "One guide says book swaps open after the mission \"Gone Fishing\". Progress shows in the game under Collections › Exploration › Book Swaps, as a count only.",
+ "sources": [
+  {
+   "id": "gamesgg-swaps",
+   "publisher": "games.gg",
+   "title": "Grand Theft Auto 6 Book Swap Locations: All 7 Little Libraries",
+   "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-book-swap-locations-all-7-little-libraries/",
+   "retrieved": "2026-12-10",
+   "note": "States that 30 of the 34 reading items are needed for 100%."
+  },
+  {
+   "id": "holdtoreset-swaps",
+   "publisher": "Hold To Reset",
+   "title": "Where to Find All 7 Book Swaps in GTA 6",
+   "url": "https://holdtoreset.com/where-to-find-all-7-book-swaps-in-gta-6/",
+   "retrieved": "2026-12-10",
+   "note": "Describes how a swap is completed and the 30 of 34 requirement."
+  },
+  {
+   "id": "powerpyx-swaps",
+   "publisher": "PowerPyx",
+   "title": "GTA 6 All Book Swap Locations",
+   "url": "https://www.powerpyx.com/?p=374114",
+   "retrieved": "2026-12-10",
+   "note": "Town for each swap."
+  },
+  {
+   "id": "gtawiki-swaps",
+   "publisher": "gta.wiki",
+   "title": "Book Swaps",
+   "url": "https://gta.wiki/w/Book_Swaps",
+   "retrieved": "2026-12-10",
+   "note": "Titles, genres and author. The wiki marks its location section as unfinished."
+  },
+  {
+   "id": "finalboss-swaps",
+   "publisher": "Final Boss",
+   "title": "GTA 6 Books, Magazines and Comics: Pickup Route and All 7 Book Swaps",
+   "url": "https://finalboss.io/gta-6-magazine-book-comic-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-11",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org (map/data/6/landmarks.json). Positions are the landmark, not the exact spot. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
+  }
+ ],
+ "items": [
+  {
+   "id": "bs-the-wizards-ruin-loud-clap-of-the-night",
+   "name": "The Wizard's Ruin: Loud Clap of the Night",
+   "subtitle": "Fantasy · Pick Your Path",
+   "spoiler": false,
+   "sources": [
+    "gamesgg-swaps",
+    "holdtoreset-swaps",
+    "powerpyx-swaps",
+    "gtawiki-swaps",
+    "finalboss-swaps"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "swap",
+    "text": "Open the little library, take the book out, read or skip through it, then put it back. Putting it back is what counts. You do not need a book of your own.",
+    "sources": [
+     "holdtoreset-swaps",
+     "gamesgg-swaps"
+    ]
+   },
+   "conflicts": [
+    "gta.wiki spells the subtitle \"Loud Clap of Night\"."
+   ],
+   "spawns": [
+    {
+     "id": "bs-the-wizards-ruin-loud-clap-of-the-night--watson-bay",
+     "kind": "primary",
+     "place": "White house at Beaumont Ave and Longship Dr",
+     "area": "Watson Bay",
+     "region": "Mariana County",
+     "hint": "In the mailbox-style box outside the house.",
+     "conditions": [],
+     "sources": [
+      "gamesgg-swaps",
+      "holdtoreset-swaps",
+      "powerpyx-swaps",
+      "finalboss-swaps"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -5236.7,
+      "y": -3447.4,
+      "precision": "area",
+      "landmark": "Captain's Pier, Longship Dr, Watson Bay",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L724"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bs-killer-prom",
+   "name": "Killer Prom",
+   "subtitle": "Horror · Pick Your Path",
+   "spoiler": false,
+   "sources": [
+    "gamesgg-swaps",
+    "holdtoreset-swaps",
+    "powerpyx-swaps",
+    "gtawiki-swaps",
+    "finalboss-swaps"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "swap",
+    "text": "Open the little library, take the book out, read or skip through it, then put it back. Putting it back is what counts. You do not need a book of your own.",
+    "sources": [
+     "holdtoreset-swaps",
+     "gamesgg-swaps"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "bs-killer-prom--key-lento",
+     "kind": "primary",
+     "place": "Dolphin Drive, northeast Key Lento",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Turtle-shaped box by the road, outside a blue house.",
+     "conditions": [],
+     "sources": [
+      "gamesgg-swaps",
+      "holdtoreset-swaps",
+      "powerpyx-swaps",
+      "finalboss-swaps"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2004.1,
+      "y": -5189.8,
+      "precision": "area",
+      "landmark": "Hamilton Private Health Clinic, Dolphin Dr, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L875"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bs-thighlander-a-tale-of-true-scotsmen",
+   "name": "Thighlander: A Tale of True Scotsmen",
+   "subtitle": "Romance · Pick Your Path",
+   "spoiler": false,
+   "sources": [
+    "gamesgg-swaps",
+    "holdtoreset-swaps",
+    "powerpyx-swaps",
+    "gtawiki-swaps",
+    "finalboss-swaps"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "swap",
+    "text": "Open the little library, take the book out, read or skip through it, then put it back. Putting it back is what counts. You do not need a book of your own.",
+    "sources": [
+     "holdtoreset-swaps",
+     "gamesgg-swaps"
+    ]
+   },
+   "conflicts": [
+    "gta.wiki gives the title as \"Thighlander: Tale of a True Scotsman\"."
+   ],
+   "spawns": [
+    {
+     "id": "bs-thighlander-a-tale-of-true-scotsmen--southside",
+     "kind": "primary",
+     "place": "SW 3rd Ave and SW 12th Ave",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Around the corner from a red house.",
+     "conditions": [],
+     "sources": [
+      "gamesgg-swaps",
+      "holdtoreset-swaps",
+      "powerpyx-swaps",
+      "finalboss-swaps"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "bs-goodnight-dollface-goodnight",
+   "name": "Goodnight, Dollface, Goodnight",
+   "subtitle": "Mystery · Pick Your Path",
+   "spoiler": false,
+   "sources": [
+    "gamesgg-swaps",
+    "holdtoreset-swaps",
+    "powerpyx-swaps",
+    "gtawiki-swaps",
+    "finalboss-swaps"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "swap",
+    "text": "Open the little library, take the book out, read or skip through it, then put it back. Putting it back is what counts. You do not need a book of your own.",
+    "sources": [
+     "holdtoreset-swaps",
+     "gamesgg-swaps"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "bs-goodnight-dollface-goodnight--vespucci-island",
+     "kind": "primary",
+     "place": "Neptune Cir and Rialto Cswy",
+     "area": "Vespucci Island",
+     "region": "Vice Beach",
+     "hint": "Lighthouse-shaped box in front of the villa, middle of the island.",
+     "conditions": [],
+     "sources": [
+      "gamesgg-swaps",
+      "holdtoreset-swaps",
+      "powerpyx-swaps",
+      "finalboss-swaps"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 581.2,
+      "y": 1164.6,
+      "precision": "area",
+      "landmark": "?, Neptune Cir, Vespucci Island",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1213"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bs-outback-gas-junkie",
+   "name": "Outback Gas Junkie",
+   "subtitle": "Survival · Pick Your Path",
+   "spoiler": false,
+   "sources": [
+    "gamesgg-swaps",
+    "holdtoreset-swaps",
+    "powerpyx-swaps",
+    "gtawiki-swaps",
+    "finalboss-swaps"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "swap",
+    "text": "Open the little library, take the book out, read or skip through it, then put it back. Putting it back is what counts. You do not need a book of your own.",
+    "sources": [
+     "holdtoreset-swaps",
+     "gamesgg-swaps"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "bs-outback-gas-junkie--waning-sands",
+     "kind": "primary",
+     "place": "Mamey Cir",
+     "area": "Waning Sands",
+     "region": "Leonard County",
+     "hint": "Mushroom-shaped box outside a cream-coloured house in the southern suburb.",
+     "conditions": [],
+     "sources": [
+      "gamesgg-swaps",
+      "holdtoreset-swaps",
+      "powerpyx-swaps",
+      "finalboss-swaps"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -25,
+      "y": 3602.3,
+      "precision": "area",
+      "landmark": "?, Mamey Cir, Waning Sands",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4156"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bs-humanity-vs-space",
+   "name": "Humanity vs Space",
+   "subtitle": "Sci-fi · Pick Your Path",
+   "spoiler": false,
+   "sources": [
+    "gamesgg-swaps",
+    "holdtoreset-swaps",
+    "powerpyx-swaps",
+    "gtawiki-swaps",
+    "finalboss-swaps"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "swap",
+    "text": "Open the little library, take the book out, read or skip through it, then put it back. Putting it back is what counts. You do not need a book of your own.",
+    "sources": [
+     "holdtoreset-swaps",
+     "gamesgg-swaps"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "bs-humanity-vs-space--ambrosia",
+     "kind": "primary",
+     "place": "Reservoir St, by Lake Leonida",
+     "area": "Ambrosia",
+     "region": "Kelly County",
+     "hint": "Boat-shaped box beside two trees on the southwest shore.",
+     "conditions": [],
+     "sources": [
+      "gamesgg-swaps",
+      "holdtoreset-swaps",
+      "powerpyx-swaps",
+      "finalboss-swaps"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "bs-badlands-revenge-ride-like-hell",
+   "name": "Badlands Revenge: Ride Like Hell",
+   "subtitle": "Western · Pick Your Path",
+   "spoiler": false,
+   "sources": [
+    "gamesgg-swaps",
+    "holdtoreset-swaps",
+    "powerpyx-swaps",
+    "gtawiki-swaps",
+    "finalboss-swaps"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "swap",
+    "text": "Open the little library, take the book out, read or skip through it, then put it back. Putting it back is what counts. You do not need a book of your own.",
+    "sources": [
+     "holdtoreset-swaps",
+     "gamesgg-swaps"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "bs-badlands-revenge-ride-like-hell--capri",
+     "kind": "primary",
+     "place": "Fortuna St and Viola St",
+     "area": "Capri",
+     "region": "Mariana County",
+     "hint": "Casket-shaped box in front of the Halloween house, downtown.",
+     "conditions": [],
+     "sources": [
+      "gamesgg-swaps",
+      "holdtoreset-swaps",
+      "powerpyx-swaps",
+      "finalboss-swaps"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6642.9,
+      "y": 43.3,
+      "precision": "landmark",
+      "landmark": "Halloween House, Fortuna St, Capri",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3844"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1206 @@
+{
+ "schema": 1,
+ "id": "style-magazines",
+ "revision": 1,
+ "updated": "2026-12-10",
+ "category": "styles",
+ "title": "Style Magazines",
+ "shortTitle": "Style magazines",
+ "icon": "book",
+ "kicker": "Discovered styles",
+ "mapAction": "Show magazine",
+ "description": "Magazines you scan with the WAiNK app to unlock hair, beard and makeup styles at salons. Tattoo magazines are not listed yet.",
+ "itemNoun": {
+  "one": "magazine",
+  "many": "magazines"
+ },
+ "completion": {
+  "label": "Scanned",
+  "action": "Mark scanned",
+  "undoAction": "Mark not scanned"
+ },
+ "total": {
+  "count": 28,
+  "status": "reported",
+  "note": "Two guides agree on 13 for Jason and 15 for Lucia. The game's Discovered Styles count is larger (it includes tattoos and possibly other styles), so this is not that total."
+ },
+ "conflicts": [
+  "Tattoo magazines are left out for now: guides disagree on how many there are (17 or 12).",
+  "One guide gives Jason 7 hair and 6 beard styles; the style names suggest 6 hair and 7 beard."
+ ],
+ "unlock": "Progress shows in the game under Collections › Exploration › Discovered Styles, as a count only. Check a salon to see which styles you have.",
+ "groups": [
+  {
+   "id": "jason",
+   "label": "Jason",
+   "description": "Hair and beard styles."
+  },
+  {
+   "id": "lucia",
+   "label": "Lucia",
+   "description": "Hair and makeup styles."
+  }
+ ],
+ "sources": [
+  {
+   "id": "pushsquare-styles",
+   "publisher": "Push Square",
+   "title": "GTA 6: All Magazine Style Locations",
+   "url": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations",
+   "retrieved": "2026-12-10",
+   "note": "Also lists tattoo magazines (17), not used yet."
+  },
+  {
+   "id": "keengamer-styles",
+   "publisher": "KeenGamer",
+   "title": "GTA 6: All Magazine Style Locations",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-magazine-style-locations/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-10",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact shelf or table."
+  }
+ ],
+ "items": [
+  {
+   "id": "sty-red-braided-cornrows-top-knot",
+   "name": "Red Braided Cornrows Top Knot",
+   "subtitle": "Hair style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-red-braided-cornrows-top-knot--octagonal-waterfront-building-dolphin-drive",
+     "kind": "primary",
+     "place": "Octagonal waterfront building, Dolphin Drive",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Rooftop terrace by the sun loungers; reach it by the outside stairs.",
+     "conditions": [
+      "The roof is off-limits; expect a wanted level."
+     ],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-square-goatee",
+   "name": "Square Goatee",
+   "subtitle": "Beard style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-square-goatee--trailer-east-of-the-rusty-anchor",
+     "kind": "primary",
+     "place": "Trailer east of The Rusty Anchor",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "On the bed in the bedroom.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2271.6,
+      "y": -5256.9,
+      "precision": "landmark",
+      "landmark": "The Rusty Anchor, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L325"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sty-platinum-undercut-mullet",
+   "name": "Platinum Undercut Mullet",
+   "subtitle": "Hair style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-platinum-undercut-mullet--stilt-beach-house-off-ignatius-road",
+     "kind": "primary",
+     "place": "Stilt beach house off Ignatius Road",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "Far end of the porch, by the loungers.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-van-dyke",
+   "name": "Van Dyke",
+   "subtitle": "Beard style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-van-dyke--decor-plaza",
+     "kind": "primary",
+     "place": "Decor Plaza",
+     "area": "Decor District",
+     "region": "Vice City",
+     "hint": "By the fountains at the top of the spiral staircase.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-rainbow-leopard-buzz-cut",
+   "name": "Rainbow Leopard Buzz Cut",
+   "subtitle": "Hair style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-rainbow-leopard-buzz-cut--waterfront-park-on-delphino-cir",
+     "kind": "primary",
+     "place": "Waterfront park on Delphino Cir",
+     "area": "Bayside",
+     "region": "Vice City",
+     "hint": "At the outdoor chess tables.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-hipster-mustache",
+   "name": "Hipster Mustache",
+   "subtitle": "Beard style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-hipster-mustache--eternity-apartments-terrace",
+     "kind": "primary",
+     "place": "Eternity Apartments terrace",
+     "area": "Tequesta",
+     "region": "Vice City",
+     "hint": "Building beside the police station; take the lift to the terrace.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-green-red-shards-buzz-cut",
+   "name": "Green & Red Shards Buzz Cut",
+   "subtitle": "Hair style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-green-red-shards-buzz-cut--alley-beside-mrs-bs",
+     "kind": "primary",
+     "place": "Alley beside Mrs. B's",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Up the metal stairs to the service corridor, at the seating area.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-light-blonde-wavy-spikes",
+   "name": "Light Blonde Wavy Spikes",
+   "subtitle": "Hair style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-light-blonde-wavy-spikes--waterfront-mansion-ocean-sound-road",
+     "kind": "primary",
+     "place": "Waterfront mansion, Ocean Sound Road",
+     "area": "Catalan Key",
+     "region": "Vice City",
+     "hint": "Sun lounger by the pool in the back garden.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-lumberjack",
+   "name": "Lumberjack",
+   "subtitle": "Beard style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-lumberjack--trailer-on-nw-22nd-place",
+     "kind": "primary",
+     "place": "Trailer on NW 22nd Place",
+     "area": "Balsero",
+     "region": "Vice City",
+     "hint": "On the sofa in the living room.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-rose-buzz-cut",
+   "name": "Rose Buzz Cut",
+   "subtitle": "Hair style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-rose-buzz-cut--small-house-on-nw-26th-street",
+     "kind": "primary",
+     "place": "Small house on NW 26th Street",
+     "area": "Balsero",
+     "region": "Vice City",
+     "hint": "Coffee table by the TV.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-mutton-chops",
+   "name": "Mutton Chops",
+   "subtitle": "Beard style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-mutton-chops--plaza-island-motel-reception",
+     "kind": "primary",
+     "place": "Plaza Island Motel reception",
+     "area": "Watson Bay",
+     "region": "Mariana County",
+     "hint": "Table just right of the desk.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -5133.6,
+      "y": -3145.2,
+      "precision": "landmark",
+      "landmark": "Plaza Island Motel, Watson Bay",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3587"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sty-cowboy-horseshoe-mustache",
+   "name": "Cowboy Horseshoe Mustache",
+   "subtitle": "Beard style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-cowboy-horseshoe-mustache--waterfront-house-on-kingston-road",
+     "kind": "primary",
+     "place": "Waterfront house on Kingston Road",
+     "area": "Watson Bay",
+     "region": "Mariana County",
+     "hint": "Chair in the back bedroom.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-blonde-brown-side-part-curtains",
+   "name": "Blonde-Brown Side Part Curtains",
+   "subtitle": "Hair style",
+   "group": "jason",
+   "character": "jason",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Jason; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-blonde-brown-side-part-curtains--the-emerald-hotel-roof-pool",
+     "kind": "primary",
+     "place": "The Emerald Hotel roof pool",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Far end of the pool, by the loungers.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-sunset-blush",
+   "name": "Sunset Blush",
+   "subtitle": "Makeup style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-sunset-blush--house-on-sunset-drive-past-the-christmas-house",
+     "kind": "primary",
+     "place": "House on Sunset Drive past the Christmas House",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Upstairs, on the bed.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-pop-star",
+   "name": "Pop Star",
+   "subtitle": "Makeup style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-pop-star--building-east-of-the-car-park",
+     "kind": "primary",
+     "place": "Building east of the car park",
+     "area": "Abismo Key State Park",
+     "region": "Mariana County",
+     "hint": "Water side, by the \"Staff Only\" door.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-smoky-blue",
+   "name": "Smoky Blue",
+   "subtitle": "Makeup style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-smoky-blue--easy-inn-motel-pool",
+     "kind": "primary",
+     "place": "Easy Inn Motel pool",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "On the ground by the pool loungers.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -6113.6,
+      "y": 4345.8,
+      "precision": "landmark",
+      "landmark": "Easy Inn Motel, I-404 & SR-32, Port Gellhorn",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L309"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sty-lilac-brown-90s-beachy-waves",
+   "name": "Lilac-Brown 90s Beachy Waves",
+   "subtitle": "Hair style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-lilac-brown-90s-beachy-waves--starlet-motel-drained-pool",
+     "kind": "primary",
+     "place": "Starlet Motel, drained pool",
+     "area": "Port Gellhorn",
+     "region": "Kelly County",
+     "hint": "Beside the chairs on the southeast side of the empty pool.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "availability": {
+      "fromChapter": null,
+      "untilChapter": null,
+      "missable": "temporary",
+      "note": "Easy to miss during Chapter 2; you can come back to the motel later.",
+      "sources": [
+       "keengamer-styles"
+      ]
+     },
+     "coords": {
+      "system": "leonida-m",
+      "x": -5366.4,
+      "y": 3479.7,
+      "precision": "landmark",
+      "landmark": "Starlet Motel, Historic Route 628, Kelly County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L304"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sty-diamond-adorned-pink-cat-eye",
+   "name": "Diamond Adorned Pink Cat Eye",
+   "subtitle": "Makeup style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-diamond-adorned-pink-cat-eye--house-of-mannequins-northwest-of-peewees",
+     "kind": "primary",
+     "place": "House of mannequins northwest of Peewees",
+     "area": "Belville",
+     "region": "Leonard County",
+     "hint": "Living room table; go in from the back.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1385.3,
+      "y": 2879.8,
+      "precision": "landmark",
+      "landmark": "Peewees, Belville",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3873"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sty-floral-bun-wavy-framing",
+   "name": "Floral Bun & Wavy Framing",
+   "subtitle": "Hair style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-floral-bun-wavy-framing--studio-behind-the-horse-mural-on-ne-6th-avenue",
+     "kind": "primary",
+     "place": "Studio behind the horse mural on NE 6th Avenue",
+     "area": "Decor District",
+     "region": "Vice City",
+     "hint": "Through the garage door; on the floor by the studio light.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-tiger-eyes",
+   "name": "Tiger Eyes",
+   "subtitle": "Makeup style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-tiger-eyes--lot6-building",
+     "kind": "primary",
+     "place": "Lot6 building",
+     "area": "Stockyard",
+     "region": "Vice City",
+     "hint": "Climb the crates to the roof; table in the upstairs office.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-rose-high-twin-buns",
+   "name": "Rose High Twin Buns",
+   "subtitle": "Hair style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-rose-high-twin-buns--apartment-5-mirimar-dr",
+     "kind": "primary",
+     "place": "Apartment 5, Mirimar Dr",
+     "area": "La Perle",
+     "region": "Vice City",
+     "hint": "Ground floor near Drip Drops; by the bed at the back.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-pixie-cut",
+   "name": "Pixie Cut",
+   "subtitle": "Hair style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-pixie-cut--albany-hotel-roof",
+     "kind": "primary",
+     "place": "Albany Hotel roof",
+     "area": "Washington Beach",
+     "region": "Vice Beach",
+     "hint": "Up two ladders, then drop to the terrace by the hot tub.",
+     "conditions": [
+      "Needs a climb across the roof."
+     ],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1964.6,
+      "y": 1815,
+      "precision": "landmark",
+      "landmark": "Albany Hotel, Washington Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L13"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sty-gothic-garnet",
+   "name": "Gothic Garnet",
+   "subtitle": "Makeup style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-gothic-garnet--building-opposite-the-police-station-palmetto-avenue",
+     "kind": "primary",
+     "place": "Building opposite the police station, Palmetto Avenue",
+     "area": "Hamlet",
+     "region": "Vice-Dale County",
+     "hint": "In through the garage; storage room.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-ear-web-buzz-cut",
+   "name": "Ear Web Buzz Cut",
+   "subtitle": "Hair style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-ear-web-buzz-cut--house-west-of-righto-cash-carry",
+     "kind": "primary",
+     "place": "House west of Righto Cash & Carry",
+     "area": "Hamlet",
+     "region": "Vice-Dale County",
+     "hint": "Coffee table in the living room.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-spiky-bun-framing",
+   "name": "Spiky Bun & Framing",
+   "subtitle": "Hair style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-spiky-bun-framing--annabelle-hotel-roof",
+     "kind": "primary",
+     "place": "Annabelle Hotel roof",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Service entrance on Thompson Avenue, lift to the roof; counter by the jacuzzi.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1845.3,
+      "y": -245.4,
+      "precision": "landmark",
+      "landmark": "Annabelle Hotel, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L123"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sty-orange-purple-neon-cat-eye",
+   "name": "Orange-Purple Neon Cat Eye",
+   "subtitle": "Makeup style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-orange-purple-neon-cat-eye--luxx-artemis-heights-penthouse",
+     "kind": "primary",
+     "place": "Luxx Artemis Heights penthouse",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "East lift to the penthouse; terrace counter by the outdoor kitchen.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-80s-pop-shimmer",
+   "name": "80s Pop Shimmer",
+   "subtitle": "Makeup style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-80s-pop-shimmer--long-green-warehouse-on-nw-17th-street",
+     "kind": "primary",
+     "place": "Long green warehouse on NW 17th Street",
+     "area": "Balsero",
+     "region": "Vice City",
+     "hint": "Desk in the back office.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "sty-high-bun-mymy-clip",
+   "name": "High Bun & MyMy Clip",
+   "subtitle": "Hair style",
+   "group": "lucia",
+   "character": "lucia",
+   "spoiler": false,
+   "sources": [
+    "pushsquare-styles",
+    "keengamer-styles"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "scan",
+    "text": "Hold Up on the d-pad to open the WAiNK scanner and scan the magazine. Then pick the style at a hair and beauty salon as Lucia; scanning alone does not change your look.",
+    "sources": [
+     "pushsquare-styles",
+     "keengamer-styles"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "sty-high-bun-mymy-clip--waterfront-mansion-coconut-cove-court",
+     "kind": "primary",
+     "place": "Waterfront mansion, Coconut Cove Court",
+     "area": "Capri",
+     "region": "Mariana County",
+     "hint": "Top-floor lounge, by the window.",
+     "conditions": [],
+     "sources": [
+      "pushsquare-styles",
+      "keengamer-styles"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  }
+ ]
+}

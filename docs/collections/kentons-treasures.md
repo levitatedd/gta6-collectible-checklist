@@ -36,7 +36,7 @@ Hints are our own words, written from the guides' directions. No guide prose, ma
 
 - Nothing is checked in-game yet. Every location has `verifiedInGame: false`, and both totals are `reported`.
 - **Counts:** 41 pieces (KeenGamer and PowerPyx agree on every name); 33 discoveries (three guides agree on every name).
-- **100% completion:** guides report that 5 of 7 sets and all 33 discoveries count. This is stated in the totals' notes. The catalog's goals can't express "5 of 7 sets" yet because goals count items, not groups, so there's no goal entry.
+- **100% completion:** guides report that 5 of 7 sets and all 33 discoveries count. This is stated in the totals' notes. The goal `kentons-sets-100` in `catalog.json` (`"unit": "groups"`, `required: 5`) shows this on Home.
 - **Unlock:** Chapter 1, Jason's mission Island Dreams. Sets 1–2 are marked first, sets 3–5 after those are handed in, and sets 6–7 in Chapter 3 (PowerPyx). Item `availability` records this with `missable: "no"` (PowerPyx and FinalBoss say the sites stay available after the story). Discovery missability is `unknown`: no guide addresses it.
 - **Payouts:** KeenGamer alone reports $200 per piece. That's recorded as a conflict and not shown as fact.
 

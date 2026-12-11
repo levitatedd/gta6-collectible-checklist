@@ -23,7 +23,7 @@ export function closeSheet() {
 export function openSheet(item, { progress, onToggle, onClose, mapHref }) {
   closeSheet();
   const c = item.collection;
-  const hidden = () => item.spoiler && !prefs.isRevealed(item.id);
+  const hidden = () => prefs.isHidden(item);
   const body = h('div', { class: 'sheet-scroll' });
   const actions = h('div', { class: 'sheet-actions' });
   const head = h('div', { class: 'sheet-head' });
@@ -38,8 +38,11 @@ export function openSheet(item, { progress, onToggle, onClose, mapHref }) {
       h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Close', onclick: () => dlg.close() }, icon('close')));
 
     if (hidden()) {
+      const later = prefs.hiddenReason(item) === 'chapter' ? prefs.laterChapter(item) : null;
       set(body, h('div', { class: 'card prose spoiler-card' },
-        h('p', { text: `This ${c.itemNoun.one} is one of the ${c.groupById.get(item.group)?.label.toLowerCase() || 'later entries'} and its name gives away part of the story.` }),
+        h('p', { text: later
+          ? `This ${c.itemNoun.one} turns up from chapter ${later}, after the chapter you're on. Its details are hidden so they don't spoil what's ahead.`
+          : `This ${c.itemNoun.one} is one of the ${c.groupById.get(item.group)?.label.toLowerCase() || 'later entries'} and its name gives away part of the story.` }),
         h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => { prefs.reveal(item.id); render(); onToggle?.(null); } }, icon('eye', { size: 20 }), 'Show this spoiler')));
     } else {
       const all = tracksLocations(item);

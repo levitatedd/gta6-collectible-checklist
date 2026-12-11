@@ -14,14 +14,16 @@ export function thumb(item) {
 }
 
 export function displayName(item) {
-  return prefs.isRevealed(item.id) || !item.spoiler ? item.name : 'Hidden spoiler';
+  const why = prefs.hiddenReason(item);
+  return why === 'chapter' ? `Later chapter` : why ? 'Hidden spoiler' : item.name;
 }
 
 export function itemTitle(item, { tag = 'p' } = {}) {
-  const hidden = item.spoiler && !prefs.isRevealed(item.id);
+  const why = prefs.hiddenReason(item);
+  const hidden = why !== null;
   return [
     subtitleOf(item) && !hidden ? h('p', { class: 'item-maker', text: subtitleOf(item) }) : hidden ? h('p', { class: 'item-maker', text: item.collection.groupById.get(item.group)?.label || 'Spoiler' }) : null,
-    h(tag, { class: ['item-name', hidden && 'is-hidden'] }, hidden ? 'Hidden spoiler' : item.name),
+    h(tag, { class: ['item-name', hidden && 'is-hidden'] }, displayName(item)),
   ];
 }
 

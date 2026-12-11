@@ -10,6 +10,12 @@ Needs the tiles (`node scripts/fetch-map-tiles.mjs`), numpy and opencv-python.
 
   python3 tools/map-register.py SHOT.jpg [SHOT.jpg ...]
   python3 tools/map-register.py --overlay OUT.jpg SHOT.jpg   # draw GTADB edges on the shot to check
+  python3 tools/map-register.py --near=X,Y CLOSEUP.jpg       # close-up shot near an overview match
+
+Close-ups (about 0.18 m per pixel) are matched on zoom-5 tiles within 350 m
+of the overview position, using water, park and highway colour masks. A match
+needs a score of 0.8+ and a scale of 0.15-0.25 m/px; otherwise the overview
+position stands.
 
 Score is the normalised correlation of the land masks (0-1). Matches below
 about 0.75 were rejected; every accepted match was checked by eye with
@@ -69,6 +75,55 @@ def register(world, path):
     px, py = fx + x0, fy + y0
     return dict(score=round(float(mx), 3), mpp=round(float(s), 2), x=round((px / Z3 - 512) * 32), y=round(-(py / Z3 - 512) * 32))
 
+Z5 = os.path.join(os.path.dirname(__file__), '..', '.cache', 'tiles', 'gtadb-day-12a297d7', '5')
+
+def crop5(x0, y0, x1, y1):
+    """GTADB zoom-5 tiles (1 m per pixel) for a leonida-m box, plus its pixel origin."""
+    X0, Y0, X1, Y1 = int(x0 + 16384), int(-y1 + 16384), int(x1 + 16384), int(-y0 + 16384)
+    img = np.zeros((Y1 - Y0, X1 - X0, 3), np.uint8)
+    for tx in range(X0 // 256, X1 // 256 + 1):
+        for ty in range(Y0 // 256, Y1 // 256 + 1):
+            p = os.path.join(Z5, f'5,{ty},{tx}.jpg')
+            if not os.path.exists(p): continue
+            t = cv2.imread(p); ox, oy = tx * 256 - X0, ty * 256 - Y0
+            a0, b0 = max(0, -ox), max(0, -oy); a1, b1 = min(256, X1 - X0 - ox), min(256, Y1 - Y0 - oy)
+            if a1 > a0 and b1 > b0: img[oy + b0:oy + b1, ox + a0:ox + a1] = t[b0:b1, a0:a1]
+    return img, X0, Y0
+
+def channels(bgr):
+    b, g, r = [bgr[..., i].astype(int) for i in range(3)]
+    water = (b > r + 40) & (g > r + 25)
+    green = (g > r + 15) & (g >= b) & ~water
+    yellow = (r > 200) & (g > 185) & (b < r - 35)
+    return [c.astype(np.float32) for c in (water, green, yellow)]
+
+def register_closeup(path, x, y, win=350):
+    r = _closeup(path, x, y, win, np.geomspace(0.08, 1.2, 45))
+    # Second pass: finer scale steps around the first answer, same window.
+    return r and _closeup(path, x, y, win, np.geomspace(r['mpp'] * 0.93, r['mpp'] * 1.07, 9))
+
+def _closeup(path, x, y, win, scales):
+    S = cv2.resize(cv2.imread(path), (1920, 1080)); V = valid(1080, 1920)
+    half = win + 1920 * 1.2 / 2
+    W, X0, Y0 = crop5(x - half, y - half, x + half, y + half)
+    FW, FS = channels(W), channels(S)
+    use = [k for k in range(3) if FS[k][V > 0].mean() > 0.02 and FW[k].mean() > 0.005]
+    if not use: return None
+    best = None
+    for s in scales:
+        vm = (cv2.resize(V, None, fx=s, fy=s, interpolation=cv2.INTER_AREA) > 0.99).astype(np.float32)
+        if vm.shape[0] >= W.shape[0] or vm.shape[1] >= W.shape[1]: continue
+        acc = 0
+        for k in use:
+            r = cv2.matchTemplate(FW[k], cv2.resize(FS[k], None, fx=s, fy=s, interpolation=cv2.INTER_AREA), cv2.TM_CCOEFF_NORMED, mask=vm)
+            r[~np.isfinite(r)] = -1
+            acc = acc + r
+        acc = acc / len(use)
+        _, mx, _, loc = cv2.minMaxLoc(acc)
+        if best is None or mx > best[0]: best = (mx, s, loc)
+    mx, s, loc = best
+    return dict(score=round(float(mx), 3), mpp=round(float(s), 3), x=round(loc[0] + 960 * s + X0 - 16384), y=round(-(loc[1] + 540 * s + Y0 - 16384)))
+
 def overlay(color, path, r, out):
     S = cv2.resize(cv2.imread(path), (1920, 1080))
     cx, cy = Z3 * (r['x'] / 32 + 512), Z3 * (-r['y'] / 32 + 512)
@@ -82,8 +137,12 @@ def overlay(color, path, r, out):
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser()
-    a.add_argument('shots', nargs='+'); a.add_argument('--overlay')
+    a.add_argument('shots', nargs='+'); a.add_argument('--overlay'); a.add_argument('--near')
     o = a.parse_args()
+    if o.near:
+        x, y = map(float, o.near.split(','))
+        for p in o.shots: print(p, register_closeup(p, x, y), flush=True)
+        raise SystemExit
     color = mosaic()
     world = landmask(color); world[color.sum(2) == 0] = 0
     for p in o.shots:

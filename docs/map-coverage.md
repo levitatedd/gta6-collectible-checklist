@@ -43,10 +43,19 @@ Rejected in the second pass (most later resolved by the third pass below), becau
 Once `powerpyx.com` was reachable, we used the in-game pause-map screenshots in PowerPyx's guides. Each overview shot shows the game's map with the cursor on the collectible (the cursor is always at the screen centre). `tools/map-register.py` finds where the shot sits on the GTADB base map by matching land/water shapes at several scales (score 0–1), and reports the leonida-m point under the cursor. We store only that computed point; no screenshots, guide text or third-party coordinates are copied, and the guides are cited per location (`coords.sourceRef`). `tools/screenshot-matches.mjs` lists every match with its guide image and applies it; `tests/unit/map-coverage.test.mjs` checks they are applied as listed.
 
 - **Checks.** Matches scoring below about 0.75 were rejected (mostly close-up shots of city blocks or open water, which have too little coastline). Every accepted match was checked by eye with `--overlay` (GTADB edges drawn over the shot) and against the GTADB landmark names nearest the point: e.g. the Unique Playlists overview shots landed 10 m from GTADB's Jack of Hearts and 66 m from The Vault, Jacob's Tavern 11 m away, the Southwind Tiki Bar 18 m, and the "NW 26th St" street label in the shot matched the catalog's "Small house on NW 26th Street". Re-running the same shot gives the same point within about 20 m.
-- **Uncertainty.** All are `area`. Dive sites: about ±50 m (the icon sits under the cursor). Land collectibles: about ±100 m, because the guide's cursor is placed by hand near the spot. The marker label says which.
+- **Uncertainty.** All are `area`. Dive sites: about ±50 m (the icon sits under the cursor). Land collectibles from the overview shot only: about ±150 m, because the game's cursor snaps to an icon from a short distance away. Land collectibles also matched on a close-up shot (fourth pass below): about ±25 m. The marker label says which.
 - **Dive sites (74 locations).** All 33 underwater discoveries and all 7 Kenton sets. Treasures share their site's position (PowerPyx's treasure close-ups are open water with nothing to match). This replaces the four direction-based dive-site positions from the second pass (they were 70–450 m off) and the BURG Facility 3 marker on Wild Hog Point (the wreck is about 2 km offshore, west of the point).
 - **Land (60 locations).** 8 Randy cars, Wyman's remaining 5 scans, 11 watches, 15 reading locations (three magazines share 247 Hamlet, two share Xero Food Mart Southside), both remaining book swaps and 10 style magazines. Each was matched to a catalog location by the guide's description and region, then checked against the catalog hint (for example both Coconut Cove Ct watches and the Coconut Cove style sit within 160 m of each other).
 - **Not used.** Close-up shots that did not match; PowerPyx locations that disagree with the catalog location (Randy's Bayside dealership and Southside showroom spots for cars whose catalog spawns are elsewhere; the "Help Me Help You Help Me" Belville house vs our Foiled garage; Jacob's Tavern vs our Moreau Taco Bomb spot; Lucia's "Sunset Beach" style, which landed off Kelly County rather than Key Lento); and the three Unique Playlists flyers, whose PowerPyx shots are all close-ups.
+
+### Fourth pass: close-up shots (11 Dec)
+
+PowerPyx pairs most overview shots with a close-up of the same spot at about 0.19 m per pixel. Coastlines are rarely visible at that zoom, so `tools/map-register.py --near=X,Y` matches three colour masks instead (water, parks and highways) against GTADB's zoom-5 tiles, within 350 m of the overview position, over a range of scales with a finer second pass.
+
+- 48 close-ups were tried. 31 matched (score 0.82–0.99, all at 0.18–0.19 m/px, the game's closest map zoom) and were checked by eye with blended overlays. Those positions now say "about ±25 m".
+- 3 were rejected: two matched at an implausible scale (Terminal E and Kamar Devon watches) and one scored 0.26 (the Ocean Beach apartment). 14 had no water, park or highway in view, so there was nothing to match. These keep their overview position.
+- How far the close-up moved each position: median 13 m, 25 of 31 within 20 m, largest 132 m (the Capri hotel parking for the Gauntlet Hellfire, where the cursor snapped to a nearby icon). That is why overview-only land positions are now labelled ±150 m rather than ±100 m.
+- No new locations were added in this pass: the 86 unmapped spots have no PowerPyx map shots at all (Randy's reported alternates, random encounters, alternate stores), or only close-ups with no overview to start from.
 
 ## Sources and permissions
 
@@ -87,6 +96,6 @@ Candidates came from matching every unmapped location's place name and hint agai
 
 ## Next steps
 
-1. Close-up shots could pin the remaining land spots if a second matching mode (roads and buildings rather than coastline) is added to `tools/map-register.py`.
+1. The remaining spots need new evidence: other guides' map screenshots (run `tools/map-register.py` on them the same way), or in-game checks from Mike recorded as `exact`. A close-up with no overview could be matched with a larger `--near` window centred on the catalog's district.
 2. Re-run the GTADB review after each GTADB data update.
 3. Positions checked in-game can be recorded as `precision: "exact"` with their own source.

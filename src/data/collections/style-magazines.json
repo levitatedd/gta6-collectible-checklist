@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "style-magazines",
- "revision": 4,
+ "revision": 5,
  "updated": "2026-12-11",
  "category": "styles",
  "title": "Style Magazines",
@@ -224,10 +224,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -6968,
-      "y": 3740,
+      "x": -6973,
+      "y": 3746,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-jason"
      }
@@ -273,7 +273,7 @@
       "x": -256,
       "y": 2180,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-jason"
      }
@@ -411,7 +411,7 @@
       "x": -1840,
       "y": -2452,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-jason"
      }
@@ -454,10 +454,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -358,
-      "y": -2590,
+      "x": -346,
+      "y": -2583,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-jason"
      }
@@ -500,10 +500,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -2626,
-      "y": 656,
+      "x": -2621,
+      "y": 658,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-jason"
      }
@@ -546,10 +546,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -2656,
-      "y": 458,
+      "x": -2652,
+      "y": 464,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-jason"
      }
@@ -768,10 +768,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -5242,
-      "y": -7270,
+      "x": -5236,
+      "y": -7272,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-lucia"
      }
@@ -1010,7 +1010,7 @@
       "x": -472,
       "y": 1808,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-lucia"
      }
@@ -1056,7 +1056,7 @@
       "x": -982,
       "y": 1502,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-lucia"
      }
@@ -1377,10 +1377,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -7352,
-      "y": 290,
+      "x": -7362,
+      "y": 293,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-styles-lucia"
      }

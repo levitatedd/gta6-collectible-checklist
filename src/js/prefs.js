@@ -3,7 +3,7 @@
 import { readJSON, writeJSON } from './storage.js';
 
 const NAME = 'prefs';
-const defaults = () => ({ schema: 1, showSpoilers: false, hideEditionExclusive: false, revealed: [], filters: {}, map: {} });
+const defaults = () => ({ schema: 1, showSpoilers: false, hideEditionExclusive: false, chapter: null, hideLaterChapters: true, revealed: [], filters: {}, map: {} });
 
 function load() {
   const raw = readJSON(NAME);
@@ -28,6 +28,20 @@ export const prefs = {
     prefs.update({ filters: { ...state.filters, [collectionId]: f } });
   },
   isRevealed: (id) => state.showSpoilers || state.revealed.includes(id),
+  // Spoiler protection (#6). An item is hidden when it is marked as a story
+  // spoiler, or when the player has set their chapter and the item only
+  // turns up in a later one. Revealing an item (or Show spoilers) shows both.
+  laterChapter(item) {
+    const from = item.availability?.fromChapter ?? item.collection?.availability?.fromChapter ?? null;
+    return Number.isInteger(state.chapter) && Number.isInteger(from) && from > state.chapter ? from : null;
+  },
+  hiddenReason(item) {
+    if (!item || prefs.isRevealed(item.id)) return null;
+    if (item.spoiler) return 'story';
+    if (state.hideLaterChapters && prefs.laterChapter(item)) return 'chapter';
+    return null;
+  },
+  isHidden: (item) => prefs.hiddenReason(item) !== null,
   reveal(id) { if (!state.revealed.includes(id)) prefs.update({ revealed: [...state.revealed, id] }); },
   // Collections the player wants to see: edition-exclusive ones can be hidden.
   visibleCollections: (catalog) => catalog.collections.filter((c) => !(state.hideEditionExclusive && c.availability?.editions?.length)),

@@ -7,6 +7,7 @@ import { confirmDialog } from '../ui/dialog.js';
 import { toast } from '../ui/toast.js';
 import { progressKeys } from '../catalog/types.js';
 import { renderBackup } from './backup.js';
+import { chapterSelect } from '../ui/chapter.js';
 
 const ENV_LABEL = { production: 'Production', staging: 'Staging', dev: 'Development' };
 
@@ -107,12 +108,25 @@ function sourcesList(catalog) {
           also.length > 1 ? h('span', { class: 'muted', text: ` Also used for ${also.slice(1).join(', ')}.` }) : null)))))));
 }
 
+// Story progress (#6): the player's chapter hides items from later chapters.
+function storySection(catalog) {
+  const select = chapterSelect(catalog, { id: 'settings-chapter' });
+  if (!select) return null;
+  return section('Story progress', h('div', { class: 'card' },
+    h('div', { class: 'setting' },
+      h('label', { class: 'setting-text', for: 'settings-chapter' }, h('p', { class: 'setting-title', text: 'Your current chapter' }),
+        h('p', { class: 'setting-desc', text: 'Used to hide things from later chapters and to show what you could miss. Leave it unset to hide nothing extra.' })),
+      select),
+    switchRow({ id: 'hide-later', title: 'Hide later chapters', desc: 'Names and details of items from chapters after yours stay hidden until you reveal them.', checked: prefs.get().hideLaterChapters, onChange: (v) => prefs.update({ hideLaterChapters: v }) })));
+}
+
 export function renderSettings({ catalog, progress } = {}) {
   return h('div', { class: 'view' },
     pageHeader({ title: 'Settings', kicker: 'App' }),
     section('Preferences', h('div', { class: 'card' },
       catalog?.collections.some((c) => c.availability?.editions?.length) && switchRow({ id: 'hide-editions', title: 'Hide edition-exclusive collections', desc: 'For players without the edition they need. Progress is kept.', checked: prefs.get().hideEditionExclusive, onChange: (v) => prefs.update({ hideEditionExclusive: v }) }),
       switchRow({ id: 'show-spoilers', title: 'Show spoilers', desc: 'Reveal late-game entries everywhere. Off by default.', checked: prefs.get().showSpoilers, onChange: (v) => prefs.update({ showSpoilers: v, revealed: v ? prefs.get().revealed : [] }) }))),
+    catalog && storySection(catalog),
     catalog && section('Progress', progressSection({ catalog, progress })),
     catalog && (() => { const b = renderBackup({ catalog, progress }); return b && section('Backup and restore', b); })(),
     catalog && section('Sources and credits', requiredCredits(catalog), sourcesList(catalog)),

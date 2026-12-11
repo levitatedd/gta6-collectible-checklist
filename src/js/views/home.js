@@ -42,6 +42,7 @@ export function createHomeView({ catalog, progress }) {
     const goals = (catalog.goals || []).filter((g) => g.items.some((it) => cols.includes(it.collection)));
     set(el, 
       h('section', { class: 'hero', 'aria-labelledby': 'hero-title' },
+        h('img', { class: 'hero-logo', src: 'img/brand/logo-full-1024.webp', srcset: 'img/brand/logo-full-640.webp 640w, img/brand/logo-full-1024.webp 1024w, img/brand/logo-full-1536.webp 1536w', sizes: '(min-width: 760px) 380px, 80vw', width: '1536', height: '1024', alt: 'atlasVI: Explore. Collect. Complete.', decoding: 'async' }),
         h('p', { class: 'kicker', text: 'Leonida field guide' }),
         h('h1', { id: 'hero-title', class: 'hero-title' }, 'Track every ', h('span', { class: 'grad-text', text: 'collectible' })),
         h('div', { class: 'hero-stats' },

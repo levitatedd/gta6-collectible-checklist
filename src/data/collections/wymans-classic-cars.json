@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "wymans-classic-cars",
- "revision": 3,
+ "revision": 4,
  "updated": "2026-12-11",
  "category": "vehicles",
  "title": "Wyman's Classic Cars",
@@ -144,6 +144,23 @@
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
    "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the wreck. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
+  },
+  {
+   "id": "powerpyx-wyman",
+   "publisher": "PowerPyx",
+   "title": "GTA 6 Find Cars for Wyman walkthrough – all Wyman car locations",
+   "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+   "retrieved": "2026-12-11",
+   "note": "Its in-game map screenshots were used only to compute our own approximate positions (tools/screenshot-matches.mjs); nothing is copied."
+  },
+  {
+   "id": "atlasvi-derived",
+   "publisher": "atlasVI",
+   "title": "Positions derived from guide directions and map screenshots on the GTADB base map",
+   "url": "https://github.com/levitatedd/gta6-collectible-checklist/blob/staging/docs/map-coverage.md",
+   "retrieved": "2026-12-11",
+   "license": "Our own work (no third-party coordinates)",
+   "note": "Approximate positions we derived ourselves on the GTADB base map, from guide directions to a recognisable feature or by matching the land shapes in a guide's in-game map screenshot. Method and uncertainty per location: docs/map-coverage.md."
   }
  ],
  "items": [
@@ -321,7 +338,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2788,
+      "y": -6142,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-wyman"
+     },
      "conflicts": [
       "Guides use different landmarks: the Christmas house and police impound, the Key Lento mini mart, or (VGC) west of the Wonder Whale shop."
      ]
@@ -441,7 +466,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -4978,
+      "y": 2390,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-wyman"
+     }
     },
     {
      "id": "wcc-declasse-mamba-gt--ambrosia-alley-garage",
@@ -517,7 +550,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -3454,
+      "y": 8370,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-wyman"
+     }
     }
    ]
   },
@@ -602,7 +643,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 818,
+      "y": 1394,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-wyman"
+     }
     },
     {
      "id": "wcc-reynolds-kit-car--wild-hog-point-container",
@@ -692,7 +741,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7424,
+      "y": 632,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-wyman"
+     }
     }
    ]
   },

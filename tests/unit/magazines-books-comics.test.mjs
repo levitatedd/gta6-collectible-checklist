@@ -45,15 +45,15 @@ test("story copies carry chapter windows: Jason's House is Chapter 1 only", () =
   for (const s of allSpawns(mbc).filter((x) => x.id.endsWith('--bayside-apartment'))) assert.equal(s.availability.untilChapter, 3, s.id);
 });
 
-test('Book Swaps: 7 swaps; positions only where a GTADB landmark anchors the directions', () => {
+test('Book Swaps: 7 swaps; positions from GTADB landmarks or our own screenshot matches (#60)', () => {
   assert.equal(swaps.items.length, 7);
   assert.equal(swaps.total.count, 7);
   for (const it of swaps.items) {
     assert.equal(it.acquisition.method, 'swap', it.id);
     assert.equal(it.spawns.length, 1, it.id);
     const c = it.spawns[0].coords;
-    if (c) assert.equal(c.source, 'gtadb-landmarks', it.id);
-    if (['bs-thighlander-a-tale-of-true-scotsmen', 'bs-humanity-vs-space'].includes(it.id)) assert.equal(c, null, it.id);
+    if (c) assert.ok(['gtadb-landmarks', 'atlasvi-derived'].includes(c.source), it.id);
+    if (['bs-thighlander-a-tale-of-true-scotsmen', 'bs-humanity-vs-space'].includes(it.id)) assert.deepEqual([c.source, c.sourceRef], ['atlasvi-derived', 'powerpyx-swaps'], it.id);
     assert.ok(it.spawns[0].sources.length >= 3, `${it.id}: reported by several guides`);
   }
 });
@@ -78,15 +78,15 @@ test('the 30 of 34 reading goal spans both reading collections', () => {
   assert.equal(goal.status, 'reported');
 });
 
-test('totals are reported, nothing claims an in-game check, markers come from GTADB landmarks', () => {
+test('totals are reported, nothing claims an in-game check, markers come from GTADB landmarks or screenshot matches', () => {
   for (const c of ours) {
     assert.equal(c.total.status, 'reported', c.id);
     for (const s of allSpawns(c)) {
       assert.equal(s.verifiedInGame, false, s.id);
       if (s.coords) {
-        assert.equal(s.coords.source, 'gtadb-landmarks', s.id);
         assert.ok(['landmark', 'area'].includes(s.coords.precision), s.id);
-        assert.match(s.coords.sourceRef, /^L\d+$/, s.id);
+        if (s.coords.source === 'gtadb-landmarks') assert.match(s.coords.sourceRef, /^L\d+$/, s.id);
+        else assert.deepEqual([s.coords.source, s.coords.precision], ['atlasvi-derived', 'area'], s.id);
       }
     }
   }

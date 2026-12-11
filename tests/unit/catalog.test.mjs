@@ -34,7 +34,7 @@ test('no spawn claims to be checked in-game yet, and marker positions always say
     for (const s of it.spawns) {
       assert.equal(s.verifiedInGame, false, s.id);
       if (s.coords) {
-        assert.equal(s.coords.source, 'gtadb-landmarks', s.id);
+        assert.ok(['gtadb-landmarks', 'atlasvi-derived'].includes(s.coords.source), s.id);
         assert.ok(['landmark', 'area'].includes(s.coords.precision), s.id);
       }
     }

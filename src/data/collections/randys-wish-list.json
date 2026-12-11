@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "randys-wish-list",
- "revision": 6,
+ "revision": 7,
  "updated": "2026-12-11",
  "category": "vehicles",
  "title": "Randy's Wish List",
@@ -144,6 +144,23 @@
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-randy-cars/",
    "retrieved": "2026-12-10",
    "note": "Used for list membership only."
+  },
+  {
+   "id": "powerpyx-randy",
+   "publisher": "PowerPyx",
+   "title": "GTA 6 Randy's Wish List – car locations walkthrough",
+   "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+   "retrieved": "2026-12-11",
+   "note": "Its in-game map screenshots were used only to compute our own approximate positions (tools/screenshot-matches.mjs); nothing is copied."
+  },
+  {
+   "id": "atlasvi-derived",
+   "publisher": "atlasVI",
+   "title": "Positions derived from guide directions and map screenshots on the GTADB base map",
+   "url": "https://github.com/levitatedd/gta6-collectible-checklist/blob/staging/docs/map-coverage.md",
+   "retrieved": "2026-12-11",
+   "license": "Our own work (no third-party coordinates)",
+   "note": "Approximate positions we derived ourselves on the GTADB base map, from guide directions to a recognisable feature or by matching the land shapes in a guide's in-game map screenshot. Method and uncertainty per location: docs/map-coverage.md."
   }
  ],
  "retired": [
@@ -286,7 +303,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 584,
+      "y": 3836,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-randy"
+     }
     },
     {
      "id": "rwl-pegassi-vitello--starfish-island-mansion",
@@ -348,7 +373,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -832,
+      "y": 848,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-randy"
+     }
     },
     {
      "id": "rwl-pegassi-96-infernus--nw-capri-house",
@@ -633,7 +666,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 464,
+      "y": 1322,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-randy"
+     }
     }
    ]
   },
@@ -699,7 +740,15 @@
       "keengamer"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7034,
+      "y": 122,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-randy"
+     }
     },
     {
      "id": "rwl-bravado-gauntlet-hellfire--ambrosia-guarded-building",
@@ -794,7 +843,15 @@
       "keengamer"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 470,
+      "y": 1286,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-randy"
+     }
     },
     {
      "id": "rwl-piccia-furia--starfish-island-mansion",
@@ -1168,7 +1225,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1636,
+      "y": -1804,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-randy"
+     }
     },
     {
      "id": "rwl-pegassi-toros--paradise-wines",
@@ -1672,7 +1737,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 716,
+      "y": 1340,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-randy"
+     }
     },
     {
      "id": "rwl-gallivanter-baller-st-d--capri-country-club",
@@ -1767,7 +1840,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1408,
+      "y": 3038,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-randy"
+     }
     },
     {
      "id": "rwl-ocelot-jugular--atlantic-ave-bite",

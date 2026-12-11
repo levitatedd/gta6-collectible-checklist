@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "magazines-books-comics",
- "revision": 2,
+ "revision": 3,
  "updated": "2026-12-11",
  "category": "reading",
  "title": "Magazines, Books & Comics",
@@ -107,6 +107,15 @@
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
    "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact shelf or table. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
+  },
+  {
+   "id": "atlasvi-derived",
+   "publisher": "atlasVI",
+   "title": "Positions derived from guide directions and map screenshots on the GTADB base map",
+   "url": "https://github.com/levitatedd/gta6-collectible-checklist/blob/staging/docs/map-coverage.md",
+   "retrieved": "2026-12-11",
+   "license": "Our own work (no third-party coordinates)",
+   "note": "Approximate positions we derived ourselves on the GTADB base map, from guide directions to a recognisable feature or by matching the land shapes in a guide's in-game map screenshot. Method and uncertainty per location: docs/map-coverage.md."
   }
  ],
  "items": [
@@ -606,7 +615,15 @@
       "gtawiki-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2242,
+      "y": -3196,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-bombazo--ron-stop-n-snack",
@@ -723,7 +740,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2242,
+      "y": -3196,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-special-friends-force--xero-food-mart-la-perle",
@@ -786,7 +811,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2242,
+      "y": -3196,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-body-copy--jasons-house",
@@ -961,7 +994,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7412,
+      "y": 542,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-two-pricks-in-the-bush--bayside-apartment",
@@ -1036,7 +1077,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1798,
+      "y": -2122,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-drive-shaft--draper-island-station",
@@ -1118,7 +1167,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1798,
+      "y": -2122,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-peche--marbles-key-lento",
@@ -1215,7 +1272,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -298,
+      "y": -814,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-high-rollerz--jack-of-hearts",
@@ -1314,7 +1379,15 @@
       "gtawiki-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1138,
+      "y": 236,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-passion-b-c--bayside-apartment",
@@ -1391,7 +1464,15 @@
       "gtawiki-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1072,
+      "y": 206,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-ratface--xero-food-mart-la-perle",
@@ -1452,7 +1533,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -880,
+      "y": 1568,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-ashes-of-glory--jasons-house",
@@ -1622,7 +1711,15 @@
       "gtawiki-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -442,
+      "y": 1844,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-children-of-wizard-wang--starlet-motel",
@@ -1705,7 +1802,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 1490,
+      "y": 1178,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-lethal-by-design--jasons-house",
@@ -1789,7 +1894,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 518,
+      "y": 2870,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-endowed--rialto-islands",
@@ -2222,7 +2335,15 @@
       "gtaboss-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -5830,
+      "y": 5258,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     }
    ]
   },
@@ -2363,7 +2484,15 @@
       "powerpyx-reading"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1438,
+      "y": 6810,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-reading"
+     }
     },
     {
      "id": "mbc-trigger-happy--pollo-diablo-millport",

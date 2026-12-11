@@ -14,7 +14,7 @@ const TOROS = 'rwl-pegassi-toros';
 const TOROS_EXACT = 'rwl-pegassi-toros--downtown';
 const TOROS_AREA = 'rwl-pegassi-toros--pegassi-residences';
 const TOROS_LANDMARK = 'rwl-pegassi-toros--paradise-wines';
-const TOROS_NONE = 'rwl-pegassi-toros--southside-showroom';
+const TOROS_NONE = 'rwl-pegassi-toros--starfish-island-homes';
 const VAULT = 'upl-vault-radio';
 const KIT = 'wcc-reynolds-kit-car';
 
@@ -82,7 +82,7 @@ export default async function ({ origin, page: newPage, check, shot, noHorizonta
     await page.goto(`${origin}/#/checklist/wymans-classic-cars/${KIT}`);
     await page.waitForSelector(`dialog.sheet[open] .spawn[data-spawn="${KIT}--willies-service-center"]`);
     check(`${tag}: Wyman's scans use the standard labels`, (await page.$$eval('.sheet a.btn-map', (els) => els.map((e) => e.textContent.trim()))).every((l) => l === APPROX)
-      && (await page.$$('.sheet [data-map-action="none"]')).length === 2);
+      && (await page.$$('.sheet [data-map-action="none"]')).length === 0);
     check(`${tag}: no console or CSP errors`, page.errors.length === 0, page.errors.join(' | '));
     await page.context().close();
   }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "kentons-treasures",
- "revision": 2,
+ "revision": 3,
  "updated": "2026-12-11",
  "category": "treasure",
  "title": "Kenton's Treasures",
@@ -144,11 +144,11 @@
   {
    "id": "atlasvi-derived",
    "publisher": "atlasVI",
-   "title": "Positions derived from guide directions on the GTADB base map",
+   "title": "Positions derived from guide directions and map screenshots on the GTADB base map",
    "url": "https://github.com/levitatedd/gta6-collectible-checklist/blob/staging/docs/map-coverage.md",
    "retrieved": "2026-12-11",
    "license": "Our own work (no third-party coordinates)",
-   "note": "Approximate positions we read off the GTADB base map where guides agree on directions to a recognisable feature. Method and uncertainty per location: docs/map-coverage.md."
+   "note": "Approximate positions we derived ourselves on the GTADB base map, from guide directions to a recognisable feature or by matching the land shapes in a guide's in-game map screenshot. Method and uncertainty per location: docs/map-coverage.md."
   }
  ],
  "items": [
@@ -205,7 +205,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2626,
+      "y": -7157,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-la-noche--site"
     }
    ],
@@ -266,7 +274,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2626,
+      "y": -7157,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-la-noche--site"
     }
    ],
@@ -327,7 +343,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2626,
+      "y": -7157,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-la-noche--site"
     }
    ],
@@ -388,7 +412,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2626,
+      "y": -7157,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-la-noche--site"
     }
    ],
@@ -449,7 +481,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2626,
+      "y": -7157,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-la-noche--site"
     }
    ],
@@ -510,7 +550,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2626,
+      "y": -7157,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-la-noche--site"
     }
    ],
@@ -571,7 +619,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2626,
+      "y": -7157,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-la-noche--site"
     }
    ],
@@ -632,7 +688,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -3226,
+      "y": -7505,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
     }
    ],
@@ -693,7 +757,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -3226,
+      "y": -7505,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
     }
    ],
@@ -754,7 +826,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -3226,
+      "y": -7505,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
     }
    ],
@@ -815,7 +895,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -3226,
+      "y": -7505,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
     }
    ],
@@ -876,7 +964,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -3226,
+      "y": -7505,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
     }
    ],
@@ -938,12 +1034,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2600,
-      "y": -6750,
+      "x": -2566,
+      "y": -6809,
       "precision": "area",
-      "landmark": "Just east of the small hooked island off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-urca-de-cinco-torres--site"
     }
@@ -1006,12 +1102,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2600,
-      "y": -6750,
+      "x": -2566,
+      "y": -6809,
       "precision": "area",
-      "landmark": "Just east of the small hooked island off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-urca-de-cinco-torres--site"
     }
@@ -1074,12 +1170,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2600,
-      "y": -6750,
+      "x": -2566,
+      "y": -6809,
       "precision": "area",
-      "landmark": "Just east of the small hooked island off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-urca-de-cinco-torres--site"
     }
@@ -1142,12 +1238,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2600,
-      "y": -6750,
+      "x": -2566,
+      "y": -6809,
       "precision": "area",
-      "landmark": "Just east of the small hooked island off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-urca-de-cinco-torres--site"
     }
@@ -1210,12 +1306,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2600,
-      "y": -6750,
+      "x": -2566,
+      "y": -6809,
       "precision": "area",
-      "landmark": "Just east of the small hooked island off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-urca-de-cinco-torres--site"
     }
@@ -1278,12 +1374,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2600,
-      "y": -6750,
+      "x": -2566,
+      "y": -6809,
       "precision": "area",
-      "landmark": "Just east of the small hooked island off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-urca-de-cinco-torres--site"
     }
@@ -1346,12 +1442,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2900,
-      "y": -6920,
+      "x": -2770,
+      "y": -6905,
       "precision": "area",
-      "landmark": "Between the hooked island and the long island south of it, off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-nuestra-senora-lujuriosa--site"
     }
@@ -1414,12 +1510,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2900,
-      "y": -6920,
+      "x": -2770,
+      "y": -6905,
       "precision": "area",
-      "landmark": "Between the hooked island and the long island south of it, off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-nuestra-senora-lujuriosa--site"
     }
@@ -1482,12 +1578,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2900,
-      "y": -6920,
+      "x": -2770,
+      "y": -6905,
       "precision": "area",
-      "landmark": "Between the hooked island and the long island south of it, off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-nuestra-senora-lujuriosa--site"
     }
@@ -1550,12 +1646,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2900,
-      "y": -6920,
+      "x": -2770,
+      "y": -6905,
       "precision": "area",
-      "landmark": "Between the hooked island and the long island south of it, off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-nuestra-senora-lujuriosa--site"
     }
@@ -1618,12 +1714,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2900,
-      "y": -6920,
+      "x": -2770,
+      "y": -6905,
       "precision": "area",
-      "landmark": "Between the hooked island and the long island south of it, off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-nuestra-senora-lujuriosa--site"
     }
@@ -1686,12 +1782,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2900,
-      "y": -6920,
+      "x": -2770,
+      "y": -6905,
       "precision": "area",
-      "landmark": "Between the hooked island and the long island south of it, off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-kenton"
      },
      "sameAs": "ud-nuestra-senora-lujuriosa--site"
     }
@@ -1752,7 +1848,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1858,
+      "y": -7019,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-urca-de-santa-sierra--site"
     }
    ],
@@ -1812,7 +1916,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1858,
+      "y": -7019,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-urca-de-santa-sierra--site"
     }
    ],
@@ -1872,7 +1984,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1858,
+      "y": -7019,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-urca-de-santa-sierra--site"
     }
    ],
@@ -1932,7 +2052,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1858,
+      "y": -7019,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-urca-de-santa-sierra--site"
     }
    ],
@@ -1992,7 +2120,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1858,
+      "y": -7019,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-urca-de-santa-sierra--site"
     }
    ],
@@ -2052,7 +2188,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1858,
+      "y": -7019,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     },
      "sameAs": "ud-urca-de-santa-sierra--site"
     }
    ],
@@ -2111,7 +2255,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7084,
+      "y": -2621,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     }
     }
    ]
   },
@@ -2166,7 +2318,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7084,
+      "y": -2621,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     }
     }
    ]
   },
@@ -2221,7 +2381,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7084,
+      "y": -2621,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     }
     }
    ]
   },
@@ -2276,7 +2444,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7084,
+      "y": -2621,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     }
     }
    ]
   },
@@ -2331,7 +2507,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7084,
+      "y": -2621,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     }
     }
    ]
   },
@@ -2386,7 +2570,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7084,
+      "y": -2621,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-kenton"
+     }
     }
    ]
   },
@@ -2443,12 +2635,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -8000,
-      "y": -1000,
+      "x": -7552,
+      "y": -917,
       "precision": "area",
-      "landmark": "Open water off the southern tip of Belpoint, west of Bobcat Bight",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton"
+      "sourceRef": "powerpyx-kenton"
      }
     }
    ]
@@ -2506,12 +2698,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -8000,
-      "y": -1000,
+      "x": -7552,
+      "y": -917,
       "precision": "area",
-      "landmark": "Open water off the southern tip of Belpoint, west of Bobcat Bight",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton"
+      "sourceRef": "powerpyx-kenton"
      }
     }
    ]
@@ -2569,12 +2761,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -8000,
-      "y": -1000,
+      "x": -7552,
+      "y": -917,
       "precision": "area",
-      "landmark": "Open water off the southern tip of Belpoint, west of Bobcat Bight",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton"
+      "sourceRef": "powerpyx-kenton"
      }
     }
    ]
@@ -2632,12 +2824,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -8000,
-      "y": -1000,
+      "x": -7552,
+      "y": -917,
       "precision": "area",
-      "landmark": "Open water off the southern tip of Belpoint, west of Bobcat Bight",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton"
+      "sourceRef": "powerpyx-kenton"
      }
     }
    ]
@@ -2695,12 +2887,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -8000,
-      "y": -1000,
+      "x": -7552,
+      "y": -917,
       "precision": "area",
-      "landmark": "Open water off the southern tip of Belpoint, west of Bobcat Bight",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton"
+      "sourceRef": "powerpyx-kenton"
      }
     }
    ]

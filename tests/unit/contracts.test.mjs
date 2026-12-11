@@ -60,6 +60,15 @@ test('cross-collection references, goals and places are checked catalog-wide', (
   }
 });
 
+test('a source ID means the same URL in every collection', () => {
+  const fx = fixture();
+  fx.sources.push({ id: 'vgc', publisher: 'VGC', title: 'Another page', url: 'https://www.videogameschronicle.com/other/', retrieved: '2026-12-10' });
+  const { index, cols, places } = catalogWith(fx);
+  assert.ok(validateCatalog(index, cols, places).some((e) => e.includes('source "vgc" has a different URL')));
+  fx.sources[1].url = randy().sources.find((s) => s.id === 'vgc').url;
+  assert.deepEqual(validateCatalog(index, { ...cols, [fx.id]: fx }, places), [], 'same ID and URL is fine');
+});
+
 test('a location may point at the same spot in another collection', () => {
   const fx = fixture();
   fx.items[1].spawns[0].sameAs = 'rwl-bravado-banshee--sunrise-premium-autos';

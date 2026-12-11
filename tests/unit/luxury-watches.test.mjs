@@ -58,7 +58,7 @@ test('the missable stranger encounter is flagged permanent; nothing defaults to 
 
 test('markers only at cited GTADB landmarks', () => {
   const placed = spawns.filter((s) => s.coords);
-  assert.deepEqual(placed.map((s) => s.coords.sourceRef).sort(), ['L118', 'L121', 'L1690']);
+  assert.deepEqual(placed.map((s) => s.coords.sourceRef).sort(), ['L118', 'L121', 'L1690', 'L3078', 'L6211']);
   for (const s of placed) {
     assert.equal(s.coords.source, 'gtadb-landmarks');
     assert.equal(s.coords.precision, 'landmark');

@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "id": "randys-wish-list",
- "revision": 4,
- "updated": "2026-12-10",
+ "revision": 5,
+ "updated": "2026-12-11",
  "category": "vehicles",
  "title": "Randy's Wish List",
  "shortTitle": "Randy's cars",
@@ -132,10 +132,10 @@
    "publisher": "GTADB",
    "title": "GTA VI Landmarks Data (CC BY 4.0)",
    "url": "https://map.gtadb.org",
-   "retrieved": "2026-12-10",
+   "retrieved": "2026-12-11",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact parking spot."
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact parking spot. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
   },
   {
    "id": "gamesradar",
@@ -235,7 +235,15 @@
       "keengamer"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 1945.8,
+      "y": 649.1,
+      "precision": "area",
+      "landmark": "Ocean View Hotel, Shore Dr, Ocean Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L36"
+     }
     }
    ]
   },
@@ -572,7 +580,7 @@
      "coords": {
       "system": "leonida-m",
       "x": -2022.9,
-      "y": 7286.0,
+      "y": 7286,
       "precision": "landmark",
       "landmark": "Tallaloko Lakeside Resort, Lummox County",
       "source": "gtadb-landmarks",
@@ -1128,7 +1136,15 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 48.5,
+      "y": -1081.4,
+      "precision": "area",
+      "landmark": "Pegassi Residences South Tower, Tequesta Retreat",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L130"
+     }
     },
     {
      "id": "rwl-pegassi-toros--southside-showroom",
@@ -1159,7 +1175,15 @@
       "gtaforever"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -3378,
+      "y": 5357.3,
+      "precision": "landmark",
+      "landmark": "Paradise Wines Vineyards, Kelly County",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4783"
+     }
     },
     {
      "id": "rwl-pegassi-toros--starfish-island-homes",
@@ -1202,7 +1226,15 @@
       "vgc"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -679.5,
+      "y": 482.7,
+      "precision": "area",
+      "landmark": "NINE1NINE, Downtown",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L190"
+     }
     }
    ]
   },
@@ -1512,7 +1544,15 @@
       "gtaforever"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -650.2,
+      "y": -804.1,
+      "precision": "landmark",
+      "landmark": "Aurum Condominiums, Catalan Blvd, Tequesta",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L228"
+     }
     },
     {
      "id": "rwl-grotti-carbonizzare--status-auto-imports",
@@ -1630,7 +1670,15 @@
       "gtaforever"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7229.1,
+      "y": 162.9,
+      "precision": "landmark",
+      "landmark": "Capri Country Club, Capri",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3600"
+     }
     },
     {
      "id": "rwl-gallivanter-baller-st-d--starfish-island-garage",
@@ -1992,7 +2040,15 @@
       "keengamer"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 1945.8,
+      "y": 649.1,
+      "precision": "area",
+      "landmark": "Ocean View Hotel, Shore Dr, Ocean Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L36"
+     }
     },
     {
      "id": "rwl-pfister-neon--capri-driveways",

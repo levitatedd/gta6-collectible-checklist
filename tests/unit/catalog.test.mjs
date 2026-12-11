@@ -35,7 +35,7 @@ test('no spawn claims to be checked in-game yet, and marker positions always say
       assert.equal(s.verifiedInGame, false, s.id);
       if (s.coords) {
         assert.equal(s.coords.source, 'gtadb-landmarks', s.id);
-        assert.equal(s.coords.precision, 'landmark', s.id);
+        assert.ok(['landmark', 'area'].includes(s.coords.precision), s.id);
       }
     }
   }

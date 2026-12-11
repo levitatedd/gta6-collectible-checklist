@@ -42,7 +42,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     const story = await page.textContent(`dialog.sheet[open] .spawn[data-spawn="${id}--jasons-house"]`);
     check(`${tag}: the Jason's House copy says Chapter 1 only`, story.includes('Chapter 1 only'), story);
     check(`${tag}: the open-world copy has a map action labelled "Show copy"`, ((await page.textContent(`dialog.sheet[open] .spawn[data-spawn="${id}--247-key-lento"] a.btn-map`)) || '').trim() === 'Show copy');
-    check(`${tag}: a copy without a position says so`, (await page.textContent(`dialog.sheet[open] .spawn[data-spawn="${id}--wasteland-off-road"]`)).includes('No map position yet'));
+    check(`${tag}: the Wasteland Off-Road copy now has a map action (#60)`, ((await page.textContent(`dialog.sheet[open] .spawn[data-spawn="${id}--wasteland-off-road"] a.btn-map`)) || '').trim() === 'Show copy');
     const small = await smallTargets(page, 'dialog.sheet[open] button, dialog.sheet[open] .btn');
     check(`${tag}: sheet controls are at least 44px`, small.length === 0, small.join(', '));
     check(`${tag}: no horizontal overflow in the sheet`, await noHorizontalOverflow(page));

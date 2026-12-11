@@ -45,13 +45,14 @@ test("story copies carry chapter windows: Jason's House is Chapter 1 only", () =
   for (const s of allSpawns(mbc).filter((x) => x.id.endsWith('--bayside-apartment'))) assert.equal(s.availability.untilChapter, 3, s.id);
 });
 
-test('Book Swaps: 7 swaps, no map markers (no sourced position yet)', () => {
+test('Book Swaps: 7 swaps; only the Halloween House swap has a sourced position', () => {
   assert.equal(swaps.items.length, 7);
   assert.equal(swaps.total.count, 7);
   for (const it of swaps.items) {
     assert.equal(it.acquisition.method, 'swap', it.id);
     assert.equal(it.spawns.length, 1, it.id);
-    assert.equal(it.spawns[0].coords, null, it.id);
+    if (it.id === 'bs-badlands-revenge-ride-like-hell') assert.equal(it.spawns[0].coords.sourceRef, 'L3844');
+    else assert.equal(it.spawns[0].coords, null, it.id);
     assert.ok(it.spawns[0].sources.length >= 3, `${it.id}: reported by several guides`);
   }
 });
@@ -83,7 +84,7 @@ test('totals are reported, nothing claims an in-game check, markers come from GT
       assert.equal(s.verifiedInGame, false, s.id);
       if (s.coords) {
         assert.equal(s.coords.source, 'gtadb-landmarks', s.id);
-        assert.equal(s.coords.precision, 'landmark', s.id);
+        assert.ok(['landmark', 'area'].includes(s.coords.precision), s.id);
         assert.match(s.coords.sourceRef, /^L\d+$/, s.id);
       }
     }

@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "id": "style-magazines",
- "revision": 1,
- "updated": "2026-12-10",
+ "revision": 2,
+ "updated": "2026-12-11",
  "category": "styles",
  "title": "Style Magazines",
  "shortTitle": "Style magazines",
@@ -62,10 +62,10 @@
    "publisher": "GTADB",
    "title": "GTA VI Landmarks Data (CC BY 4.0)",
    "url": "https://map.gtadb.org",
-   "retrieved": "2026-12-10",
+   "retrieved": "2026-12-11",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact shelf or table."
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact shelf or table. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
   }
  ],
  "items": [
@@ -303,7 +303,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1194.2,
+      "y": -1410.4,
+      "precision": "landmark",
+      "landmark": "Eternity Apartments, Tequesta",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L242"
+     }
     }
    ]
   },
@@ -577,7 +585,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 1728.7,
+      "y": 1058.8,
+      "precision": "landmark",
+      "landmark": "The Emerald, Thompson Ave, Ocean Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4993"
+     }
     }
    ]
   },
@@ -1038,7 +1054,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2755.3,
+      "y": -3369.2,
+      "precision": "area",
+      "landmark": "Righto Cash & Carry, Hamlet",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1574"
+     }
     }
    ]
   },
@@ -1122,7 +1146,15 @@
       "keengamer-styles"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 1471.5,
+      "y": 101.6,
+      "precision": "landmark",
+      "landmark": "Luxx Artemis Heights, Ocean Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L118"
+     }
     }
    ]
   },

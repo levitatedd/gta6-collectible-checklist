@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "id": "book-swaps",
- "revision": 1,
- "updated": "2026-12-10",
+ "revision": 2,
+ "updated": "2026-12-11",
  "category": "reading",
  "title": "Book Swaps",
  "shortTitle": "Book swaps",
@@ -67,6 +67,16 @@
    "title": "GTA 6 Books, Magazines and Comics: Pickup Route and All 7 Book Swaps",
    "url": "https://finalboss.io/gta-6-magazine-book-comic-locations",
    "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-11",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org (map/data/6/landmarks.json). Positions are the landmark, not the exact spot. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
   }
  ],
  "items": [
@@ -359,7 +369,15 @@
       "finalboss-swaps"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -6642.9,
+      "y": 43.3,
+      "precision": "landmark",
+      "landmark": "Halloween House, Fortuna St, Capri",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L3844"
+     }
     }
    ]
   }

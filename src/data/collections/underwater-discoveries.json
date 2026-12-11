@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "underwater-discoveries",
- "revision": 2,
+ "revision": 3,
  "updated": "2026-12-11",
  "category": "exploration",
  "title": "Underwater Discoveries",
@@ -113,11 +113,11 @@
   {
    "id": "atlasvi-derived",
    "publisher": "atlasVI",
-   "title": "Positions derived from guide directions on the GTADB base map",
+   "title": "Positions derived from guide directions and map screenshots on the GTADB base map",
    "url": "https://github.com/levitatedd/gta6-collectible-checklist/blob/staging/docs/map-coverage.md",
    "retrieved": "2026-12-11",
    "license": "Our own work (no third-party coordinates)",
-   "note": "Approximate positions we read off the GTADB base map where guides agree on directions to a recognisable feature. Method and uncertainty per location: docs/map-coverage.md."
+   "note": "Approximate positions we derived ourselves on the GTADB base map, from guide directions to a recognisable feature or by matching the land shapes in a guide's in-game map screenshot. Method and uncertainty per location: docs/map-coverage.md."
   },
   {
    "id": "gtadb-landmarks",
@@ -172,7 +172,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -8782,
+      "y": -6755,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -217,7 +225,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 854,
+      "y": 5497,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -264,12 +280,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -7562.9,
-      "y": 3276.6,
+      "x": -9694,
+      "y": 3349,
       "precision": "area",
-      "landmark": "Wild Hog Point, Kelly County",
-      "source": "gtadb-landmarks",
-      "sourceRef": "L3434"
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
      }
     }
    ]
@@ -315,7 +331,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7642,
+      "y": -4805,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -360,7 +384,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1426,
+      "y": -6875,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -406,7 +438,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -3226,
+      "y": -7505,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     },
      "sameAs": "kt-etica-laxa-golden-pendant--dive-site"
     }
    ],
@@ -456,7 +496,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2626,
+      "y": -7157,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     },
      "sameAs": "kt-noche-antique-candlestick--dive-site"
     }
    ],
@@ -506,7 +554,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -478,
+      "y": -5279,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -554,12 +610,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2900,
-      "y": -6920,
+      "x": -2770,
+      "y": -6905,
       "precision": "area",
-      "landmark": "Between the hooked island and the long island south of it, off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-underwater"
      },
      "sameAs": "kt-lujuriosa-ceremonial-bowl--dive-site"
     }
@@ -612,12 +668,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -2600,
-      "y": -6750,
+      "x": -2566,
+      "y": -6809,
       "precision": "area",
-      "landmark": "Just east of the small hooked island off south-east Key Lento",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "keengamer-kenton gfinity"
+      "sourceRef": "powerpyx-underwater"
      },
      "sameAs": "kt-cinco-torres-ancient-ceremonial-mask--dive-site"
     }
@@ -668,7 +724,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -1858,
+      "y": -7019,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     },
      "sameAs": "kt-santa-sierra-brass-spyglass--dive-site"
     }
    ],
@@ -717,7 +781,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7492,
+      "y": -2831,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -764,12 +836,12 @@
      ],
      "coords": {
       "system": "leonida-m",
-      "x": -5950,
-      "y": -2700,
+      "x": -5758,
+      "y": -2975,
       "precision": "area",
-      "landmark": "South of the Bobcat Key airstrip, north-west of Watson Bay",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
       "source": "atlasvi-derived",
-      "sourceRef": "gfinity"
+      "sourceRef": "powerpyx-underwater"
      }
     }
    ]
@@ -815,7 +887,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7768,
+      "y": -515,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -860,7 +940,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -5884,
+      "y": -3755,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -905,7 +993,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -3868,
+      "y": -7565,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -950,7 +1046,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 2450,
+      "y": -1745,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -995,7 +1099,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -7996,
+      "y": 1951,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     },
      "conflicts": [
       "Gfinity places it off Vice Beach in Vice-Dale County; PowerPyx and Gaming.net list it under Kelly County."
      ]
@@ -1043,7 +1155,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -4288,
+      "y": -5831,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     },
      "conflicts": [
       "Gfinity places it off Vice-Dale County and the central coast; PowerPyx and Gaming.net list it under Mariana County."
      ]
@@ -1091,7 +1211,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null,
+     "coords": {
+      "system": "leonida-m",
+      "x": -2998,
+      "y": -6281,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     },
      "conflicts": [
       "Gfinity places it off Vice-Dale County; PowerPyx and Gaming.net list it under Mariana County."
      ]
@@ -1139,7 +1267,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -3280,
+      "y": -7967,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1184,7 +1320,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1276,
+      "y": -6191,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1229,7 +1373,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -784,
+      "y": -6365,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1274,7 +1426,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -580,
+      "y": -5465,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1319,7 +1479,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -928,
+      "y": -6251,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1364,7 +1532,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1084,
+      "y": -5465,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1409,7 +1585,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2410,
+      "y": -7025,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1454,7 +1638,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1456,
+      "y": -5975,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1499,7 +1691,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -754,
+      "y": -6593,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1544,7 +1744,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1390,
+      "y": -5669,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1589,7 +1797,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -4300,
+      "y": -8153,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1634,7 +1850,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -994,
+      "y": -5747,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   },
@@ -1679,7 +1903,15 @@
       "underwater",
       "offshore"
      ],
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1504,
+      "y": -7079,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±50 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx-underwater"
+     }
     }
    ]
   }

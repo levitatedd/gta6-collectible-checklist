@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { loadCatalogFiles } from '../../tools/catalog-files.mjs';
 import { coverage } from '../../tools/map-coverage.mjs';
 import { MATCHES, DERIVED, GTADB_SOURCE } from '../../tools/gtadb-landmark-matches.mjs';
+import { SCREENSHOT } from '../../tools/screenshot-matches.mjs';
 
 const files = loadCatalogFiles();
 const { index, collections } = files;
@@ -65,8 +66,23 @@ test('derived positions are applied as reviewed', () => {
   }
 });
 
+test('screenshot-matched positions are applied as reviewed, citing the guide the collection lists', () => {
+  const byId = new Map(spawns.map((x) => [x.s.id, x]));
+  const seen = new Set();
+  for (const [ids, x, y, label, guides] of SCREENSHOT) for (const id of ids) {
+    const hit = byId.get(id);
+    assert.ok(hit, `${id} exists`);
+    assert.ok(!seen.has(id), `${id} listed once`);
+    seen.add(id);
+    const { c, s } = hit;
+    assert.deepEqual([s.coords.x, s.coords.y, s.coords.source, s.coords.precision, s.coords.landmark], [x, y, 'atlasvi-derived', 'area', label], id);
+    assert.ok(guides.split(' ').includes(s.coords.sourceRef), id);
+    assert.ok(c.sources.some((src) => src.id === s.coords.sourceRef), `${id}: guide listed by ${c.id}`);
+  }
+});
+
 test('coverage never drops below the #60 audit', () => {
-  const floor = { 'randys-wish-list': 29, 'wymans-classic-cars': 10, 'kentons-treasures': 17, 'underwater-discoveries': 4,
+  const floor = { 'randys-wish-list': 29, 'wymans-classic-cars': 10, 'kentons-treasures': 41, 'underwater-discoveries': 33,
     'luxury-watches': 10, 'magazines-books-comics': 32, 'book-swaps': 5, 'style-magazines': 17, 'unique-playlists': 2 };
   const rows = coverage(files);
   assert.deepEqual(rows.map((r) => r.id), index.collections.map((e) => e.id));

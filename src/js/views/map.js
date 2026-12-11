@@ -12,6 +12,7 @@ import { BUILD_INFO } from '../build-info.js';
 import { toggleWithUndo } from '../actions.js';
 import { itemIcon, precisionNote, locationNoun, isExactPosition } from '../catalog/types.js';
 import { canGoBack } from '../router.js';
+import { DEFAULT_MAP_PREFS, serviceVisible, servesContext, selectAll, toggleCollection } from '../map-filters.js';
 
 let leafletPromise;
 const loadLeaflet = () => (leafletPromise ||= import('../../vendor/leaflet/leaflet-src.esm.js'));
@@ -41,7 +42,7 @@ export function mappedPlaces(catalog) {
   return (catalog.places || []).filter((p) => p.coords?.system === 'leonida-m');
 }
 
-const mapPrefs = () => ({ hideDone: false, collections: 'all', places: true, ...(prefs.get().map || {}) });
+const mapPrefs = () => ({ ...DEFAULT_MAP_PREFS, ...(prefs.get().map || {}) });
 const setMapPrefs = (patch) => prefs.update({ map: { ...mapPrefs(), ...patch } });
 
 export function createMapView({ catalog, progress }) {
@@ -82,13 +83,15 @@ export function createMapView({ catalog, progress }) {
 
   const canvas = h('div', { class: 'map-canvas', id: 'map', role: 'region', 'aria-label': 'Map of Leonida with collectible spots' });
   const status = h('p', { class: 'map-status', 'aria-live': 'polite' });
-  const filters = h('div', { class: 'chip-row map-chips', role: 'group', 'aria-label': 'Map filters' });
+  // Two groups: show/hide toggles, then the collection choice with All first.
+  const filters = h('div', { class: 'map-chips' });
   const card = h('div', { class: 'map-card', hidden: true, 'aria-live': 'polite' });
   const listPanel = h('div', { class: 'map-list', hidden: true, id: 'map-list' });
   const listBtn = h('button', { type: 'button', class: 'map-fab', 'aria-expanded': 'false', 'aria-controls': 'map-list', onclick: () => toggleList() }, icon('list', { size: 20 }), h('span', { text: 'List' }));
   const notice = h('div', { class: 'map-notice' });
 
-  const placeVisible = (p) => state.places && (state.collections === 'all' || p.collections.includes(state.collections)) && p.collections.some((id) => shownCollections().some((c) => c.id === id));
+  const shownIds = () => new Set(shownCollections().map((c) => c.id));
+  const placeVisible = (p) => serviceVisible(p, { services: state.places, collection: state.collections, shownIds: shownIds() });
   const visible = (s) => {
     if (!inShown(s)) return false;
     if (state.collections !== 'all' && s.item.collection.id !== state.collections) return false;
@@ -100,15 +103,25 @@ export function createMapView({ catalog, progress }) {
     const cols = shownCollections();
     const doneCount = all.filter((s) => progress.isDone(s.item.id)).length;
     const hideLabel = cols.length === 1 ? `Hide ${cols[0].completion.label.toLowerCase()}` : 'Hide completed';
+    const save = (next) => { state = next; setMapPrefs(state); refresh(); };
+    // Services relevant to what is on screen, whether or not the toggle is on.
+    const serviceCount = places.filter((p) => servesContext(p, { collection: state.collections, shownIds: shownIds() })).length;
+    const multi = cols.length > 1;
     set(filters,
-      chip({ label: hideLabel, pressed: state.hideDone, count: doneCount, onClick: () => { state = { ...state, hideDone: !state.hideDone }; setMapPrefs(state); refresh(); } }),
-      places.length ? chip({ label: 'Places', pressed: state.places, count: places.filter(placeVisible).length, onClick: () => { state = { ...state, places: !state.places }; setMapPrefs(state); refresh(); } }) : null,
-      cols.length > 1 && chip({ label: 'All', pressed: state.collections === 'all', onClick: () => { state = { ...state, collections: 'all' }; setMapPrefs(state); refresh(); } }),
-      ...cols.map((c) => chip({
-        label: c.shortTitle, pressed: state.collections === 'all' || state.collections === c.id,
-        count: all.filter((s) => s.item.collection === c).length,
-        onClick: () => { state = { ...state, collections: state.collections === c.id && cols.length > 1 ? 'all' : c.id }; setMapPrefs(state); refresh(); },
-      })));
+      h('div', { class: 'chip-row map-toggles', role: 'group', 'aria-label': 'Show on map' },
+        chip({ label: hideLabel, pressed: state.hideDone, count: doneCount, variant: 'toggle', onClick: () => save({ ...state, hideDone: !state.hideDone }) }),
+        places.length ? chip({
+          label: 'Services', pressed: state.places, count: serviceCount, variant: 'toggle', lead: h('span', { class: 'service-swatch', 'aria-hidden': 'true' }, icon('service', { size: 14 })),
+          title: 'Non-collectible service locations, like the shops that buy or restore what you collect', onClick: () => save({ ...state, places: !state.places }),
+        }) : null),
+      h('div', { class: ['map-collections', multi && 'has-all'], role: 'group', 'aria-label': 'Collections on map' },
+        multi ? chip({ label: 'All', pressed: state.collections === 'all', variant: 'all', lead: icon('layers', { size: 16 }), ariaLabel: 'All collections', onClick: () => save(selectAll(state)) }) : null,
+        h('div', { class: 'chip-row map-collection-chips' },
+          ...cols.map((c) => chip({
+            label: c.shortTitle, pressed: state.collections === 'all' || state.collections === c.id,
+            count: all.filter((s) => s.item.collection === c).length,
+            onClick: () => save(toggleCollection(state, c.id, cols.length)),
+          })))));
   }
 
   function markerIcon(s) {
@@ -136,7 +149,7 @@ export function createMapView({ catalog, progress }) {
         m.setIcon(placeIcon(p));
         if (!map.hasLayer(m)) m.addTo(map);
         const elm = m.getElement();
-        if (elm) { elm.setAttribute('aria-label', `${p.name} (place, not a collectible)`); elm.setAttribute('role', 'button'); elm.dataset.place = p.id; }
+        if (elm) { elm.setAttribute('aria-label', `${p.name} (service, not a collectible)`); elm.setAttribute('role', 'button'); elm.dataset.place = p.id; }
       } else if (map.hasLayer(m)) {
         m.remove();
         if (selected === p.id) closeCard();
@@ -193,7 +206,7 @@ export function createMapView({ catalog, progress }) {
 
   function placeIcon(p) {
     const cls = ['pin', 'pin-place', selected === p.id && 'pin-selected'].filter(Boolean).join(' ');
-    return L.divIcon({ className: 'pin-wrap', html: h('span', { class: cls }, h('span', { class: 'pin-dot' }, icon('pin', { size: 16 }))), iconSize: [44, 44], iconAnchor: anchor(p.id) });
+    return L.divIcon({ className: 'pin-wrap', html: h('span', { class: cls }, h('span', { class: 'pin-dot' }, icon('service', { size: 16 }))), iconSize: [44, 44], iconAnchor: anchor(p.id) });
   }
 
   const backButton = () => (arrivedFromLink && canGoBack()
@@ -290,7 +303,7 @@ export function createMapView({ catalog, progress }) {
       markers.set(s.id, m);
     }
     for (const p of places) {
-      // Places (shops, services) sit above collectible pins so they stay tappable.
+      // Services sit above collectible pins so they stay tappable.
       const m = L.marker([p.coords.y, p.coords.x], { icon: placeIcon(p), keyboard: true, title: '', alt: p.name, zIndexOffset: 1000 });
       m.on('click', () => selectPlace(p));
       markers.set(p.id, m);

@@ -100,8 +100,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.click('.leaflet-marker-icon[data-place="place-fixture-shop"]');
   await page.waitForSelector('.map-card:not([hidden])');
   check('a place card says it is not a collectible', (await page.textContent('.map-card')).includes('Not a collectible') && (await page.textContent('.map-card')).includes('Fixture shop'));
-  await page.click('.chip-row .chip:has-text("Places")');
-  check('places can be hidden', (await page.$$eval('.pin-place', (e) => e.length)) === 0);
+  await page.click('.chip-row .chip:has-text("Services")');
+  check('services can be hidden', (await page.$$eval('.pin-place', (e) => e.length)) === 0);
   check('no console or CSP errors in the fixture', page.errors.length === 0, page.errors.join(' | '));
   await page.context().close();
 }

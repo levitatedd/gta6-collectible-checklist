@@ -17,7 +17,26 @@
    "id": "underwater-discoveries",
    "file": "collections/underwater-discoveries.json"
   },
-  { "id": "luxury-watches", "file": "collections/luxury-watches.json" }
+  {
+   "id": "luxury-watches",
+   "file": "collections/luxury-watches.json"
+  },
+  {
+   "id": "magazines-books-comics",
+   "file": "collections/magazines-books-comics.json"
+  },
+  {
+   "id": "book-swaps",
+   "file": "collections/book-swaps.json"
+  },
+  {
+   "id": "style-magazines",
+   "file": "collections/style-magazines.json"
+  },
+  {
+   "id": "unique-playlists",
+   "file": "collections/unique-playlists.json"
+  }
  ],
  "places": "places.json",
  "goals": [
@@ -41,6 +60,22 @@
     "kentons-treasures/keengamer-kenton",
     "kentons-treasures/powerpyx-kenton",
     "kentons-treasures/gtaboss"
+   ]
+  },
+  {
+   "id": "reading-100",
+   "title": "Reading for 100%",
+   "members": [
+    "magazines-books-comics",
+    "book-swaps"
+   ],
+   "required": 30,
+   "status": "reported",
+   "note": "Guides say 30 of the 34 titles and book swaps count towards 100% completion, so four can be skipped.",
+   "sources": [
+    "book-swaps/gamesgg-swaps",
+    "book-swaps/holdtoreset-swaps",
+    "magazines-books-comics/gtaboss-reading"
    ]
   }
  ]

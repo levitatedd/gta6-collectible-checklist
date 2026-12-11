@@ -1,0 +1,1636 @@
+{
+ "schema": 1,
+ "id": "underwater-discoveries",
+ "revision": 1,
+ "updated": "2026-12-10",
+ "category": "exploration",
+ "title": "Underwater Discoveries",
+ "shortTitle": "Underwater",
+ "description": "Sunken sites that register when you dive to them: wrecks, BURG facilities, reefs and remains.",
+ "kicker": "Exploration",
+ "icon": "dive",
+ "itemNoun": {
+  "one": "discovery",
+  "many": "discoveries"
+ },
+ "locationNoun": {
+  "one": "site",
+  "many": "sites"
+ },
+ "mapAction": "Show site",
+ "completion": {
+  "label": "Discovered",
+  "action": "Mark discovered",
+  "undoAction": "Mark not discovered"
+ },
+ "total": {
+  "count": 33,
+  "status": "reported",
+  "note": "Gfinity, PowerPyx and Gaming.net all list the same 33 sites. Guides report that all 33 count towards 100% completion. Not yet confirmed in-game for this app."
+ },
+ "unlock": "Diving opens in Chapter 1 with Island Dreams. Progress shows in the game under Collections › Exploration › Underwater Discoveries.",
+ "availability": {
+  "fromChapter": 1,
+  "untilChapter": null,
+  "missable": "unknown",
+  "requires": [
+   "Scuba gear"
+  ],
+  "note": "No guide says whether any site can be missed.",
+  "sources": [
+   "gfinity",
+   "powerpyx-underwater"
+  ]
+ },
+ "conflicts": [
+  "Guides place a few sites in different counties; those sites show the disagreement and have no region.",
+  "Bobcat Dive Site and Belpoint Strait hold Kenton's treasure but are not Underwater Discoveries (KeenGamer, Player.One, and PowerPyx's list of 33).",
+  "County from PowerPyx and Gaming.net; Gfinity gives only the nearby landmark. Exact positions are not published as data anywhere we can cite, so no site has a map marker yet."
+ ],
+ "groups": [
+  {
+   "id": "burg",
+   "label": "BURG facilities",
+   "description": "Underwater facilities entered through a hatch below a yellow platform on the surface."
+  },
+  {
+   "id": "kenton",
+   "label": "Kenton's wrecks",
+   "description": "The six Spanish wrecks tied to Kenton. Visiting registers the discovery; the treasures inside are tracked in Kenton's Treasures."
+  },
+  {
+   "id": "remains",
+   "label": "Marine remains",
+   "description": "Bones and carcasses on the seabed."
+  },
+  {
+   "id": "landmarks",
+   "label": "Landmarks and reefs",
+   "description": "Sculptures, reefs and other built sites."
+  },
+  {
+   "id": "wrecks",
+   "label": "Wrecks and sunken vehicles",
+   "description": "Ships, planes and other vehicles on the seabed."
+  }
+ ],
+ "sources": [
+  {
+   "id": "gfinity",
+   "publisher": "Gfinity",
+   "title": "GTA 6: All 33 Underwater Discoveries & locations guide",
+   "url": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "powerpyx-underwater",
+   "publisher": "PowerPyx",
+   "title": "GTA 6: All 33 Underwater Discovery locations",
+   "url": "https://www.powerpyx.com/?p=380060",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gamingnet",
+   "publisher": "Gaming.net",
+   "title": "GTA 6 Underwater Discoveries guide",
+   "url": "https://www.gaming.net/gta-underwater-discoveries-guide/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "keengamer",
+   "publisher": "KeenGamer",
+   "title": "GTA 6: All 7 Kenton's Treasure set locations and rewards",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "playerone",
+   "publisher": "Player.One",
+   "title": "GTA 6 underwater treasure guide: hidden wrecks and all 33 discoveries",
+   "url": "https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "items": [
+  {
+   "id": "ud-burg-facility-1",
+   "name": "Burg Facility 1",
+   "group": "burg",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-burg-facility-1--site",
+     "kind": "primary",
+     "place": "Burg Facility 1",
+     "area": "Mile Zero Air Station",
+     "region": "Mariana County",
+     "hint": "West of Mile Zero Air Station, below a yellow platform on the surface. Go in through the hatch.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-burg-facility-2",
+   "name": "Burg Facility 2",
+   "group": "burg",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-burg-facility-2--site",
+     "kind": "primary",
+     "place": "Burg Facility 2",
+     "area": "Little Hardin Island",
+     "region": "Leonard County",
+     "hint": "East of Little Hardin Island, below a yellow surface platform.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-burg-facility-3",
+   "name": "Burg Facility 3",
+   "group": "burg",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-burg-facility-3--site",
+     "kind": "primary",
+     "place": "Burg Facility 3",
+     "area": "Wild Hog Point",
+     "region": "Kelly County",
+     "hint": "Off the west coast at Wild Hog Point, below a yellow surface platform.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-burg-facility-4",
+   "name": "Burg Facility 4",
+   "group": "burg",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-burg-facility-4--site",
+     "kind": "primary",
+     "place": "Burg Facility 4",
+     "area": "Mile Zero Air Station",
+     "region": "Mariana County",
+     "hint": "North of Mile Zero Air Station, below a yellow platform that sticks out of the water.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-burg-facility-5",
+   "name": "Burg Facility 5",
+   "group": "burg",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-burg-facility-5--site",
+     "kind": "primary",
+     "place": "Burg Facility 5",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "East of Key Lento, below a yellow surface platform.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-nuestra-senora-de-las-etica-laxa",
+   "name": "Nuestra Señora de las Ética Laxa",
+   "group": "kenton",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet",
+    "keengamer"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-nuestra-senora-de-las-etica-laxa--site",
+     "kind": "primary",
+     "place": "Nuestra Señora de las Ética Laxa",
+     "area": "Abismo Key",
+     "region": "Mariana County",
+     "hint": "South of Key Lento, off Abismo Key. One of Kenton's treasure sites.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "kt-etica-laxa-golden-pendant--dive-site"
+    }
+   ],
+   "related": [
+    "kentons-treasures/etica-laxa"
+   ]
+  },
+  {
+   "id": "ud-nuestra-senora-de-la-noche",
+   "name": "Nuestra Señora de la Noche",
+   "group": "kenton",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet",
+    "keengamer"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-nuestra-senora-de-la-noche--site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Noche",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "South of Key Lento. One of Kenton's treasure sites.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "kt-noche-antique-candlestick--dive-site"
+    }
+   ],
+   "related": [
+    "kentons-treasures/noche"
+   ]
+  },
+  {
+   "id": "ud-nuestra-senora-del-ocio",
+   "name": "Nuestra Señora del Ocio",
+   "group": "kenton",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet",
+    "keengamer",
+    "playerone"
+   ],
+   "notes": [
+    "Holds 10 gold doubloons for Kenton. Guides disagree on whether it is a treasure set; see the conflicts."
+   ],
+   "acquisition": {
+    "method": "mission",
+    "text": "Registered automatically when you dive here during Island Dreams.",
+    "sources": [
+     "playerone",
+     "gfinity"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-nuestra-senora-del-ocio--site",
+     "kind": "primary",
+     "place": "Nuestra Señora del Ocio",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "East of Key Lento. You dive here during Island Dreams, which registers it.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-nuestra-senora-lujuriosa",
+   "name": "Nuestra Señora Lujuriosa",
+   "group": "kenton",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet",
+    "keengamer"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-nuestra-senora-lujuriosa--site",
+     "kind": "primary",
+     "place": "Nuestra Señora Lujuriosa",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "South-east of Key Lento, near Urca de Cinco Torres. One of Kenton's treasure sites.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "kt-lujuriosa-ceremonial-bowl--dive-site"
+    }
+   ],
+   "related": [
+    "kentons-treasures/lujuriosa"
+   ]
+  },
+  {
+   "id": "ud-urca-de-cinco-torres",
+   "name": "Urca de Cinco Torres",
+   "group": "kenton",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet",
+    "keengamer"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-urca-de-cinco-torres--site",
+     "kind": "primary",
+     "place": "Urca de Cinco Torres",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Off south-east Key Lento. One of Kenton's treasure sites.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "kt-cinco-torres-ancient-ceremonial-mask--dive-site"
+    }
+   ],
+   "related": [
+    "kentons-treasures/cinco-torres"
+   ]
+  },
+  {
+   "id": "ud-urca-de-santa-sierra",
+   "name": "Urca de Santa Sierra",
+   "group": "kenton",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet",
+    "keengamer"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-urca-de-santa-sierra--site",
+     "kind": "primary",
+     "place": "Urca de Santa Sierra",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "East of Key Lento in open water. One of Kenton's treasure sites; Kenton marks it later.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "kt-santa-sierra-brass-spyglass--dive-site"
+    }
+   ],
+   "related": [
+    "kentons-treasures/santa-sierra"
+   ]
+  },
+  {
+   "id": "ud-aquatic-bones",
+   "name": "Aquatic Bones",
+   "group": "remains",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-aquatic-bones--site",
+     "kind": "primary",
+     "place": "Aquatic Bones",
+     "area": "Bobcat Key",
+     "region": "Mariana County",
+     "hint": "Deep water west-south-west of Bobcat Key, near a hooked beach.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-bobcat-key-carcass",
+   "name": "Bobcat Key Carcass",
+   "group": "remains",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-bobcat-key-carcass--site",
+     "kind": "primary",
+     "place": "Bobcat Key Carcass",
+     "area": "Bobcat Key",
+     "region": "Mariana County",
+     "hint": "South of Bobcat Key's airstrip, north-west of Watson Bay.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-capri-sound-carcass",
+   "name": "Capri Sound Carcass",
+   "group": "remains",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-capri-sound-carcass--site",
+     "kind": "primary",
+     "place": "Capri Sound Carcass",
+     "area": "Capri",
+     "region": "Mariana County",
+     "hint": "Shallow water between Capri and Belpoint.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-leonida-bay-carcass",
+   "name": "Leonida Bay Carcass",
+   "group": "remains",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-leonida-bay-carcass--site",
+     "kind": "primary",
+     "place": "Leonida Bay Carcass",
+     "area": "Watson Bay",
+     "region": "Mariana County",
+     "hint": "Offshore, south-west of Watson Bay.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-coral-farm",
+   "name": "Coral Farm",
+   "group": "landmarks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-coral-farm--site",
+     "kind": "primary",
+     "place": "Coral Farm",
+     "area": "Mile Zero Air Station",
+     "region": "Mariana County",
+     "hint": "South of Mile Zero Air Station, east of the Wrecked Galleon.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-kraken-sculpture",
+   "name": "Kraken Sculpture",
+   "group": "landmarks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-kraken-sculpture--site",
+     "kind": "primary",
+     "place": "Kraken Sculpture",
+     "area": "Gloriana Key",
+     "region": "Vice-Dale County",
+     "hint": "Far offshore south of Gloriana Key, near the southern edge of the map.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-selfie-circle",
+   "name": "Selfie Circle",
+   "group": "landmarks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-selfie-circle--site",
+     "kind": "primary",
+     "place": "Selfie Circle",
+     "area": "Vice Beach",
+     "region": null,
+     "hint": "A ring of sunken statues offshore, east of Vice Beach.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "conflicts": [
+      "Gfinity places it off Vice Beach in Vice-Dale County; PowerPyx and Gaming.net list it under Kelly County."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ud-trolley-car-reefs",
+   "name": "Trolley Car Reefs",
+   "group": "landmarks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-trolley-car-reefs--site",
+     "kind": "primary",
+     "place": "Trolley Car Reefs",
+     "area": null,
+     "region": null,
+     "hint": "Offshore reef of sunken trolley cars, south-east of Leonida Bay.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "conflicts": [
+      "Gfinity places it off Vice-Dale County and the central coast; PowerPyx and Gaming.net list it under Mariana County."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ud-underwater-hotel",
+   "name": "Underwater Hotel",
+   "group": "landmarks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-underwater-hotel--site",
+     "kind": "primary",
+     "place": "Underwater Hotel",
+     "area": null,
+     "region": null,
+     "hint": "Offshore on the coastal reef line, south of Trolley Car Reefs.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "conflicts": [
+      "Gfinity places it off Vice-Dale County; PowerPyx and Gaming.net list it under Mariana County."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ud-downed-private-jet",
+   "name": "Downed Private Jet",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-downed-private-jet--site",
+     "kind": "primary",
+     "place": "Downed Private Jet",
+     "area": "Mile Zero Air Station",
+     "region": "Mariana County",
+     "hint": "Offshore, south-west of Mile Zero Air Station.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-freighter-wreck",
+   "name": "Freighter Wreck",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-freighter-wreck--site",
+     "kind": "primary",
+     "place": "Freighter Wreck",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Offshore east of Key Lento, in the Leonida Straits.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-old-shipwreck",
+   "name": "Old Shipwreck",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-old-shipwreck--site",
+     "kind": "primary",
+     "place": "Old Shipwreck",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Offshore south-east of Key Lento, near Kenton's wrecks.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-sailboat-wreck",
+   "name": "Sailboat Wreck",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-sailboat-wreck--site",
+     "kind": "primary",
+     "place": "Sailboat Wreck",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Offshore east of northern Key Lento, towards the Vice-Dale border.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-submerged-fishing-boat",
+   "name": "Submerged Fishing Boat",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-submerged-fishing-boat--site",
+     "kind": "primary",
+     "place": "Submerged Fishing Boat",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Offshore east of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-sunken-fighter-plane",
+   "name": "Sunken Fighter Plane",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-sunken-fighter-plane--site",
+     "kind": "primary",
+     "place": "Sunken Fighter Plane",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Offshore north-east of Key Lento, east of southern Vice-Dale County.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-sunken-fishing-vessel",
+   "name": "Sunken Fishing Vessel",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-sunken-fishing-vessel--site",
+     "kind": "primary",
+     "place": "Sunken Fishing Vessel",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "South of Key Lento, between Kenton's wrecks.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-sunken-helicopter",
+   "name": "Sunken Helicopter",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-sunken-helicopter--site",
+     "kind": "primary",
+     "place": "Sunken Helicopter",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Offshore east of Key Lento, near the Freighter Wreck.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-sunken-passenger-jet",
+   "name": "Sunken Passenger Jet",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-sunken-passenger-jet--site",
+     "kind": "primary",
+     "place": "Sunken Passenger Jet",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Deep water south-east of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-sunken-yacht",
+   "name": "Sunken Yacht",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-sunken-yacht--site",
+     "kind": "primary",
+     "place": "Sunken Yacht",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Offshore east of Key Lento, off the southern Vice-Dale coast.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-wrecked-galleon",
+   "name": "Wrecked Galleon",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-wrecked-galleon--site",
+     "kind": "primary",
+     "place": "Wrecked Galleon",
+     "area": "Mile Zero Air Station",
+     "region": "Mariana County",
+     "hint": "Far south, near the bottom edge of the map below Mile Zero Air Station.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-wrecked-sailing-ship",
+   "name": "Wrecked Sailing Ship",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-wrecked-sailing-ship--site",
+     "kind": "primary",
+     "place": "Wrecked Sailing Ship",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Offshore east of Key Lento, in the Leonida Straits.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "ud-wrecked-submarine",
+   "name": "Wrecked Submarine",
+   "group": "wrecks",
+   "spoiler": false,
+   "sources": [
+    "gfinity",
+    "powerpyx-underwater",
+    "gamingnet"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "other",
+    "text": "Dive to the site; it registers as a discovery when you reach it.",
+    "requires": [
+     "Scuba gear (on the back of some boats)"
+    ],
+    "sources": [
+     "powerpyx-underwater",
+     "gamingnet"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "ud-wrecked-submarine--site",
+     "kind": "primary",
+     "place": "Wrecked Submarine",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Deep offshore water south-east of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "gfinity",
+      "powerpyx-underwater",
+      "gamingnet"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  }
+ ]
+}

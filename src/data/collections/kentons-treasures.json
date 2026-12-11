@@ -1,0 +1,2563 @@
+{
+ "schema": 1,
+ "id": "kentons-treasures",
+ "revision": 1,
+ "updated": "2026-12-10",
+ "category": "treasure",
+ "title": "Kenton's Treasures",
+ "shortTitle": "Kenton's treasures",
+ "description": "Sunken treasure Kenton Rees asks Jason to recover from seven dive sites. Each piece counts once; a set is complete when all its pieces are recovered.",
+ "kicker": "Dive collection",
+ "icon": "treasure",
+ "itemNoun": {
+  "one": "treasure",
+  "many": "treasures"
+ },
+ "locationNoun": {
+  "one": "dive site",
+  "many": "dive sites"
+ },
+ "mapAction": "Show dive site",
+ "completion": {
+  "label": "Recovered",
+  "action": "Mark recovered",
+  "undoAction": "Mark not recovered"
+ },
+ "total": {
+  "count": 41,
+  "status": "reported",
+  "note": "KeenGamer and PowerPyx both list 41 pieces in 7 sets. Guides report that 5 of the 7 sets count towards 100% completion. Not yet confirmed in-game for this app."
+ },
+ "unlock": "Opens in Chapter 1 after Jason's mission Island Dreams for Kenton Rees in Key Lento. Kenton then calls and marks dive sites a few at a time. Progress also shows in the game under Kenton Rees in the Progress menu.",
+ "availability": {
+  "fromChapter": 1,
+  "untilChapter": null,
+  "missable": "no",
+  "requires": [
+   "Island Dreams (Chapter 1, Jason)"
+  ],
+  "note": "Guides say Kenton is away for a while after Chapter 1 and that his dive sites stay available after the story.",
+  "sources": [
+   "keengamer",
+   "powerpyx-kenton",
+   "finalboss"
+  ]
+ },
+ "conflicts": [
+  "Nuestra Señora del Ocio, the wreck from Island Dreams, holds 10 gold doubloons. KeenGamer and PowerPyx say it isn't one of Kenton's seven sets; NiaDB lists it among his wrecks. It is tracked here only as an Underwater Discovery.",
+  "PowerPyx's set guide says all seven sets count as Underwater Discoveries, but Bobcat Dive Site and Belpoint Strait aren't in its own (or anyone's) list of 33 discoveries.",
+  "Payouts: KeenGamer reports $200 per treasure plus a set bonus of unstated size. No other guide gives amounts, so the app shows none."
+ ],
+ "groups": [
+  {
+   "id": "noche",
+   "label": "Nuestra Señora de la Noche",
+   "description": "7 pieces. Marked first, after Island Dreams."
+  },
+  {
+   "id": "etica-laxa",
+   "label": "Nuestra Señora de la Ética Laxa",
+   "description": "5 pieces. Marked first, after Island Dreams."
+  },
+  {
+   "id": "cinco-torres",
+   "label": "Urca de Cinco Torres",
+   "description": "6 pieces. Marked after the first two sets are handed in."
+  },
+  {
+   "id": "lujuriosa",
+   "label": "Nuestra Señora Lujuriosa",
+   "description": "6 pieces. Marked after the first two sets are handed in."
+  },
+  {
+   "id": "santa-sierra",
+   "label": "Urca de Santa Sierra",
+   "description": "6 pieces. Marked after the first two sets are handed in."
+  },
+  {
+   "id": "bobcat",
+   "label": "Bobcat Dive Site",
+   "description": "6 pieces. Marked last, in Chapter 3."
+  },
+  {
+   "id": "belpoint",
+   "label": "Belpoint Strait",
+   "description": "5 pieces. Marked last, in Chapter 3."
+  }
+ ],
+ "sources": [
+  {
+   "id": "keengamer",
+   "publisher": "KeenGamer",
+   "title": "GTA 6: All 7 Kenton's Treasure set locations and rewards",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "powerpyx-kenton",
+   "publisher": "PowerPyx",
+   "title": "GTA 6: Kenton Sets (Search the Dive Sites) locations",
+   "url": "https://www.powerpyx.com/?p=381158",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtaboss",
+   "publisher": "GTA Boss",
+   "title": "GTA 6 Kenton's Treasures map",
+   "url": "https://www.gtaboss.gg/gta-6/collectibles/kentons-treasures",
+   "retrieved": "2026-12-10",
+   "note": "Lists all seven dive sites; names the pieces for two of them."
+  },
+  {
+   "id": "niadb",
+   "publisher": "NiaDB",
+   "title": "GTA 6 Kenton wrecks",
+   "url": "https://meowdb.com/gta6/collectibles/kenton-wrecks",
+   "retrieved": "2026-12-10",
+   "note": "Lists six wrecks and names treasures once a second source confirms them. NiaDB asks for a credit link when its data is used."
+  },
+  {
+   "id": "finalboss",
+   "publisher": "FinalBoss",
+   "title": "GTA 6 Kenton diving guide: shipwreck sets and 33 underwater discoveries",
+   "url": "https://finalboss.io/gta-6-kenton-underwater-discoveries",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "playerone",
+   "publisher": "Player.One",
+   "title": "GTA 6 underwater treasure guide: hidden wrecks and all 33 discoveries",
+   "url": "https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-10",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Position of Island Dreams Boat Charters (L4394), from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). GTADB has no positioned entry for any dive site."
+  }
+ ],
+ "items": [
+  {
+   "id": "kt-noche-antique-candlestick",
+   "name": "Antique Candlestick",
+   "group": "noche",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-noche-antique-candlestick--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Noche",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off the south of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-la-noche--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-la-noche"
+   ]
+  },
+  {
+   "id": "kt-noche-dragon-pipe",
+   "name": "Dragon Pipe",
+   "group": "noche",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-noche-dragon-pipe--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Noche",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off the south of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-la-noche--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-la-noche"
+   ]
+  },
+  {
+   "id": "kt-noche-ivory-saint",
+   "name": "Ivory Saint",
+   "group": "noche",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-noche-ivory-saint--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Noche",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off the south of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-la-noche--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-la-noche"
+   ]
+  },
+  {
+   "id": "kt-noche-pewter-gauntlet",
+   "name": "Pewter Gauntlet",
+   "group": "noche",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-noche-pewter-gauntlet--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Noche",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off the south of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-la-noche--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-la-noche"
+   ]
+  },
+  {
+   "id": "kt-noche-purple-gemstone",
+   "name": "Purple Gemstone",
+   "group": "noche",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-noche-purple-gemstone--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Noche",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off the south of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-la-noche--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-la-noche"
+   ]
+  },
+  {
+   "id": "kt-noche-serpentine-statue",
+   "name": "Serpentine Statue",
+   "group": "noche",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-noche-serpentine-statue--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Noche",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off the south of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-la-noche--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-la-noche"
+   ]
+  },
+  {
+   "id": "kt-noche-stained-doubloon",
+   "name": "Stained Doubloon",
+   "group": "noche",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-noche-stained-doubloon--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Noche",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off the south of Key Lento.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-la-noche--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-la-noche"
+   ]
+  },
+  {
+   "id": "kt-etica-laxa-golden-pendant",
+   "name": "Golden Pendant",
+   "group": "etica-laxa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-etica-laxa-golden-pendant--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Ética Laxa",
+     "area": "Abismo Key",
+     "region": "Mariana County",
+     "hint": "Wreck south of Key Lento, off Abismo Key.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-las-etica-laxa"
+   ]
+  },
+  {
+   "id": "kt-etica-laxa-golden-chalice",
+   "name": "Golden Chalice",
+   "group": "etica-laxa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-etica-laxa-golden-chalice--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Ética Laxa",
+     "area": "Abismo Key",
+     "region": "Mariana County",
+     "hint": "Wreck south of Key Lento, off Abismo Key.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-las-etica-laxa"
+   ]
+  },
+  {
+   "id": "kt-etica-laxa-ancient-snuff-box",
+   "name": "Ancient Snuff Box",
+   "group": "etica-laxa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-etica-laxa-ancient-snuff-box--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Ética Laxa",
+     "area": "Abismo Key",
+     "region": "Mariana County",
+     "hint": "Wreck south of Key Lento, off Abismo Key.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-las-etica-laxa"
+   ]
+  },
+  {
+   "id": "kt-etica-laxa-ceremonial-spoon",
+   "name": "Ceremonial Spoon",
+   "group": "etica-laxa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-etica-laxa-ceremonial-spoon--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Ética Laxa",
+     "area": "Abismo Key",
+     "region": "Mariana County",
+     "hint": "Wreck south of Key Lento, off Abismo Key.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-las-etica-laxa"
+   ]
+  },
+  {
+   "id": "kt-etica-laxa-battered-doubloon",
+   "name": "Battered Doubloon",
+   "group": "etica-laxa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss",
+    "niadb"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these first, after Island Dreams. Guides say the dive sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-etica-laxa-battered-doubloon--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora de la Ética Laxa",
+     "area": "Abismo Key",
+     "region": "Mariana County",
+     "hint": "Wreck south of Key Lento, off Abismo Key.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-de-las-etica-laxa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-de-las-etica-laxa"
+   ]
+  },
+  {
+   "id": "kt-cinco-torres-ancient-ceremonial-mask",
+   "name": "Ancient Ceremonial Mask",
+   "group": "cinco-torres",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-cinco-torres-ancient-ceremonial-mask--dive-site",
+     "kind": "primary",
+     "place": "Urca de Cinco Torres",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, near the small green islands.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-cinco-torres--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-cinco-torres"
+   ]
+  },
+  {
+   "id": "kt-cinco-torres-ceremonial-plate",
+   "name": "Ceremonial Plate",
+   "group": "cinco-torres",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-cinco-torres-ceremonial-plate--dive-site",
+     "kind": "primary",
+     "place": "Urca de Cinco Torres",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, near the small green islands.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-cinco-torres--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-cinco-torres"
+   ]
+  },
+  {
+   "id": "kt-cinco-torres-golden-glove",
+   "name": "Golden Glove",
+   "group": "cinco-torres",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-cinco-torres-golden-glove--dive-site",
+     "kind": "primary",
+     "place": "Urca de Cinco Torres",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, near the small green islands.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-cinco-torres--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-cinco-torres"
+   ]
+  },
+  {
+   "id": "kt-cinco-torres-jade-eye-cup",
+   "name": "Jade-Eye Cup",
+   "group": "cinco-torres",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-cinco-torres-jade-eye-cup--dive-site",
+     "kind": "primary",
+     "place": "Urca de Cinco Torres",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, near the small green islands.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-cinco-torres--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-cinco-torres"
+   ]
+  },
+  {
+   "id": "kt-cinco-torres-rusty-doubloon",
+   "name": "Rusty Doubloon",
+   "group": "cinco-torres",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-cinco-torres-rusty-doubloon--dive-site",
+     "kind": "primary",
+     "place": "Urca de Cinco Torres",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, near the small green islands.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-cinco-torres--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-cinco-torres"
+   ]
+  },
+  {
+   "id": "kt-cinco-torres-sacred-necklace",
+   "name": "Sacred Necklace",
+   "group": "cinco-torres",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-cinco-torres-sacred-necklace--dive-site",
+     "kind": "primary",
+     "place": "Urca de Cinco Torres",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, near the small green islands.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-cinco-torres--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-cinco-torres"
+   ]
+  },
+  {
+   "id": "kt-lujuriosa-ceremonial-bowl",
+   "name": "Ceremonial Bowl",
+   "group": "lujuriosa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-lujuriosa-ceremonial-bowl--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora Lujuriosa",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-lujuriosa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-lujuriosa"
+   ]
+  },
+  {
+   "id": "kt-lujuriosa-ceremonial-knife",
+   "name": "Ceremonial Knife",
+   "group": "lujuriosa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-lujuriosa-ceremonial-knife--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora Lujuriosa",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-lujuriosa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-lujuriosa"
+   ]
+  },
+  {
+   "id": "kt-lujuriosa-golden-llama",
+   "name": "Golden Llama",
+   "group": "lujuriosa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-lujuriosa-golden-llama--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora Lujuriosa",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-lujuriosa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-lujuriosa"
+   ]
+  },
+  {
+   "id": "kt-lujuriosa-golden-statuette",
+   "name": "Golden Statuette",
+   "group": "lujuriosa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-lujuriosa-golden-statuette--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora Lujuriosa",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-lujuriosa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-lujuriosa"
+   ]
+  },
+  {
+   "id": "kt-lujuriosa-jade-lobe-tankard",
+   "name": "Jade-Lobe Tankard",
+   "group": "lujuriosa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-lujuriosa-jade-lobe-tankard--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora Lujuriosa",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-lujuriosa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-lujuriosa"
+   ]
+  },
+  {
+   "id": "kt-lujuriosa-shiny-doubloon",
+   "name": "Shiny Doubloon",
+   "group": "lujuriosa",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-lujuriosa-shiny-doubloon--dive-site",
+     "kind": "primary",
+     "place": "Nuestra Señora Lujuriosa",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-nuestra-senora-lujuriosa--site"
+    }
+   ],
+   "related": [
+    "ud-nuestra-senora-lujuriosa"
+   ]
+  },
+  {
+   "id": "kt-santa-sierra-brass-spyglass",
+   "name": "Brass Spyglass",
+   "group": "santa-sierra",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-santa-sierra-brass-spyglass--dive-site",
+     "kind": "primary",
+     "place": "Urca de Santa Sierra",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-santa-sierra--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-santa-sierra"
+   ]
+  },
+  {
+   "id": "kt-santa-sierra-dividing-compass",
+   "name": "Dividing Compass",
+   "group": "santa-sierra",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-santa-sierra-dividing-compass--dive-site",
+     "kind": "primary",
+     "place": "Urca de Santa Sierra",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-santa-sierra--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-santa-sierra"
+   ]
+  },
+  {
+   "id": "kt-santa-sierra-ornate-pocket-watch",
+   "name": "Ornate Pocket Watch",
+   "group": "santa-sierra",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-santa-sierra-ornate-pocket-watch--dive-site",
+     "kind": "primary",
+     "place": "Urca de Santa Sierra",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-santa-sierra--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-santa-sierra"
+   ]
+  },
+  {
+   "id": "kt-santa-sierra-santa-sierra-bell",
+   "name": "Santa Sierra Bell",
+   "group": "santa-sierra",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-santa-sierra-santa-sierra-bell--dive-site",
+     "kind": "primary",
+     "place": "Urca de Santa Sierra",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-santa-sierra--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-santa-sierra"
+   ]
+  },
+  {
+   "id": "kt-santa-sierra-silver-hip-flask",
+   "name": "Silver Hip Flask",
+   "group": "santa-sierra",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-santa-sierra-silver-hip-flask--dive-site",
+     "kind": "primary",
+     "place": "Urca de Santa Sierra",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-santa-sierra--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-santa-sierra"
+   ]
+  },
+  {
+   "id": "kt-santa-sierra-worn-doubloon",
+   "name": "Worn Doubloon",
+   "group": "santa-sierra",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 1,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton marks these after you hand in the first two sets and check in with him. Guides say story progress may be needed and the sites stay available after the story.",
+    "sources": [
+     "powerpyx-kenton",
+     "finalboss",
+     "keengamer"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-santa-sierra-worn-doubloon--dive-site",
+     "kind": "primary",
+     "place": "Urca de Santa Sierra",
+     "area": "Key Lento",
+     "region": "Mariana County",
+     "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null,
+     "sameAs": "ud-urca-de-santa-sierra--site"
+    }
+   ],
+   "related": [
+    "ud-urca-de-santa-sierra"
+   ]
+  },
+  {
+   "id": "kt-bobcat-astrolabe",
+   "name": "Astrolabe",
+   "group": "bobcat",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-bobcat-astrolabe--dive-site",
+     "kind": "primary",
+     "place": "Bobcat Dive Site",
+     "area": "Bobcat Key",
+     "region": "Mariana County",
+     "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-bobcat-captains-whistle",
+   "name": "Captain's Whistle",
+   "group": "bobcat",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-bobcat-captains-whistle--dive-site",
+     "kind": "primary",
+     "place": "Bobcat Dive Site",
+     "area": "Bobcat Key",
+     "region": "Mariana County",
+     "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-bobcat-ceramic-pirate",
+   "name": "Ceramic Pirate",
+   "group": "bobcat",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-bobcat-ceramic-pirate--dive-site",
+     "kind": "primary",
+     "place": "Bobcat Dive Site",
+     "area": "Bobcat Key",
+     "region": "Mariana County",
+     "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-bobcat-ivory-sundial",
+   "name": "Ivory Sundial",
+   "group": "bobcat",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-bobcat-ivory-sundial--dive-site",
+     "kind": "primary",
+     "place": "Bobcat Dive Site",
+     "area": "Bobcat Key",
+     "region": "Mariana County",
+     "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-bobcat-naval-hourglass",
+   "name": "Naval Hourglass",
+   "group": "bobcat",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-bobcat-naval-hourglass--dive-site",
+     "kind": "primary",
+     "place": "Bobcat Dive Site",
+     "area": "Bobcat Key",
+     "region": "Mariana County",
+     "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-bobcat-pirates-buckle",
+   "name": "Pirate's Buckle",
+   "group": "bobcat",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-bobcat-pirates-buckle--dive-site",
+     "kind": "primary",
+     "place": "Bobcat Dive Site",
+     "area": "Bobcat Key",
+     "region": "Mariana County",
+     "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-belpoint-ancient-bracelet",
+   "name": "Ancient Bracelet",
+   "group": "belpoint",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-belpoint-ancient-bracelet--dive-site",
+     "kind": "primary",
+     "place": "Belpoint Strait",
+     "area": "Belpoint",
+     "region": "Mariana County",
+     "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-belpoint-ancient-ingot",
+   "name": "Ancient Ingot",
+   "group": "belpoint",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-belpoint-ancient-ingot--dive-site",
+     "kind": "primary",
+     "place": "Belpoint Strait",
+     "area": "Belpoint",
+     "region": "Mariana County",
+     "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-belpoint-avian-plate",
+   "name": "Avian Plate",
+   "group": "belpoint",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-belpoint-avian-plate--dive-site",
+     "kind": "primary",
+     "place": "Belpoint Strait",
+     "area": "Belpoint",
+     "region": "Mariana County",
+     "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-belpoint-golden-fish",
+   "name": "Golden Fish",
+   "group": "belpoint",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-belpoint-golden-fish--dive-site",
+     "kind": "primary",
+     "place": "Belpoint Strait",
+     "area": "Belpoint",
+     "region": "Mariana County",
+     "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "kt-belpoint-lovers-grail",
+   "name": "Lover's Grail",
+   "group": "belpoint",
+   "spoiler": false,
+   "sources": [
+    "keengamer",
+    "powerpyx-kenton",
+    "gtaboss"
+   ],
+   "notes": [],
+   "acquisition": {
+    "method": "pickup",
+    "text": "Dive at the site and sweep the seabed with the metal detector; it beeps faster as you get close. Take it back to Kenton.",
+    "requires": [
+     "Scuba gear (on Kenton's boat and some other boats)",
+     "Metal detector (weapon wheel, from Island Dreams)"
+    ],
+    "sources": [
+     "keengamer",
+     "powerpyx-kenton",
+     "playerone"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Kenton is away for a while after Chapter 1. He sends these two sites after a Chapter 3 job for him. Guides say they stay available after the story.",
+    "sources": [
+     "powerpyx-kenton"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "kt-belpoint-lovers-grail--dive-site",
+     "kind": "primary",
+     "place": "Belpoint Strait",
+     "area": "Belpoint",
+     "region": "Mariana County",
+     "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
+     "conditions": [],
+     "sources": [
+      "keengamer",
+      "powerpyx-kenton"
+     ],
+     "verifiedInGame": false,
+     "tags": [
+      "underwater",
+      "offshore"
+     ],
+     "coords": null
+    }
+   ]
+  }
+ ]
+}

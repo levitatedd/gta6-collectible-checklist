@@ -6,6 +6,7 @@ import { href } from '../router.js';
 import { statusCounts } from '../filter.js';
 import { prefs } from '../prefs.js';
 import { collectedThisWeek, collectionsFinished, nextMilestone, continueTarget } from '../home-stats.js';
+import { missableEntries, groupEntries } from '../missables.js';
 
 export function collectionCard(c, progress) {
   const { done, all, remaining } = statusCounts(c.items, (id) => progress.isDone(id));
@@ -54,6 +55,21 @@ export function nextAdventure(cols, progress) {
     out.push(shortcut({
       id: 'explore', href: left ? `${href('map')}?show=remaining` : href('map'), iconName: 'compass', tone: 'teal', title: 'Explore Leonida',
       meta: left ? `${left} still to collect on the map` : 'Everything on the map is done',
+    }));
+  }
+  // Don't miss a thing: chapter-aware Missables (#29). Counts only, so no
+  // names from later chapters leak; hidden when nothing is known to be missable.
+  const entries = missableEntries(cols);
+  if (entries.length) {
+    const chapter = prefs.get().chapter;
+    const g = groupEntries(entries, Number.isInteger(chapter) ? chapter : null, { isDone: (id) => progress.isDone(id), hideDone: true });
+    const open = new Set(entries.filter((e) => !progress.isDone(e.item.id)).map((e) => e.item.id)).size;
+    const closing = new Set(g['last-chance'].map((e) => e.item.id)).size;
+    out.push(shortcut({
+      id: 'missables', href: href('missables'), iconName: 'clock', tone: 'orange', title: 'Don\'t miss a thing',
+      meta: !open ? 'Nothing left to miss'
+        : Number.isInteger(chapter) ? (closing ? `${closing} closing in chapter ${chapter}` : `Nothing closes in chapter ${chapter}`)
+          : `${open} missable ${open === 1 ? 'item' : 'items'} · set your chapter`,
     }));
   }
   // Continue collecting: the last collection, or a first one for new players.

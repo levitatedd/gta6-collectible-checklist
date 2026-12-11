@@ -32,6 +32,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.waitForSelector('.view-home [data-shortcut]');
   const ids = await allIds(page);
   const total = Object.values(ids).flat().length;
+  const N = Object.values(ids).filter((l) => l.length).length;
   check('the old At a glance section is gone', !(await page.textContent('.view-home')).includes('At a glance') && (await page.$('.grid-stats')) === null);
   check('reported and mapped spot counts are no longer on Home', !/Reported spots|Spots on the map/.test(await page.textContent('.view-home')));
   const sections = await page.$$eval('.view-home .section-title', (e) => e.map((x) => x.textContent));
@@ -39,7 +40,10 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     sections.join('|').startsWith('Collections|') && sections.indexOf('Your next adventure') > sections.indexOf('Collections') && sections.indexOf('Completionist stats') === sections.indexOf('Your next adventure') + 1, sections.join(', '));
   check('a new player is offered a first collection', (await text(page, '[data-shortcut="continue"]')).startsWith('Start collecting') && (await page.getAttribute('[data-shortcut="continue"]', 'href')) === '#/checklist/randys-wish-list');
   check('Explore Leonida opens the map filtered to what is left', (await page.getAttribute('[data-shortcut="explore"]', 'href')) === '#/map?show=remaining');
-  check('collections finished is 0 of 8 for a new player', (await text(page, '[data-stat="collections"]')).startsWith('0 of 8'));
+  check("Don't miss a thing opens Missables", (await page.getAttribute('[data-shortcut="missables"]', 'href')) === '#/missables' && (await text(page, '[data-shortcut="missables"]')).includes('set your chapter'));
+  check('shortcuts are in journey order', (await page.$$eval('[data-shortcut]', (e) => e.map((x) => x.dataset.shortcut))).join() === 'explore,missables,continue');
+  check('the old Before you move on section folded into the shortcut', !sections.includes('Before you move on'));
+  check('collections finished is 0 of all for a new player', (await text(page, '[data-stat="collections"]')).startsWith(`0 of ${N}`));
   check('items this week starts at 0', (await text(page, '[data-stat="week"]')).startsWith('0 Items this week'));
   check('the first milestone is 10 items', (await text(page, '[data-stat="milestone"]')).includes('your first 10 items') && (await text(page, '[data-stat="milestone"]')).includes('10 to go'));
   check('the Home caveat links to Data coverage', (await page.getAttribute('[data-testid="home-caveat"] a', 'href')) === '#/settings?section=coverage');
@@ -54,6 +58,12 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.waitForSelector('.map-chips .chip');
   check('the map arrives with Hide completed on', (await page.getAttribute('.map-chips .chip:first-child', 'aria-pressed')) === 'true' && (await page.evaluate(() => location.hash)) === '#/map?show=remaining');
 
+  await page.goBack();
+  await page.waitForSelector('[data-shortcut="missables"]');
+  await page.click('[data-shortcut="missables"]');
+  await page.waitForSelector('.view-missables');
+  check('the Missables shortcut lands on Missables', (await page.evaluate(() => location.hash)) === '#/missables');
+
   // Partial progress: a finished collection this week, two older cars, and the
   // last opened collection (Book swaps) now finished.
   const now = new Date().toISOString();
@@ -63,7 +73,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     [`${ids['randys-wish-list'][2]}::fee-paid`, { done: true, at: now }]]);
   await seed(page, { items: partial, prefs: { lastCollection: 'book-swaps' } });
   await goHome(page);
-  check('a finished collection counts', (await text(page, '[data-stat="collections"]')).startsWith('1 of 8'));
+  check('a finished collection counts', (await text(page, '[data-stat="collections"]')).startsWith(`1 of ${N}`));
   check('items this week count completions since Monday, once each', /^7 Items this week/.test(await text(page, '[data-stat="week"]')), await text(page, '[data-stat="week"]'));
   check('the milestone shows how many are left', (await text(page, '[data-stat="milestone"]')).includes('1 to go'));
   check('a finished last collection moves on to the latest unfinished one', (await text(page, '[data-shortcut="continue"]')).startsWith('Continue collecting') && (await text(page, '[data-shortcut="continue"]')).includes("Randy's cars"));
@@ -84,23 +94,23 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.waitForSelector('.toast-action');
   await page.goto(page.url().replace(/#.*/, '#/'));
   await page.waitForSelector('[data-stat="collections"]');
-  check('reset updates Home', (await text(page, '[data-stat="collections"]')).startsWith('0 of 8'));
+  check('reset updates Home', (await text(page, '[data-stat="collections"]')).startsWith(`0 of ${N}`));
   await page.click('.toast-action');
-  await page.waitForFunction(() => document.querySelector('[data-stat="collections"]').textContent.startsWith('1 of 8'));
-  check('undo updates Home straight away', (await text(page, '[data-stat="collections"]')).startsWith('1 of 8'));
+  await page.waitForFunction((n) => document.querySelector('[data-stat="collections"]').textContent.startsWith(`1 of ${n}`), N);
+  check('undo updates Home straight away', (await text(page, '[data-stat="collections"]')).startsWith(`1 of ${N}`));
 
   // Progress replaced elsewhere (another tab; restore uses the same change event).
   const other = await page.context().newPage();
   await other.goto(page.url().replace(/#.*/, '#/settings'));
   await other.evaluate(([k]) => localStorage.setItem(k, JSON.stringify({ schema: 1, items: {}, updatedAt: new Date().toISOString() })), [PROGRESS]);
-  await page.waitForFunction(() => document.querySelector('[data-stat="collections"]').textContent.startsWith('0 of 8'));
+  await page.waitForFunction((n) => document.querySelector('[data-stat="collections"]').textContent.startsWith(`0 of ${n}`), N);
   check('replaced progress re-renders the stats', (await text(page, '[data-stat="week"]')).startsWith('0 '));
   await other.close();
 
   // Hidden collections: edition-exclusive Wyman's cars, last opened before hiding.
   await seed(page, { items: partial, prefs: { lastCollection: 'wymans-classic-cars', hideEditionExclusive: true } });
   await goHome(page);
-  check('hidden collections leave the stats', (await text(page, '[data-stat="collections"]')).startsWith('1 of 7'));
+  check('hidden collections leave the stats', (await text(page, '[data-stat="collections"]')).startsWith(`1 of ${N - 1}`));
   check('a hidden last collection is not offered', !(await page.getAttribute('[data-shortcut="continue"]', 'href')).includes('wymans'));
 
   // A last collection the catalog no longer has.
@@ -114,8 +124,9 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await goHome(page);
   check('all complete: no Continue shortcut', (await page.$('[data-shortcut="continue"]')) === null);
   check('all complete: the map shortcut says so', (await text(page, '[data-shortcut="explore"]')).includes('Everything on the map is done'));
+  check('all complete: nothing left to miss', (await text(page, '[data-shortcut="missables"]')).includes('Nothing left to miss'));
   check('all complete: milestone row celebrates', (await text(page, '[data-stat="milestone"]')).includes('Every tracked item complete'));
-  check('all complete: every collection finished', (await text(page, '[data-stat="collections"]')).startsWith('8 of 8'));
+  check('all complete: every collection finished', (await text(page, '[data-stat="collections"]')).startsWith(`${N} of ${N}`));
   await toShortcuts(page);
   await shot(page, 'home-58-phone-402-all-complete');
 
@@ -125,7 +136,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   const spots = Number(await text(page, '[data-testid="coverage-spots"]'));
   const mapped = Number(await text(page, '[data-testid="coverage-mapped"]'));
   check('Data coverage shows reported and mapped spots', spots >= total && mapped > 0 && mapped <= spots, `${spots} / ${mapped}`);
-  check('Data coverage lists every visible collection', (await page.$$('#coverage [data-coverage]')).length === 8);
+  check('Data coverage lists every visible collection', (await page.$$('#coverage [data-coverage]')).length === N);
   check('source credits are still in Settings', (await page.$('#sources')) !== null && (await page.$('[data-testid="required-credits"]')) !== null);
   await page.waitForTimeout(300);
   await shot(page, 'home-58-phone-402-coverage');

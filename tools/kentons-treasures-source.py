@@ -32,7 +32,7 @@ SOURCES = {
             'https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide'),
     GN: src(GN, 'Gaming.net', 'GTA 6 Underwater Discoveries guide', 'https://www.gaming.net/gta-underwater-discoveries-guide/'),
     NIA: src(NIA, 'NiaDB', 'GTA 6 Kenton wrecks', 'https://meowdb.com/gta6/collectibles/kenton-wrecks',
-             'Lists six wrecks and names treasures once a second source confirms them. NiaDB asks for a credit link when its data is used.'),
+             'Lists six wrecks and names treasures once a second source confirms them. NiaDB asks for a credit link when its data is used.', credit=True),
     GB: src(GB, 'GTA Boss', "GTA 6 Kenton's Treasures map", 'https://www.gtaboss.gg/gta-6/collectibles/kentons-treasures',
             'Lists all seven dive sites; names the pieces for two of them.'),
     FB: src(FB, 'FinalBoss', 'GTA 6 Kenton diving guide: shipwreck sets and 33 underwater discoveries',

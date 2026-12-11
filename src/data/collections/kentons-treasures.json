@@ -114,7 +114,8 @@
    "title": "GTA 6 Kenton wrecks",
    "url": "https://meowdb.com/gta6/collectibles/kenton-wrecks",
    "retrieved": "2026-12-10",
-   "note": "Lists six wrecks and names treasures once a second source confirms them. NiaDB asks for a credit link when its data is used."
+   "note": "Lists six wrecks and names treasures once a second source confirms them. NiaDB asks for a credit link when its data is used.",
+   "credit": true
   },
   {
    "id": "finalboss",

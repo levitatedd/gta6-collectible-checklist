@@ -219,7 +219,7 @@ const mbcCollection = {
     { id: FB, publisher: 'Final Boss', title: 'GTA 6 Books, Magazines and Comics: Pickup Route and All 7 Book Swaps', url: 'https://finalboss.io/gta-6-magazine-book-comic-locations', retrieved: UPDATED },
     { id: TDG, publisher: 'The Droid Guy', title: 'GTA 6 Magazines, Books And Comics: How Many You Need', url: 'https://thedroidguy.com/gta-6-magazines-books-comics-locations-1295275', retrieved: UPDATED },
     { id: GB, publisher: 'GTABoss', title: 'GTA 6 Collectibles: Magazines, Books & Comics', url: 'https://www.gtaboss.gg/gta-6/collectibles/magazines-books-comics', retrieved: UPDATED, note: 'Lists extra copies by place name only. States the 30 of 34 requirement for 100%.' },
-    { id: NIA, publisher: 'NiaDB', title: 'GTA 6 Magazines, Books & Comics', url: 'https://meowdb.com/gta6/collectibles/magazines', retrieved: UPDATED, note: "Used for titles and the Jason's House copies. NiaDB asks for a credit link when its data is used." },
+    { id: NIA, publisher: 'NiaDB', title: 'GTA 6 Magazines, Books & Comics', url: 'https://meowdb.com/gta6/collectibles/magazines', retrieved: UPDATED, note: "Used for titles and the Jason's House copies. NiaDB asks for a credit link when its data is used.", credit: true },
     GTADB,
   ],
   items: mbcItems,

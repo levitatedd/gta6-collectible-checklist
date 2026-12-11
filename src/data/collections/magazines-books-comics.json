@@ -95,7 +95,8 @@
    "title": "GTA 6 Magazines, Books & Comics",
    "url": "https://meowdb.com/gta6/collectibles/magazines",
    "retrieved": "2026-12-10",
-   "note": "Used for titles and the Jason's House copies. NiaDB asks for a credit link when its data is used."
+   "note": "Used for titles and the Jason's House copies. NiaDB asks for a credit link when its data is used.",
+   "credit": true
   },
   {
    "id": "gtadb-landmarks",

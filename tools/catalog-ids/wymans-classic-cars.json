@@ -1,0 +1,28 @@
+{
+ "collection": "wymans-classic-cars",
+ "ids": [
+  "wymans-classic-cars",
+  "wymans-classic-cars::fee-paid",
+  "wymans-classic-cars::collected",
+  "wcc-sirius-transgressor",
+  "wcc-sirius-transgressor--tanglewood-trailer-park",
+  "wcc-sirius-transgressor--gellhorn-ave-garage",
+  "wcc-sirius-transgressor--south-port-gellhorn",
+  "wcc-vapid-riata",
+  "wcc-vapid-riata--key-lento-stilt-house",
+  "wcc-vapid-riata--southwind-carport",
+  "wcc-vapid-riata--shoeless-keys-gas-station",
+  "wcc-declasse-mamba-gt",
+  "wcc-declasse-mamba-gt--prison-farmhouse",
+  "wcc-declasse-mamba-gt--ambrosia-alley-garage",
+  "wcc-declasse-mamba-gt--thrillbilly-pond",
+  "wcc-declasse-mamba-gt--moreau-broken-bridge",
+  "wcc-reynolds-kit-car",
+  "wcc-reynolds-kit-car--willies-service-center",
+  "wcc-reynolds-kit-car--casanova-island-gate",
+  "wcc-reynolds-kit-car--wild-hog-point-container",
+  "wcc-reynolds-kit-car--behind-donnies-auto-repair",
+  "wcc-reynolds-kit-car--capri-garage",
+  "wcc-schyster-deviant"
+ ]
+}

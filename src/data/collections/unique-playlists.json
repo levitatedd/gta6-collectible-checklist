@@ -1,0 +1,371 @@
+{
+ "schema": 1,
+ "id": "unique-playlists",
+ "revision": 1,
+ "updated": "2026-12-10",
+ "category": "exploration",
+ "title": "Unique Playlists",
+ "shortTitle": "Playlists",
+ "description": "Hidden music unlocked by scanning posters and flyers with the WAiNK phone app. Each playlist counts once.",
+ "itemNoun": {
+  "one": "playlist",
+  "many": "playlists"
+ },
+ "icon": "music",
+ "kicker": "Exploration collection",
+ "mapAction": "Show poster",
+ "locationNoun": {
+  "one": "poster",
+  "many": "posters"
+ },
+ "completion": {
+  "label": "Unlocked",
+  "action": "Mark unlocked",
+  "undoAction": "Mark not unlocked"
+ },
+ "total": {
+  "count": 2,
+  "status": "reported",
+  "note": "Guides agree on two playlists, both needed for 100% completion. Not yet confirmed in-game for this app."
+ },
+ "unlock": "Open WAiNK on your phone near a poster and scan it. Jason or Lucia can scan, in any order. Progress shows in the game under Progress › Collections › Exploration › Unique Playlists.",
+ "availability": {
+  "fromChapter": null,
+  "untilChapter": null,
+  "missable": "unknown",
+  "note": "No guide says either playlist can be missed. One wiki says they open from the Gone Fishing mission on; no other guide confirms that.",
+  "sources": [
+   "keengamer",
+   "gtawiki"
+  ]
+ },
+ "conflicts": [
+  "Most guides report one poster at The Vault (five in total). GTABoss reports three posters inside the club, any one of which unlocks the station."
+ ],
+ "groups": [
+  {
+   "id": "on-demand",
+   "label": "On Demand",
+   "description": "Plays from the On Demand menu once unlocked."
+  },
+  {
+   "id": "radio",
+   "label": "Radio station",
+   "description": "Joins the radio dial once unlocked."
+  }
+ ],
+ "sources": [
+  {
+   "id": "pcgamer",
+   "publisher": "PC Gamer",
+   "title": "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them",
+   "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "powerpyx",
+   "publisher": "PowerPyx",
+   "title": "GTA 6: All Unique Playlist collectible locations",
+   "url": "https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "keengamer",
+   "publisher": "KeenGamer",
+   "title": "GTA 6: All secret radio stations and how to unlock them",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "finalboss",
+   "publisher": "finalboss.io",
+   "title": "GTA 6 Unique Playlist Locations: Sniper of La Perle and The Vault",
+   "url": "https://finalboss.io/gta-6-unique-playlist-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "kotaku",
+   "publisher": "Kotaku",
+   "title": "GTA 6 has two secret music playlists, here's how to find them",
+   "url": "https://kotaku.com/gta-6-has-two-secret-music-playlists-heres-how-to-find-them-2000759608",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtawiki",
+   "publisher": "gta.wiki",
+   "title": "Unique Playlists",
+   "url": "https://gta.wiki/wiki/Unique_Playlists",
+   "retrieved": "2026-12-10",
+   "license": "CC BY-NC-SA 3.0",
+   "note": "Facts only; no text reused."
+  },
+  {
+   "id": "gtaboss",
+   "publisher": "GTABoss",
+   "title": "GTA 6 Collectibles: Unique Playlists",
+   "url": "https://www.gtaboss.gg/gta-6/collectibles/unique-playlists",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "rankedboost",
+   "publisher": "RankedBoost",
+   "title": "GTA 6 Unique Playlists",
+   "url": "https://rankedboost.com/gta/collectibles/unique-playlists/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "allthings",
+   "publisher": "All Things How",
+   "title": "GTA 6 Unique Playlists and The Vault Radio",
+   "url": "https://allthings.how/gta-6-unique-playlists-vault-radio/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-10",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the building, not the poster."
+  }
+ ],
+ "items": [
+  {
+   "id": "upl-sniper-of-la-perle",
+   "name": "The Sniper of La Perle",
+   "subtitle": "Hosted by Kodak Black",
+   "group": "on-demand",
+   "spoiler": false,
+   "sources": [
+    "pcgamer",
+    "powerpyx",
+    "keengamer",
+    "finalboss",
+    "kotaku",
+    "gtawiki",
+    "gtaboss",
+    "rankedboost"
+   ],
+   "notes": [
+    "Listen under On Demand in a car or on headphones.",
+    "The game counts flyers (N / 4) but doesn't say which ones you've scanned, so tick each one here."
+   ],
+   "acquisition": {
+    "method": "scan",
+    "text": "Scan all four flyers with WAiNK: three in La Perle shops and one upstairs at Jack of Hearts in Crosstown.",
+    "sources": [
+     "pcgamer",
+     "powerpyx",
+     "keengamer",
+     "finalboss",
+     "gtawiki",
+     "gtaboss"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "unknown",
+    "note": "Three flyers can be scanned earlier. The Jack of Hearts flyer can't be reached until Chapter 3, so the playlist completes from then.",
+    "sources": [
+     "pcgamer",
+     "keengamer"
+    ]
+   },
+   "locationRule": "all",
+   "spawns": [
+    {
+     "id": "upl-sniper-of-la-perle--aunt-zolas-soul-food",
+     "kind": "required",
+     "place": "Aunt Zola's Soul Food",
+     "area": "La Perle",
+     "region": "Vice City",
+     "hint": "Inside, on the left by the till: low on the corkboard near the ATM sign.",
+     "conditions": [],
+     "tags": [
+      "interior"
+     ],
+     "sources": [
+      "pcgamer",
+      "powerpyx",
+      "keengamer",
+      "finalboss",
+      "gtawiki",
+      "gtaboss",
+      "allthings",
+      "kotaku",
+      "rankedboost"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "upl-sniper-of-la-perle--twa-ponya-tattoo",
+     "kind": "required",
+     "place": "Twa Ponya Tattoo",
+     "area": "La Perle",
+     "region": "Vice City",
+     "hint": "Flyer on the small table by the front window, just inside the door. No tattoo needed.",
+     "conditions": [],
+     "tags": [
+      "interior"
+     ],
+     "sources": [
+      "pcgamer",
+      "powerpyx",
+      "keengamer",
+      "finalboss",
+      "gtawiki",
+      "gtaboss",
+      "allthings",
+      "kotaku",
+      "rankedboost"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "upl-sniper-of-la-perle--drip-drops",
+     "kind": "required",
+     "place": "Drip Drops clothing store",
+     "area": "La Perle",
+     "region": "Vice City",
+     "hint": "Flyer on the sales counter beside the computer, in front of the clerk.",
+     "conditions": [],
+     "tags": [
+      "interior"
+     ],
+     "sources": [
+      "pcgamer",
+      "powerpyx",
+      "keengamer",
+      "finalboss",
+      "gtawiki",
+      "gtaboss",
+      "allthings",
+      "kotaku",
+      "rankedboost"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "upl-sniper-of-la-perle--jack-of-hearts",
+     "kind": "required",
+     "place": "Jack of Hearts recording studio",
+     "area": "Crosstown",
+     "region": "Vice City",
+     "hint": "Upstairs on the second floor, in the east recording booth: on a black equipment case next to a fan.",
+     "conditions": [
+      "Not reachable until Chapter 3."
+     ],
+     "tags": [
+      "interior"
+     ],
+     "availability": {
+      "fromChapter": 3,
+      "untilChapter": null,
+      "missable": "unknown",
+      "sources": [
+       "pcgamer",
+       "keengamer"
+      ]
+     },
+     "sources": [
+      "pcgamer",
+      "powerpyx",
+      "keengamer",
+      "finalboss",
+      "gtawiki",
+      "gtaboss",
+      "kotaku",
+      "rankedboost"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -685.9,
+      "y": 1194.9,
+      "precision": "landmark",
+      "landmark": "Jack of Hearts, Miramar Dr, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L172"
+     }
+    }
+   ]
+  },
+  {
+   "id": "upl-vault-radio",
+   "name": "The Vault Radio",
+   "subtitle": "Hosted by DJ Pretzel",
+   "group": "radio",
+   "spoiler": false,
+   "sources": [
+    "pcgamer",
+    "powerpyx",
+    "keengamer",
+    "finalboss",
+    "kotaku",
+    "gtawiki",
+    "gtaboss",
+    "rankedboost",
+    "allthings"
+   ],
+   "notes": [
+    "Appears on the radio dial as The Vault, in a car or on headphones."
+   ],
+   "acquisition": {
+    "method": "scan",
+    "text": "Scan the red The Vault poster just inside the nightclub entrance. You don't need to go onto the dance floor.",
+    "sources": [
+     "pcgamer",
+     "powerpyx",
+     "keengamer",
+     "finalboss",
+     "allthings",
+     "gtaboss"
+    ]
+   },
+   "conflicts": [
+    "Most guides describe one poster; GTABoss lists three inside the club (corridor by the street door, purple wall by the stairs, beside the ATM and ticket window) and says any one works."
+   ],
+   "spawns": [
+    {
+     "id": "upl-vault-radio--the-vault",
+     "kind": "primary",
+     "place": "The Vault nightclub entrance",
+     "area": "Downtown",
+     "region": "Vice City",
+     "hint": "Red poster on the wall near the ticket window and ATM, up the first lit stairs from the door. The blue poster beside it is a different one.",
+     "conditions": [],
+     "tags": [
+      "interior"
+     ],
+     "sources": [
+      "pcgamer",
+      "powerpyx",
+      "keengamer",
+      "finalboss",
+      "gtawiki",
+      "gtaboss",
+      "allthings",
+      "kotaku",
+      "rankedboost"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -774.3,
+      "y": 467.3,
+      "precision": "landmark",
+      "landmark": "The Vault, Downtown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L556"
+     }
+    }
+   ]
+  }
+ ]
+}

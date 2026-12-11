@@ -291,7 +291,8 @@ export function createMapView({ catalog, progress }) {
       markers.set(s.id, m);
     }
     for (const p of places) {
-      const m = L.marker([p.coords.y, p.coords.x], { icon: placeIcon(p), keyboard: true, title: '', alt: p.name });
+      // Places (shops, services) sit above collectible pins so they stay tappable.
+      const m = L.marker([p.coords.y, p.coords.x], { icon: placeIcon(p), keyboard: true, title: '', alt: p.name, zIndexOffset: 1000 });
       m.on('click', () => selectPlace(p));
       markers.set(p.id, m);
     }

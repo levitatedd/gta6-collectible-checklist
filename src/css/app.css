@@ -614,3 +614,53 @@ details > summary::-webkit-details-marker { color: var(--muted); }
 .later-details > summary { display: flex; align-items: center; min-height: 48px; cursor: pointer; font-weight: 700; color: var(--text-2); }
 .later-details > summary:focus-visible { outline: none; box-shadow: var(--focus); border-radius: 10px; }
 .item-hint.warn { color: var(--warn); }
+
+/* ---------- Home: Your next adventure and Completionist stats (#58) ---------- */
+.accent-teal { --accent: var(--teal); }
+.accent-pink { --accent: var(--pink); }
+.accent-orange { --accent: var(--orange); }
+.accent-violet { --accent: #b99bff; }
+.shortcuts { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.shortcut {
+  display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 12px 14px;
+  color: var(--text); text-decoration: none; background: var(--surface);
+  border: 1px solid var(--border); border-left: 3px solid var(--accent, var(--border-strong)); border-radius: var(--radius-sm);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.shortcut:hover { border-color: var(--border-strong); border-left-color: var(--accent); }
+.shortcut:active { transform: scale(0.985); }
+.shortcut .icon-chevron { color: var(--muted); flex: none; }
+.shortcut-icon {
+  display: inline-grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px;
+  color: var(--accent, var(--text)); background: color-mix(in srgb, var(--accent, #fff) 14%, transparent);
+}
+.shortcut-body { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.shortcut-title { font-weight: 700; font-size: 16px; }
+.shortcut-meta { font-size: 13px; color: var(--text-2); overflow-wrap: anywhere; }
+.stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.stat-card {
+  display: flex; align-items: center; gap: 10px; min-width: 0; padding: 12px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm);
+}
+.stat-card-text { display: flex; flex-direction: column; min-width: 0; }
+.stat-card-value { font-family: var(--font-display); font-size: 22px; font-weight: 800; font-style: italic; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stat-card-label { font-size: 13px; color: var(--text-2); }
+.stat-card-sub { font-size: 12px; color: var(--muted); }
+.milestone {
+  display: flex; align-items: center; gap: 10px; margin-top: 10px; padding: 12px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm);
+}
+.milestone-body { flex: 1; min-width: 0; }
+.milestone-title { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 10px; margin: 0 0 8px; font-weight: 600; font-size: 14px; }
+.milestone.is-complete .milestone-title { margin: 0; }
+.milestone-left { color: var(--text-2); font-weight: 400; font-variant-numeric: tabular-nums; }
+.stats-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
+.coverage-list { list-style: none; margin: 12px 0 10px; padding: 0; display: grid; gap: 6px; }
+.coverage-list .setting-title { display: inline; }
+#coverage { scroll-margin-top: calc(var(--appbar-h) + var(--safe-top) + 12px); }
+@media (max-width: 340px) {
+  .stat-card { flex-direction: column; align-items: flex-start; }
+}
+@media (min-width: 760px) {
+  .shortcuts { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+}

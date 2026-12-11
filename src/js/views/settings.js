@@ -8,6 +8,7 @@ import { toast } from '../ui/toast.js';
 import { progressKeys } from '../catalog/types.js';
 import { renderBackup } from './backup.js';
 import { chapterSelect } from '../ui/chapter.js';
+import { coverage } from '../home-stats.js';
 
 const ENV_LABEL = { production: 'Production', staging: 'Staging', dev: 'Development' };
 
@@ -108,6 +109,31 @@ function sourcesList(catalog) {
           also.length > 1 ? h('span', { class: 'muted', text: ` Also used for ${also.slice(1).join(', ')}.` }) : null)))))));
 }
 
+// Data coverage (#58): how much of the catalog has reported spots and map
+// positions. Moved here from Home; expanded analytics are #48.
+function coverageSection(catalog) {
+  const box = h('div', { class: 'card coverage', id: 'coverage' });
+  const render = () => set(box, ...coverageBody(prefs.visibleCollections(catalog)));
+  render();
+  prefs.subscribe(render);
+  return box;
+}
+
+function coverageBody(cols) {
+  const cov = coverage(cols);
+  const reported = cols.filter((c) => c.total.status !== 'confirmed');
+  return [
+    h('dl', { class: 'kv' },
+      h('dt', { text: 'Reported spots' }), h('dd', { dataset: { testid: 'coverage-spots' }, text: String(cov.spots) }),
+      h('dt', { text: 'Spots on the map' }), h('dd', { dataset: { testid: 'coverage-mapped' }, text: String(cov.mapped) })),
+    h('ul', { class: 'coverage-list' }, cov.rows.map((r) => h('li', { dataset: { coverage: r.collection.id } },
+      h('span', { class: 'setting-title', text: r.collection.shortTitle }),
+      h('span', { class: 'muted', text: ` ${r.spots} ${r.spots === 1 ? 'spot' : 'spots'} · ${r.mapped} on the map` }),
+      r.collection.total.status !== 'confirmed' ? h('span', {}, ' ', badge(r.collection.total.status === 'reported' ? 'Reported' : 'Unconfirmed', 'warn')) : null))),
+    h('p', { class: 'setting-desc', text: `A spot is one reported place to find an item; some items have several. ${reported.length ? 'Totals marked Reported come from published guides and have not been confirmed in-game for this app, so completion here tracks this list, not official game completion. ' : ''}Spots without a map position are still listed in each collection.` }),
+  ];
+}
+
 // Story progress (#6): the player's chapter hides items from later chapters.
 function storySection(catalog) {
   const select = chapterSelect(catalog, { id: 'settings-chapter' });
@@ -129,6 +155,7 @@ export function renderSettings({ catalog, progress } = {}) {
     catalog && storySection(catalog),
     catalog && section('Progress', progressSection({ catalog, progress })),
     catalog && (() => { const b = renderBackup({ catalog, progress }); return b && section('Backup and restore', b); })(),
+    catalog && section('Data coverage', coverageSection(catalog)),
     catalog && section('Sources and credits', requiredCredits(catalog), sourcesList(catalog)),
     section('About',
       h('div', { class: 'card prose' },
@@ -148,11 +175,12 @@ export function createSettingsView(ctx) {
   return {
     el, key: 'settings', title: 'Settings',
     update(route) {
-      // #/settings?section=sources opens the sources list (linked from detail sheets).
-      if (route.query.get('section') !== 'sources') return;
-      const d = el.querySelector('#sources');
+      // #/settings?section=sources opens the sources list (linked from detail
+      // sheets); ?section=coverage jumps to Data coverage (linked from Home).
+      const target = { sources: '#sources', coverage: '#coverage' }[route.query.get('section')];
+      const d = target && el.querySelector(target);
       if (!d) return;
-      d.open = true;
+      if (d.tagName === 'DETAILS') d.open = true;
       requestAnimationFrame(() => d.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
     },
   };

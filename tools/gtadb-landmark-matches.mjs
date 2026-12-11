@@ -74,7 +74,6 @@ export const MATCHES = [
   ['lw-crowex-ambassador-gold-diamond--villa-neptune-cir-north', 'L137', 'area'],
   ['lw-crowex-octane-kaleidoscope--mansion-rialto-cswy', 'L4698', 'area'], // Rialto Cswy, north Casanova Island
   ['rwl-bravado-gauntlet-hellfire--hamlet-m7-junkyard', 'L1582', 'area'], // Galerina St
-  ['rwl-bravado-banshee--sweetbay-inn', 'L4380', 'area'], // East Buckley Dr
   ['rwl-pfister-growler--fig-st-garage', 'L4827', 'area'], // Fig St
   ['sty-rainbow-leopard-buzz-cut--waterfront-park-on-delphino-cir', 'L182', 'area'],
   ['sty-80s-pop-shimmer--long-green-warehouse-on-nw-17th-street', 'L5974', 'area'],

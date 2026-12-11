@@ -67,8 +67,7 @@ export function openSheet(item, { progress, onToggle, onClose, mapHref }) {
           s.conditions.length ? h('ul', { class: 'conditions' }, s.conditions.map((t) => h('li', { text: t }))) : null,
           (s.conflicts || []).map((t) => h('p', { class: 'spawn-meta warn', text: `Conflict: ${t}` })),
           mapAction(s, mapHref),
-          all ? stepTick(progress, s.id, `Found this ${noun.one}`) : null,
-          h('p', { class: 'spawn-meta spawn-verify', text: s.verifiedInGame ? 'Checked in-game.' : 'Not yet checked in-game.' })))) : h('p', { class: 'muted', text: `No ${noun.many} known yet.` }),
+          all ? stepTick(progress, s.id, `Found this ${noun.one}`) : null))) : h('p', { class: 'muted', text: `No ${noun.many} known yet.` }),
         (item.conflicts || []).length ? h('div', { class: 'card conflicts-inline' }, item.conflicts.map((t) => h('p', { class: 'warn', text: `Guides disagree: ${t}` }))) : null,
         item.notes.length ? [h('h3', { text: 'Notes' }), h('ul', { class: 'notes' }, item.notes.map((t) => h('li', { text: t })))] : null,
         // Guide names and links live in Settings › Sources (#23); the sheet

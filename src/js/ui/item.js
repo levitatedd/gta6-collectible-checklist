@@ -4,7 +4,7 @@ import { h } from '../dom.js';
 import { icon } from './icons.js';
 import { badge } from './components.js';
 import { prefs } from '../prefs.js';
-import { itemIcon, subtitleOf, mapActionLabel, precisionNote, ACQUISITION_LABEL } from '../catalog/types.js';
+import { itemIcon, subtitleOf, mapActionLabel, isExactPosition, ACQUISITION_LABEL } from '../catalog/types.js';
 
 const hash = (s) => [...String(s)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
 
@@ -50,21 +50,19 @@ export function toggleButton(item, progress, { onToggle, compact = true } = {}) 
   return btn;
 }
 
-// The map action for one location: a prominent button labelled for the
-// collectible ("Show car", "Show wreck"), with how precise the marker is
-// right beside it. Locations without a position get a plain note instead.
+// The map action for one location: a prominent button whose wording says
+// how precise the marker is ("Show Location On Map" or "Show Approx.
+// Location On Map"), the same for every collection (#65). Locations without
+// a position get a plain note instead of a button.
 export function mapAction(spawn, href) {
-  const c = spawn.item.collection;
   if (!spawn.coords) {
     return h('p', { class: 'map-action map-action-none', dataset: { mapAction: 'none' } }, icon('pin', { size: 18 }), h('span', { text: 'No map position yet' }));
   }
-  const approx = spawn.coords.precision !== 'exact';
+  if (!href) return null;
+  const label = mapActionLabel(spawn);
   return h('div', { class: 'map-action' },
-    href
-      ? h('a', { class: ['btn', 'btn-map'], href: href(spawn), dataset: { mapAction: spawn.id }, 'aria-label': `${mapActionLabel(c)}: ${spawn.place}, on the map` },
-        icon('map', { size: 20 }), h('span', { text: mapActionLabel(c) }))
-      : null,
-    h('p', { class: ['map-action-note', approx && 'is-approx'] }, approx ? badge('Approximate', 'warn') : badge('Exact', 'good'), h('span', { text: ` ${precisionNote(spawn).replace(/^Approximate: /, '')}` })));
+    h('a', { class: ['btn', 'btn-map'], href: href(spawn), dataset: { mapAction: spawn.id, precision: isExactPosition(spawn.coords) ? 'exact' : 'approx' }, 'aria-label': `${label}: ${spawn.place}` },
+      icon('map', { size: 20 }), h('span', { text: label })));
 }
 
 // How an item is obtained, and when: chapter window, missability, editions.

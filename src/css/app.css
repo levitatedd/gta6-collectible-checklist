@@ -381,11 +381,11 @@ button { cursor: pointer; }
 /* Map action (#22): a standalone, thumb-sized button per location, labelled
    for the collectible, with the marker's precision right beside it. */
 .map-action { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 10px; }
-.btn-map { background: var(--teal); color: #062a27; min-height: 48px; padding: 10px 20px; font-size: 15px; }
+.btn-map { background: var(--teal); color: #062a27; min-height: 48px; max-width: 100%; padding: 10px 20px; font-size: 15px; white-space: normal; text-align: left; line-height: 1.25; }
+.btn-map svg { flex: none; }
 .btn-map:hover { background: #5af0e3; }
-.map-action-note { margin: 0; flex: 1 1 180px; font-size: 12px; color: var(--text-2); line-height: 1.35; }
 .map-action-none { display: flex; align-items: center; gap: 6px; margin: 10px 0 0; font-size: 13px; color: var(--muted); }
-.map-card .map-action-note { margin-top: 8px; }
+.map-card .map-action-note { margin: 8px 0 0; }
 
 /* Sub-steps: stages and required locations. Ticks never count as completion. */
 .steps { display: flex; flex-direction: column; gap: 6px; }

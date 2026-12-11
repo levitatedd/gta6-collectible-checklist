@@ -882,15 +882,7 @@
       "grandsix"
      ],
      "verifiedInGame": false,
-     "coords": {
-      "system": "leonida-m",
-      "x": -6710.5,
-      "y": 243.1,
-      "precision": "area",
-      "landmark": "?, Bayview Ave & East Buckley Dr, Capri",
-      "source": "gtadb-landmarks",
-      "sourceRef": "L4380"
-     }
+     "coords": null
     }
    ]
   },

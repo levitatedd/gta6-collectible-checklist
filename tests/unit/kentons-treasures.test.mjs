@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadCatalogFiles } from '../../tools/catalog-files.mjs';
 
-const { collections } = loadCatalogFiles();
+const { collections, places } = loadCatalogFiles();
 const kt = collections['kentons-treasures'];
 const ud = collections['underwater-discoveries'];
 const count = (list, key) => list.reduce((m, x) => ({ ...m, [x[key]]: (m[x[key]] || 0) + 1 }), {});
@@ -26,7 +26,7 @@ test('Underwater Discoveries: 33 sites, reported not confirmed', () => {
 });
 
 test('every piece is named by both set guides; every discovery by all three list guides', () => {
-  for (const it of kt.items) for (const s of ['keengamer', 'powerpyx-kenton']) assert.ok(it.sources.includes(s), `${it.id} lacks ${s}`);
+  for (const it of kt.items) for (const s of ['keengamer-kenton', 'powerpyx-kenton']) assert.ok(it.sources.includes(s), `${it.id} lacks ${s}`);
   for (const it of ud.items) for (const s of ['gfinity', 'powerpyx-underwater', 'gamingnet']) assert.ok(it.sources.includes(s), `${it.id} lacks ${s}`);
 });
 
@@ -65,4 +65,12 @@ test('availability: sets are reported not missable; discovery missability stays 
   for (const it of kt.items) assert.ok(it.availability.sources.length, it.id);
   assert.ok(kt.items.filter((it) => ['bobcat', 'belpoint'].includes(it.group)).every((it) => it.availability.fromChapter === 3));
   assert.equal(ud.availability.missable, 'unknown');
+});
+
+test("Kenton's shop is a sourced non-collectible place", () => {
+  const shop = places.places.find((p) => p.id === 'kentons-shop');
+  assert.ok(shop);
+  assert.equal(shop.coords.source, 'gtadb-landmarks');
+  assert.equal(shop.coords.sourceRef, 'L4394');
+  assert.equal(shop.coords.precision, 'landmark');
 });

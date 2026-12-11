@@ -5,7 +5,7 @@
  "updated": "2026-12-10",
  "category": "exploration",
  "title": "Underwater Discoveries",
- "shortTitle": "Underwater",
+ "shortTitle": "Underwater discoveries",
  "description": "Sunken sites that register when you dive to them: wrecks, BURG facilities, reefs and remains.",
  "kicker": "Exploration",
  "icon": "dive",
@@ -97,7 +97,7 @@
    "retrieved": "2026-12-10"
   },
   {
-   "id": "keengamer",
+   "id": "keengamer-kenton",
    "publisher": "KeenGamer",
    "title": "GTA 6: All 7 Kenton's Treasure set locations and rewards",
    "url": "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
@@ -346,7 +346,7 @@
     "gfinity",
     "powerpyx-underwater",
     "gamingnet",
-    "keengamer"
+    "keengamer-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -396,7 +396,7 @@
     "gfinity",
     "powerpyx-underwater",
     "gamingnet",
-    "keengamer"
+    "keengamer-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -446,7 +446,7 @@
     "gfinity",
     "powerpyx-underwater",
     "gamingnet",
-    "keengamer",
+    "keengamer-kenton",
     "playerone"
    ],
    "notes": [
@@ -492,7 +492,7 @@
     "gfinity",
     "powerpyx-underwater",
     "gamingnet",
-    "keengamer"
+    "keengamer-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -542,7 +542,7 @@
     "gfinity",
     "powerpyx-underwater",
     "gamingnet",
-    "keengamer"
+    "keengamer-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -592,7 +592,7 @@
     "gfinity",
     "powerpyx-underwater",
     "gamingnet",
-    "keengamer"
+    "keengamer-kenton"
    ],
    "notes": [],
    "acquisition": {

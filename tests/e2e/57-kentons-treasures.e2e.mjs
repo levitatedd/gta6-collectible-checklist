@@ -1,5 +1,5 @@
 // Kenton's Treasures and Underwater Discoveries (#28): lists, sheets, the
-// shared-wreck links, one-tap marking with undo (Kenton's shop on the map follows once places.json lands).
+// shared-wreck links, one-tap marking with undo, and Kenton's shop on the map.
 export const title = "Kenton's Treasures and Underwater Discoveries";
 
 const KT = '#/checklist/kentons-treasures';
@@ -44,6 +44,13 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   check('a county conflict is shown on the site', (await page.textContent('.sheet')).includes('Kelly County'));
   await page.keyboard.press('Escape');
 
+  await page.goto(page.url().replace(/#.*/, '#/map'));
+  await page.waitForSelector('.leaflet-marker-icon[data-place="kentons-shop"]');
+  await page.click('.leaflet-marker-icon[data-place="kentons-shop"]');
+  await page.waitForSelector('.map-card:not([hidden])');
+  const card = await page.textContent('.map-card');
+  check("Kenton's shop is on the map as a place, not a collectible", card.includes('Island Dreams') && card.includes('Not a collectible'));
+  await shot(page, 'kentons-treasures-phone-402-map-shop');
   check('no console or CSP errors', page.errors.length === 0, page.errors.join(' | '));
   await page.context().close();
 

@@ -1,8 +1,12 @@
 {
  "schema": 1,
  "collections": [
-  { "id": "randys-wish-list", "file": "collections/randys-wish-list.json" },
+  {
+   "id": "randys-wish-list",
+   "file": "collections/randys-wish-list.json"
+  },
   { "id": "kentons-treasures", "file": "collections/kentons-treasures.json" },
   { "id": "underwater-discoveries", "file": "collections/underwater-discoveries.json" }
- ]
+ ],
+ "places": "places.json"
 }

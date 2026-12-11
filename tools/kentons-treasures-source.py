@@ -22,7 +22,7 @@ def src(id, publisher, title, url, note=None, **extra):
     out.update(extra)
     return out
 
-KG, PPK, PPU, GF, GN, NIA, GB, FB, P1 = 'keengamer', 'powerpyx-kenton', 'powerpyx-underwater', 'gfinity', 'gamingnet', 'niadb', 'gtaboss', 'finalboss', 'playerone'
+KG, PPK, PPU, GF, GN, NIA, GB, FB, P1 = 'keengamer-kenton', 'powerpyx-kenton', 'powerpyx-underwater', 'gfinity', 'gamingnet', 'niadb-kenton', 'gtaboss', 'finalboss', 'playerone'
 SOURCES = {
     KG: src(KG, 'KeenGamer', "GTA 6: All 7 Kenton's Treasure set locations and rewards",
             'https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/'),
@@ -204,7 +204,7 @@ DGROUPS = [
 
 discoveries = {
     'schema': 1, 'id': 'underwater-discoveries', 'revision': 1, 'updated': UPDATED, 'category': 'exploration',
-    'title': 'Underwater Discoveries', 'shortTitle': 'Underwater',
+    'title': 'Underwater Discoveries', 'shortTitle': 'Underwater discoveries',
     'description': 'Sunken sites that register when you dive to them: wrecks, BURG facilities, reefs and remains.',
     'kicker': 'Exploration', 'icon': 'dive', 'itemNoun': {'one': 'discovery', 'many': 'discoveries'},
     'locationNoun': {'one': 'site', 'many': 'sites'}, 'mapAction': 'Show site',

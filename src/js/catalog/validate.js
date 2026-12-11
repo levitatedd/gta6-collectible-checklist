@@ -191,6 +191,18 @@ export function validateCatalog(index, collections, places = null) {
     if (!['confirmed', 'reported', 'unknown'].includes(g.status)) errors.push(`${p}: status must be confirmed, reported or unknown`);
     if (!Array.isArray(g.sources) || !g.sources.length || g.sources.some((r) => !/^[a-z0-9-]+\/[a-z0-9-]+$/.test(r) || !all.some((c) => r === `${c.id}/${r.split('/')[1]}` && (c.sources || []).some((s) => s.id === r.split('/')[1])))) errors.push(`${p}: sources must be "<collection id>/<source id>" refs`);
   }
+  // Source IDs are shared across the catalog: the same ID must always mean the
+  // same URL, so Settings can list each source once.
+  const sourceUrls = new Map();
+  for (const c of all) for (const s of c.sources || []) {
+    const seen = sourceUrls.get(s.id);
+    if (seen && seen.url !== s.url) errors.push(`${c.id}: source "${s.id}" has a different URL in ${seen.collection}; use another id`);
+    else if (!seen) sourceUrls.set(s.id, { url: s.url, collection: c.id });
+  }
+  for (const s of places?.sources || []) {
+    const seen = sourceUrls.get(s.id);
+    if (seen && seen.url !== s.url) errors.push(`places: source "${s.id}" has a different URL in ${seen.collection}; use another id`);
+  }
   if (index?.places !== undefined) errors.push(...validatePlaces(places, { seenIds, sourceIds: new Set(all.flatMap((c) => (c.sources || []).map((x) => x.id))), collectionIds: new Set(all.map((c) => c.id)) }));
   return errors;
 }

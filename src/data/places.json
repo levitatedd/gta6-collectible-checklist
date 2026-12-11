@@ -1,0 +1,6 @@
+{
+ "sources": [],
+ "places": [
+  { "id": "kentons-shop", "kind": "service", "name": "Island Dreams Boat Charters (Kenton)", "area": "Key Lento", "region": "Mariana County", "hint": "Kenton's dive shop: Island Dreams starts here, and he buys the treasure you recover.", "collections": ["kentons-treasures", "underwater-discoveries"], "sources": ["gtadb-landmarks", "keengamer-kenton"], "coords": { "system": "leonida-m", "x": -2005.8, "y": -5709.9, "precision": "landmark", "landmark": "Island Dreams Boat Charters, Key Lento", "source": "gtadb-landmarks", "sourceRef": "L4394" } }
+ ]
+}

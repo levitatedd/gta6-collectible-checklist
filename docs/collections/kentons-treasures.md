@@ -20,10 +20,10 @@ The game tracks these separately, so the app does too. **Visiting** a site regis
 
 | ID | Used for |
 |---|---|
-| `keengamer` (KeenGamer) | All 7 sets with every piece, site directions, equipment, Ocio not a set. |
+| `keengamer-kenton` (KeenGamer) | All 7 sets with every piece, site directions, equipment, Ocio not a set. |
 | `powerpyx-kenton` (PowerPyx) | All 7 sets with every piece (agrees with KeenGamer on all 41 names), unlock order, not missable. |
 | `gtaboss` (GTA Boss) | The 7 dive sites; pieces for Noche and Ética Laxa. |
-| `niadb` (NiaDB) | Wreck list and piece counts. Asks for a credit link. |
+| `niadb-kenton` (NiaDB) | Wreck list and piece counts. Asks for a credit link. |
 | `finalboss` (FinalBoss) | Unlock steps, equipment, sites stay available after the story. |
 | `playerone` (Player.One) | Belpoint/Bobcat aren't discoveries; Ocio registers during Island Dreams; how the metal detector behaves. |
 | `gfinity` (Gfinity) | All 33 discoveries with a short location for each. |

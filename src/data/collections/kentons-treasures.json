@@ -38,7 +38,7 @@
   ],
   "note": "Guides say Kenton is away for a while after Chapter 1 and that his dive sites stay available after the story.",
   "sources": [
-   "keengamer",
+   "keengamer-kenton",
    "powerpyx-kenton",
    "finalboss"
   ]
@@ -87,7 +87,7 @@
  ],
  "sources": [
   {
-   "id": "keengamer",
+   "id": "keengamer-kenton",
    "publisher": "KeenGamer",
    "title": "GTA 6: All 7 Kenton's Treasure set locations and rewards",
    "url": "https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/",
@@ -109,7 +109,7 @@
    "note": "Lists all seven dive sites; names the pieces for two of them."
   },
   {
-   "id": "niadb",
+   "id": "niadb-kenton",
    "publisher": "NiaDB",
    "title": "GTA 6 Kenton wrecks",
    "url": "https://meowdb.com/gta6/collectibles/kenton-wrecks",
@@ -148,10 +148,10 @@
    "group": "noche",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -162,7 +162,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -187,7 +187,7 @@
      "hint": "Wreck off the south of Key Lento.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -209,10 +209,10 @@
    "group": "noche",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -223,7 +223,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -248,7 +248,7 @@
      "hint": "Wreck off the south of Key Lento.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -270,10 +270,10 @@
    "group": "noche",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -284,7 +284,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -309,7 +309,7 @@
      "hint": "Wreck off the south of Key Lento.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -331,10 +331,10 @@
    "group": "noche",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -345,7 +345,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -370,7 +370,7 @@
      "hint": "Wreck off the south of Key Lento.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -392,10 +392,10 @@
    "group": "noche",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -406,7 +406,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -431,7 +431,7 @@
      "hint": "Wreck off the south of Key Lento.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -453,10 +453,10 @@
    "group": "noche",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -467,7 +467,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -492,7 +492,7 @@
      "hint": "Wreck off the south of Key Lento.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -514,10 +514,10 @@
    "group": "noche",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -528,7 +528,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -553,7 +553,7 @@
      "hint": "Wreck off the south of Key Lento.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -575,10 +575,10 @@
    "group": "etica-laxa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -589,7 +589,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -614,7 +614,7 @@
      "hint": "Wreck south of Key Lento, off Abismo Key.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -636,10 +636,10 @@
    "group": "etica-laxa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -650,7 +650,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -675,7 +675,7 @@
      "hint": "Wreck south of Key Lento, off Abismo Key.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -697,10 +697,10 @@
    "group": "etica-laxa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -711,7 +711,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -736,7 +736,7 @@
      "hint": "Wreck south of Key Lento, off Abismo Key.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -758,10 +758,10 @@
    "group": "etica-laxa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -772,7 +772,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -797,7 +797,7 @@
      "hint": "Wreck south of Key Lento, off Abismo Key.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -819,10 +819,10 @@
    "group": "etica-laxa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss",
-    "niadb"
+    "niadb-kenton"
    ],
    "notes": [],
    "acquisition": {
@@ -833,7 +833,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -858,7 +858,7 @@
      "hint": "Wreck south of Key Lento, off Abismo Key.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -880,7 +880,7 @@
    "group": "cinco-torres",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -892,7 +892,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -905,7 +905,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -918,7 +918,7 @@
      "hint": "Wreck off south-east Key Lento, near the small green islands.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -940,7 +940,7 @@
    "group": "cinco-torres",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -952,7 +952,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -965,7 +965,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -978,7 +978,7 @@
      "hint": "Wreck off south-east Key Lento, near the small green islands.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1000,7 +1000,7 @@
    "group": "cinco-torres",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1012,7 +1012,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1025,7 +1025,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1038,7 +1038,7 @@
      "hint": "Wreck off south-east Key Lento, near the small green islands.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1060,7 +1060,7 @@
    "group": "cinco-torres",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1072,7 +1072,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1085,7 +1085,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1098,7 +1098,7 @@
      "hint": "Wreck off south-east Key Lento, near the small green islands.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1120,7 +1120,7 @@
    "group": "cinco-torres",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1132,7 +1132,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1145,7 +1145,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1158,7 +1158,7 @@
      "hint": "Wreck off south-east Key Lento, near the small green islands.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1180,7 +1180,7 @@
    "group": "cinco-torres",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1192,7 +1192,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1205,7 +1205,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1218,7 +1218,7 @@
      "hint": "Wreck off south-east Key Lento, near the small green islands.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1240,7 +1240,7 @@
    "group": "lujuriosa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1252,7 +1252,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1265,7 +1265,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1278,7 +1278,7 @@
      "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1300,7 +1300,7 @@
    "group": "lujuriosa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1312,7 +1312,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1325,7 +1325,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1338,7 +1338,7 @@
      "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1360,7 +1360,7 @@
    "group": "lujuriosa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1372,7 +1372,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1385,7 +1385,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1398,7 +1398,7 @@
      "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1420,7 +1420,7 @@
    "group": "lujuriosa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1432,7 +1432,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1445,7 +1445,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1458,7 +1458,7 @@
      "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1480,7 +1480,7 @@
    "group": "lujuriosa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1492,7 +1492,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1505,7 +1505,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1518,7 +1518,7 @@
      "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1540,7 +1540,7 @@
    "group": "lujuriosa",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1552,7 +1552,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1565,7 +1565,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1578,7 +1578,7 @@
      "hint": "Wreck off south-east Key Lento, close to Urca de Cinco Torres.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1600,7 +1600,7 @@
    "group": "santa-sierra",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1612,7 +1612,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1625,7 +1625,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1638,7 +1638,7 @@
      "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1660,7 +1660,7 @@
    "group": "santa-sierra",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1672,7 +1672,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1685,7 +1685,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1698,7 +1698,7 @@
      "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1720,7 +1720,7 @@
    "group": "santa-sierra",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1732,7 +1732,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1745,7 +1745,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1758,7 +1758,7 @@
      "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1780,7 +1780,7 @@
    "group": "santa-sierra",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1792,7 +1792,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1805,7 +1805,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1818,7 +1818,7 @@
      "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1840,7 +1840,7 @@
    "group": "santa-sierra",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1852,7 +1852,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1865,7 +1865,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1878,7 +1878,7 @@
      "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1900,7 +1900,7 @@
    "group": "santa-sierra",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton"
    ],
    "notes": [],
@@ -1912,7 +1912,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1925,7 +1925,7 @@
     "sources": [
      "powerpyx-kenton",
      "finalboss",
-     "keengamer"
+     "keengamer-kenton"
     ]
    },
    "spawns": [
@@ -1938,7 +1938,7 @@
      "hint": "Wreck in open water east of Key Lento, the farthest of the Key Lento wrecks.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -1960,7 +1960,7 @@
    "group": "bobcat",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -1973,7 +1973,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -1997,7 +1997,7 @@
      "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2015,7 +2015,7 @@
    "group": "bobcat",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2028,7 +2028,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2052,7 +2052,7 @@
      "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2070,7 +2070,7 @@
    "group": "bobcat",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2083,7 +2083,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2107,7 +2107,7 @@
      "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2125,7 +2125,7 @@
    "group": "bobcat",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2138,7 +2138,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2162,7 +2162,7 @@
      "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2180,7 +2180,7 @@
    "group": "bobcat",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2193,7 +2193,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2217,7 +2217,7 @@
      "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2235,7 +2235,7 @@
    "group": "bobcat",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2248,7 +2248,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2272,7 +2272,7 @@
      "hint": "Open-water dive west of Bobcat Key, off the west coast of Mariana County. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2290,7 +2290,7 @@
    "group": "belpoint",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2303,7 +2303,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2327,7 +2327,7 @@
      "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2345,7 +2345,7 @@
    "group": "belpoint",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2358,7 +2358,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2382,7 +2382,7 @@
      "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2400,7 +2400,7 @@
    "group": "belpoint",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2413,7 +2413,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2437,7 +2437,7 @@
      "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2455,7 +2455,7 @@
    "group": "belpoint",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2468,7 +2468,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2492,7 +2492,7 @@
      "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,
@@ -2510,7 +2510,7 @@
    "group": "belpoint",
    "spoiler": false,
    "sources": [
-    "keengamer",
+    "keengamer-kenton",
     "powerpyx-kenton",
     "gtaboss"
    ],
@@ -2523,7 +2523,7 @@
      "Metal detector (weapon wheel, from Island Dreams)"
     ],
     "sources": [
-     "keengamer",
+     "keengamer-kenton",
      "powerpyx-kenton",
      "playerone"
     ]
@@ -2547,7 +2547,7 @@
      "hint": "Deep open-water dive off the southern tip of Belpoint, west of Bobcat Bight. No wreck.",
      "conditions": [],
      "sources": [
-      "keengamer",
+      "keengamer-kenton",
       "powerpyx-kenton"
      ],
      "verifiedInGame": false,

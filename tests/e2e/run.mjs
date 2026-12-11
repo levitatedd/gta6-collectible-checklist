@@ -5,6 +5,7 @@
 //
 //   npm run e2e                                  # Playwright from node_modules or NODE_PATH
 //   NODE_PATH=$(npm root -g) npm run e2e         # cloud sessions (Playwright preinstalled)
+//   npm run e2e -- 70-pwa                        # only files whose name contains 70-pwa
 //
 // Screenshots go to test-results/. Exit code is non-zero if any check fails.
 import { createRequire } from 'node:module';
@@ -42,7 +43,10 @@ buildSite({ src: join(root, 'src'), out: fixtureOut, env: 'dev', version: '0.0.0
     { id: 'goal-fixture-sets', title: 'Fixture sets', unit: 'groups', members: ['test-contracts/set-a'], required: 1, status: 'reported', sources: ['test-contracts/fixture'] }];
   writeFileSync(join(fixtureOut, 'data', 'catalog.json'), JSON.stringify(index));
 }
-const server = await startServer({ mounts: { '/': join(root, 'dist', 'e2e-production'), '/staging/': join(root, 'dist', 'e2e-staging'), '/fixture/': fixtureOut } });
+// A dev build at /upd/ that tests/e2e/70-pwa rebuilds to check app updates (#9).
+const updateOut = join(root, 'dist', 'e2e-update');
+buildSite({ src: join(root, 'src'), out: updateOut, env: 'dev', version: '0.0.0', build: '0000000' });
+const server = await startServer({ mounts: { '/': join(root, 'dist', 'e2e-production'), '/staging/': join(root, 'dist', 'e2e-staging'), '/fixture/': fixtureOut, '/upd/': updateOut } });
 const origin = `http://127.0.0.1:${server.address().port}`;
 
 let pass = 0;
@@ -57,6 +61,8 @@ export function check(name, ok, detail = '') {
 const browser = await chromium.launch();
 const ctx = {
   origin,
+  root,
+  updateOut,
   browser,
   check,
   out,
@@ -93,7 +99,9 @@ const ctx = {
 
 try {
   const dir = dirname(fileURLToPath(import.meta.url));
-  for (const file of readdirSync(dir).filter((f) => f.endsWith('.e2e.mjs')).sort()) {
+  // Optional filters: node tests/e2e/run.mjs 70-pwa runs only matching files.
+  const only = process.argv.slice(2);
+  for (const file of readdirSync(dir).filter((f) => f.endsWith('.e2e.mjs') && (!only.length || only.some((o) => f.includes(o)))).sort()) {
     const mod = await import(pathToFileURL(join(dir, file)));
     console.log(`\n${mod.title || file}`);
     try {

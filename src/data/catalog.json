@@ -17,6 +17,7 @@
    "id": "underwater-discoveries",
    "file": "collections/underwater-discoveries.json"
   },
+  { "id": "luxury-watches", "file": "collections/luxury-watches.json" },
   {
    "id": "unique-playlists",
    "file": "collections/unique-playlists.json"

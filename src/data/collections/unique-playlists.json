@@ -56,14 +56,14 @@
  ],
  "sources": [
   {
-   "id": "pcgamer",
+   "id": "pcgamer-playlists",
    "publisher": "PC Gamer",
    "title": "GTA 6 has secret playlists, and all you have to do is scan a few posters to unlock them",
    "url": "https://pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
    "retrieved": "2026-12-10"
   },
   {
-   "id": "powerpyx",
+   "id": "powerpyx-playlists",
    "publisher": "PowerPyx",
    "title": "GTA 6: All Unique Playlist collectible locations",
    "url": "https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations",
@@ -84,7 +84,7 @@
    "retrieved": "2026-12-10"
   },
   {
-   "id": "kotaku",
+   "id": "kotaku-playlists",
    "publisher": "Kotaku",
    "title": "GTA 6 has two secret music playlists, here's how to find them",
    "url": "https://kotaku.com/gta-6-has-two-secret-music-playlists-heres-how-to-find-them-2000759608",
@@ -107,14 +107,14 @@
    "retrieved": "2026-12-10"
   },
   {
-   "id": "rankedboost",
+   "id": "rankedboost-playlists",
    "publisher": "RankedBoost",
    "title": "GTA 6 Unique Playlists",
    "url": "https://rankedboost.com/gta/collectibles/unique-playlists/",
    "retrieved": "2026-12-10"
   },
   {
-   "id": "allthings",
+   "id": "allthings-playlists",
    "publisher": "All Things How",
    "title": "GTA 6 Unique Playlists and The Vault Radio",
    "url": "https://allthings.how/gta-6-unique-playlists-vault-radio/",
@@ -139,14 +139,14 @@
    "group": "on-demand",
    "spoiler": false,
    "sources": [
-    "pcgamer",
-    "powerpyx",
+    "pcgamer-playlists",
+    "powerpyx-playlists",
     "keengamer-playlists",
     "finalboss-playlists",
-    "kotaku",
+    "kotaku-playlists",
     "gtawiki-playlists",
     "gtaboss-playlists",
-    "rankedboost"
+    "rankedboost-playlists"
    ],
    "notes": [
     "Listen under On Demand in a car or on headphones.",
@@ -156,8 +156,8 @@
     "method": "scan",
     "text": "Scan all four flyers with WAiNK: three in La Perle shops and one upstairs at Jack of Hearts in Crosstown.",
     "sources": [
-     "pcgamer",
-     "powerpyx",
+     "pcgamer-playlists",
+     "powerpyx-playlists",
      "keengamer-playlists",
      "finalboss-playlists",
      "gtawiki-playlists",
@@ -170,7 +170,7 @@
     "missable": "unknown",
     "note": "Three flyers can be scanned earlier. The Jack of Hearts flyer can't be reached until Chapter 3, so the playlist completes from then.",
     "sources": [
-     "pcgamer",
+     "pcgamer-playlists",
      "keengamer-playlists"
     ]
    },
@@ -188,15 +188,15 @@
       "interior"
      ],
      "sources": [
-      "pcgamer",
-      "powerpyx",
+      "pcgamer-playlists",
+      "powerpyx-playlists",
       "keengamer-playlists",
       "finalboss-playlists",
       "gtawiki-playlists",
       "gtaboss-playlists",
-      "allthings",
-      "kotaku",
-      "rankedboost"
+      "allthings-playlists",
+      "kotaku-playlists",
+      "rankedboost-playlists"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -213,15 +213,15 @@
       "interior"
      ],
      "sources": [
-      "pcgamer",
-      "powerpyx",
+      "pcgamer-playlists",
+      "powerpyx-playlists",
       "keengamer-playlists",
       "finalboss-playlists",
       "gtawiki-playlists",
       "gtaboss-playlists",
-      "allthings",
-      "kotaku",
-      "rankedboost"
+      "allthings-playlists",
+      "kotaku-playlists",
+      "rankedboost-playlists"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -238,15 +238,15 @@
       "interior"
      ],
      "sources": [
-      "pcgamer",
-      "powerpyx",
+      "pcgamer-playlists",
+      "powerpyx-playlists",
       "keengamer-playlists",
       "finalboss-playlists",
       "gtawiki-playlists",
       "gtaboss-playlists",
-      "allthings",
-      "kotaku",
-      "rankedboost"
+      "allthings-playlists",
+      "kotaku-playlists",
+      "rankedboost-playlists"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -269,19 +269,19 @@
       "untilChapter": null,
       "missable": "unknown",
       "sources": [
-       "pcgamer",
+       "pcgamer-playlists",
        "keengamer-playlists"
       ]
      },
      "sources": [
-      "pcgamer",
-      "powerpyx",
+      "pcgamer-playlists",
+      "powerpyx-playlists",
       "keengamer-playlists",
       "finalboss-playlists",
       "gtawiki-playlists",
       "gtaboss-playlists",
-      "kotaku",
-      "rankedboost"
+      "kotaku-playlists",
+      "rankedboost-playlists"
      ],
      "verifiedInGame": false,
      "coords": {
@@ -303,15 +303,15 @@
    "group": "radio",
    "spoiler": false,
    "sources": [
-    "pcgamer",
-    "powerpyx",
+    "pcgamer-playlists",
+    "powerpyx-playlists",
     "keengamer-playlists",
     "finalboss-playlists",
-    "kotaku",
+    "kotaku-playlists",
     "gtawiki-playlists",
     "gtaboss-playlists",
-    "rankedboost",
-    "allthings"
+    "rankedboost-playlists",
+    "allthings-playlists"
    ],
    "notes": [
     "Appears on the radio dial as The Vault, in a car or on headphones."
@@ -320,11 +320,11 @@
     "method": "scan",
     "text": "Scan the red The Vault poster just inside the nightclub entrance. You don't need to go onto the dance floor.",
     "sources": [
-     "pcgamer",
-     "powerpyx",
+     "pcgamer-playlists",
+     "powerpyx-playlists",
      "keengamer-playlists",
      "finalboss-playlists",
-     "allthings",
+     "allthings-playlists",
      "gtaboss-playlists"
     ]
    },
@@ -344,15 +344,15 @@
       "interior"
      ],
      "sources": [
-      "pcgamer",
-      "powerpyx",
+      "pcgamer-playlists",
+      "powerpyx-playlists",
       "keengamer-playlists",
       "finalboss-playlists",
       "gtawiki-playlists",
       "gtaboss-playlists",
-      "allthings",
-      "kotaku",
-      "rankedboost"
+      "allthings-playlists",
+      "kotaku-playlists",
+      "rankedboost-playlists"
      ],
      "verifiedInGame": false,
      "coords": {

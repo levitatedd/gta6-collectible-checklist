@@ -47,7 +47,8 @@ export function emptyState({ title, body, action }) {
     action);
 }
 
-export function chip({ label, pressed, onClick, count }) {
-  return h('button', { type: 'button', class: 'chip', 'aria-pressed': pressed ? 'true' : 'false', onclick: onClick },
-    label, count != null && h('span', { class: 'chip-count', text: String(count) }));
+// variant: 'toggle' for show/hide switches, 'all' for the All collections choice.
+export function chip({ label, pressed, onClick, count, variant, lead, ariaLabel, title }) {
+  return h('button', { type: 'button', class: ['chip', variant && `chip-${variant}`], 'aria-pressed': pressed ? 'true' : 'false', 'aria-label': ariaLabel, title, onclick: onClick },
+    lead, label, count != null && h('span', { class: 'chip-count', text: String(count) }));
 }

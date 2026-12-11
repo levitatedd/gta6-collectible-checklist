@@ -73,7 +73,7 @@ export function sourceGroups(catalog) {
     if (e) { if (!e.groups.includes(group)) e.groups.push(group); } else byUrl.set(s.url, { source: s, groups: [group] });
   };
   for (const c of catalog.collections) for (const s of c.sources) add(s, c.title);
-  for (const s of catalog.placeSources || []) add(s, 'Map places');
+  for (const s of catalog.placeSources || []) add(s, 'Map services');
   const groups = new Map();
   for (const e of byUrl.values()) {
     const g = e.groups[0];

@@ -83,7 +83,7 @@ export function createCollectionView({ catalog, progress, collectionId, mapHref 
         thumb(item),
         h('div', { class: 'item-text' },
           ...itemTitle(item),
-          p && h('p', { class: 'item-hint', text: [p.place, p.area].filter(Boolean).join(' · ') }),
+          all ? h('p', { class: 'item-hint', text: `Find all ${item.spawns.length} ${locationNoun(c).many}` }) : p && h('p', { class: 'item-hint', text: [p.place, p.area].filter(Boolean).join(' · ') }),
           h('div', { class: 'item-tags' },
             all && badge(`${found} of ${item.spawns.length} ${locationNoun(c).many}`),
             extra > 0 && badge(`+${extra} more ${extra > 1 ? locationNoun(c).many : locationNoun(c).one}`),

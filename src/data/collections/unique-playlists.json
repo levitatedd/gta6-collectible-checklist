@@ -35,7 +35,7 @@
   "missable": "unknown",
   "note": "No guide says either playlist can be missed. One wiki says they open from the Gone Fishing mission on; no other guide confirms that.",
   "sources": [
-   "keengamer",
+   "keengamer-playlists",
    "gtawiki"
   ]
  },
@@ -70,7 +70,7 @@
    "retrieved": "2026-12-10"
   },
   {
-   "id": "keengamer",
+   "id": "keengamer-playlists",
    "publisher": "KeenGamer",
    "title": "GTA 6: All secret radio stations and how to unlock them",
    "url": "https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/",
@@ -128,7 +128,7 @@
    "retrieved": "2026-12-10",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the building, not the poster."
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the exact parking spot."
   }
  ],
  "items": [
@@ -141,7 +141,7 @@
    "sources": [
     "pcgamer",
     "powerpyx",
-    "keengamer",
+    "keengamer-playlists",
     "finalboss",
     "kotaku",
     "gtawiki",
@@ -158,7 +158,7 @@
     "sources": [
      "pcgamer",
      "powerpyx",
-     "keengamer",
+     "keengamer-playlists",
      "finalboss",
      "gtawiki",
      "gtaboss"
@@ -171,7 +171,7 @@
     "note": "Three flyers can be scanned earlier. The Jack of Hearts flyer can't be reached until Chapter 3, so the playlist completes from then.",
     "sources": [
      "pcgamer",
-     "keengamer"
+     "keengamer-playlists"
     ]
    },
    "locationRule": "all",
@@ -190,7 +190,7 @@
      "sources": [
       "pcgamer",
       "powerpyx",
-      "keengamer",
+      "keengamer-playlists",
       "finalboss",
       "gtawiki",
       "gtaboss",
@@ -215,7 +215,7 @@
      "sources": [
       "pcgamer",
       "powerpyx",
-      "keengamer",
+      "keengamer-playlists",
       "finalboss",
       "gtawiki",
       "gtaboss",
@@ -240,7 +240,7 @@
      "sources": [
       "pcgamer",
       "powerpyx",
-      "keengamer",
+      "keengamer-playlists",
       "finalboss",
       "gtawiki",
       "gtaboss",
@@ -270,13 +270,13 @@
       "missable": "unknown",
       "sources": [
        "pcgamer",
-       "keengamer"
+       "keengamer-playlists"
       ]
      },
      "sources": [
       "pcgamer",
       "powerpyx",
-      "keengamer",
+      "keengamer-playlists",
       "finalboss",
       "gtawiki",
       "gtaboss",
@@ -305,7 +305,7 @@
    "sources": [
     "pcgamer",
     "powerpyx",
-    "keengamer",
+    "keengamer-playlists",
     "finalboss",
     "kotaku",
     "gtawiki",
@@ -322,7 +322,7 @@
     "sources": [
      "pcgamer",
      "powerpyx",
-     "keengamer",
+     "keengamer-playlists",
      "finalboss",
      "allthings",
      "gtaboss"
@@ -346,7 +346,7 @@
      "sources": [
       "pcgamer",
       "powerpyx",
-      "keengamer",
+      "keengamer-playlists",
       "finalboss",
       "gtawiki",
       "gtaboss",

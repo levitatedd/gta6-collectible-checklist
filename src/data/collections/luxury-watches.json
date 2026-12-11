@@ -101,7 +101,8 @@
    "title": "GTA 6 watches",
    "url": "https://meowdb.com/gta6/watches",
    "retrieved": "2026-12-10",
-   "note": "Used for list membership only. NiaDB asks for a credit link when its data is used."
+   "note": "Used for list membership only. NiaDB asks for a credit link when its data is used.",
+   "credit": true
   },
   {
    "id": "gamesfuze",

@@ -238,7 +238,7 @@ collection = {
         S('powerpyx', 'PowerPyx', 'GTA 6 All Luxury Watches Locations', 'https://www.powerpyx.com/gta-6-all-luxury-watches-locations/',
           note='Work in progress (29 of 34) when retrieved; gives counties only.'),
         S('niadb-watches', 'NiaDB', 'GTA 6 watches', 'https://meowdb.com/gta6/watches',
-          note='Used for list membership only. NiaDB asks for a credit link when its data is used.'),
+          note='Used for list membership only. NiaDB asks for a credit link when its data is used.', credit=True),
         S('gamesfuze', 'GamesFuze', 'GTA 6: How to Get a Luxury Watch (Locations)', 'https://gamesfuze.com/locations/gta-6-how-to-get-a-luxury-watch-locations/'),
         S('sortiraparis', 'Sortiraparis', 'Luxury Watches in GTA 6: where to find them', 'https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/359164-luxury-watches-in-gta-6-where-to-find-them-and-the-first-locations'),
         S('gtadb-landmarks', 'GTADB', 'GTA VI Landmarks Data (CC BY 4.0)', 'https://map.gtadb.org', license='CC BY 4.0',

@@ -67,7 +67,7 @@ const IMPROVED_PRS = new Set((process.env.IMPROVED_PRS ?? '')
 const SECTION = { feature: 'new', improve: 'improved', fix: 'fixed' };
 // Pull requests whose branch couldn't follow the naming (session push limits
 // gave them claude/... branches). Listed here so their notes still appear.
-const SECTION_BY_PR = { 41: 'new', 64: 'new', 67: 'improved', 68: 'improved', 73: 'improved' };
+const SECTION_BY_PR = { 41: 'new', 64: 'new', 67: 'improved', 68: 'improved', 73: 'improved', 74: 'improved' };
 const seen = new Set();
 const any = (c) => c.new.length || c.improved.length || c.fixed.length;
 const changesIn = (range) => {

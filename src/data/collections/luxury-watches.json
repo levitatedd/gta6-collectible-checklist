@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "luxury-watches",
- "revision": 3,
+ "revision": 4,
  "updated": "2026-12-11",
  "category": "accessories",
  "title": "Luxury Watches",
@@ -127,6 +127,15 @@
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
    "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the building, not the exact spot. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
+  },
+  {
+   "id": "atlasvi-derived",
+   "publisher": "atlasVI",
+   "title": "Positions derived from guide directions and map screenshots on the GTADB base map",
+   "url": "https://github.com/levitatedd/gta6-collectible-checklist/blob/staging/docs/map-coverage.md",
+   "retrieved": "2026-12-11",
+   "license": "Our own work (no third-party coordinates)",
+   "note": "Approximate positions we derived ourselves on the GTADB base map, from guide directions to a recognisable feature or by matching the land shapes in a guide's in-game map screenshot. Method and uncertainty per location: docs/map-coverage.md."
   }
  ],
  "retired": [],
@@ -279,7 +288,15 @@
       "powerpyx"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7070,
+      "y": 446,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -329,7 +346,15 @@
       "powerpyx"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7424,
+      "y": 440,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -376,7 +401,15 @@
       "gamertag"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -7352,
+      "y": 278,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -423,7 +456,15 @@
       "powerpyx"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1930,
+      "y": 6996,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -581,7 +622,15 @@
       "gamesfuze-watches"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 866,
+      "y": 2390,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -894,7 +943,15 @@
       "gamertag"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 218,
+      "y": -328,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -1035,7 +1092,15 @@
       "powerpyx"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -538,
+      "y": -2740,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -1132,7 +1197,15 @@
       "gamertag"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -8342,
+      "y": -328,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -1237,7 +1310,15 @@
       "gamertag"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1066,
+      "y": 758,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -1527,7 +1608,15 @@
       "gamesfuze-watches"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -6374,
+      "y": 3200,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },
@@ -1715,7 +1804,15 @@
       "gamesfuze-watches"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1702,
+      "y": -1978,
+      "precision": "area",
+      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "source": "atlasvi-derived",
+      "sourceRef": "powerpyx"
+     }
     }
    ]
   },

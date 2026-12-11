@@ -61,7 +61,6 @@ export const MATCHES = [
   ['wcc-vapid-riata--shoeless-keys-gas-station', 'L5270', 'area'], // Old Fort Rd, north of the Grassrivers Visitor Center (L625)
   ['wcc-sirius-transgressor--south-port-gellhorn', 'L91', 'area'], // southern tip of town; VGC: behind Eager Beaver Express
   ['wcc-sirius-transgressor--gellhorn-ave-garage', 'L967', 'area'], // Gellhorn Ave, north of Wasteland Off-Road
-  ['ud-burg-facility-3--site', 'L3434', 'area'], // off the west coast at Wild Hog Point
   ['bs-killer-prom--key-lento', 'L875', 'area'], // Dolphin Dr, Key Lento
   ['lw-novak-laurent-alcazar-steel-salmon--party-house-dolphin-dr', 'L875', 'area'],
   ['sty-red-braided-cornrows-top-knot--octagonal-waterfront-building-dolphin-drive', 'L875', 'area'],
@@ -85,22 +84,16 @@ export const MATCHES = [
 // close enough, so the point was read off the GTADB base map (tools/map-crop.py)
 // where two or more guides' directions agree on a feature we can identify there.
 // Always `area`. [location ids, x, y, what the guides say, guide source ids]
-const KL = (set, n) => n.map((p) => `kt-${set}-${p}--dive-site`);
+// The dive-site positions first derived here from written directions were
+// replaced by screenshot matches (tools/screenshot-matches.mjs, third pass).
 export const DERIVED = [
-  [[...KL('cinco-torres', ['ancient-ceremonial-mask', 'ceremonial-plate', 'golden-glove', 'jade-eye-cup', 'rusty-doubloon', 'sacred-necklace']), 'ud-urca-de-cinco-torres--site'],
-    -2600, -6750, 'Just east of the small hooked island off south-east Key Lento', 'keengamer-kenton gfinity'],
-  [[...KL('lujuriosa', ['ceremonial-bowl', 'ceremonial-knife', 'golden-llama', 'golden-statuette', 'jade-lobe-tankard', 'shiny-doubloon']), 'ud-nuestra-senora-lujuriosa--site'],
-    -2900, -6920, 'Between the hooked island and the long island south of it, off south-east Key Lento', 'keengamer-kenton gfinity'],
-  [KL('belpoint', ['ancient-bracelet', 'ancient-ingot', 'avian-plate', 'golden-fish', 'lovers-grail']),
-    -8000, -1000, 'Open water off the southern tip of Belpoint, west of Bobcat Bight', 'keengamer-kenton'],
-  [['ud-bobcat-key-carcass--site'], -5950, -2700, 'South of the Bobcat Key airstrip, north-west of Watson Bay', 'gfinity'],
 ];
 
 export const DERIVED_SOURCE = {
-  id: 'atlasvi-derived', publisher: 'atlasVI', title: 'Positions derived from guide directions on the GTADB base map',
+  id: 'atlasvi-derived', publisher: 'atlasVI', title: 'Positions derived from guide directions and map screenshots on the GTADB base map',
   url: 'https://github.com/levitatedd/gta6-collectible-checklist/blob/staging/docs/map-coverage.md',
   retrieved: null, license: 'Our own work (no third-party coordinates)',
-  note: 'Approximate positions we read off the GTADB base map where guides agree on directions to a recognisable feature. Method and uncertainty per location: docs/map-coverage.md.',
+  note: 'Approximate positions we derived ourselves on the GTADB base map, from guide directions to a recognisable feature or by matching the land shapes in a guide\'s in-game map screenshot. Method and uncertainty per location: docs/map-coverage.md.',
 };
 
 // GTADB names some places by type only ("Tiki Bar", "Farmacia"); keep their

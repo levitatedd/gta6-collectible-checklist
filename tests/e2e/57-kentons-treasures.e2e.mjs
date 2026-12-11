@@ -27,7 +27,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   check('the sheet names the set and dive site', sheet.includes('Nuestra Señora de la Noche'));
   check('the sheet explains how to get it', (await page.textContent('.sheet .acquisition')).includes('metal detector'));
   check('the dive site is tagged underwater', sheet.includes('Underwater'));
-  check('without a sourced position it says so instead of a map button', sheet.includes('No map position yet') && (await page.$('.sheet a.btn-map')) === null);
+  // Every dive site has an approximate position since the #60 screenshot pass.
+  check('the dive site has an approximate map button', (await page.textContent('.sheet a.btn-map')).trim() === 'Show Approx. Location On Map');
   const small = await smallTargets(page, '.sheet button, .sheet .btn');
   check('sheet controls are at least 44px', small.length === 0, small.join(', '));
   check('the sheet has no horizontal overflow', await noHorizontalOverflow(page));

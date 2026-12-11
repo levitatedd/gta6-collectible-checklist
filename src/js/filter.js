@@ -6,7 +6,9 @@ export const normalize = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ
 // until the player reveals them.
 export function searchText(item, revealed) {
   const parts = item.spawns.flatMap((s) => [s.place, s.area, s.region, s.hint]);
-  if (!item.spoiler || revealed) parts.push(item.name, item.manufacturer, item.subtitle, item.acquisition?.text);
+  // `revealed` is false for anything the player has hidden: story spoilers
+  // and, with a chapter set, items from later chapters.
+  if (revealed) parts.push(item.name, item.manufacturer, item.subtitle, item.acquisition?.text);
   return normalize(parts.filter(Boolean).join(' '));
 }
 

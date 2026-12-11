@@ -61,3 +61,15 @@ export function precisionNote(spawn) {
 // "all": every location is a required step; "any" (default): one is enough.
 export const locationRule = (item) => item.locationRule || 'any';
 export const tracksLocations = (item) => locationRule(item) === 'all';
+
+// Highest chapter number any availability window mentions. Chapter pickers
+// offer 1..this; we never assume how many chapters the game has.
+export function maxChapter(catalog) {
+  let max = 0;
+  const see = (a) => { for (const k of ['fromChapter', 'untilChapter']) if (Number.isInteger(a?.[k])) max = Math.max(max, a[k]); };
+  for (const c of catalog.collections) {
+    see(c.availability);
+    for (const it of c.items) { see(it.availability); for (const s of it.spawns) see(s.availability); }
+  }
+  return max;
+}

@@ -55,7 +55,20 @@ export function createCollectionView({ catalog, progress, collectionId, mapHref 
         : c.total.status === 'reported' ? (c.total.count === all ? `Out of ${all} ${c.itemNoun.many} reported by guides; not yet confirmed in-game.` : `Out of ${all} ${c.itemNoun.many} listed here. Guides report ${c.total.count}; not yet confirmed in-game.`)
           : `Out of ${all} ${c.itemNoun.many} listed so far. The game total is not known yet.`),
       c.availability ? h('div', { class: 'item-tags' }, availabilityBadges(c.availability)) : null,
-      c.availability?.note ? h('p', { class: 'summary-note', text: c.availability.note }) : null);
+      c.availability?.note ? h('p', { class: 'summary-note', text: c.availability.note }) : null,
+      unlockDetails());
+  }
+
+  let unlockOpen = false;
+  // How the collection opens (#6). Collapsed: unlock steps can name missions.
+  function unlockDetails() {
+    const reqs = c.availability?.requires || [];
+    if (!c.unlock && !reqs.length) return null;
+    const d = h('details', { class: 'unlock-details', open: unlockOpen, ontoggle: () => { unlockOpen = d.open; } },
+      h('summary', {}, 'How to unlock'),
+      c.unlock ? h('p', { text: c.unlock }) : null,
+      reqs.length ? h('ul', { class: 'conditions' }, reqs.map((t) => h('li', { text: t }))) : null);
+    return d;
   }
 
   function renderControls() {
@@ -92,8 +105,8 @@ export function createCollectionView({ catalog, progress, collectionId, mapHref 
   }
 
   function renderList() {
-    const items = filterItems(c.items, f, { isDone, isRevealed: prefs.isRevealed });
-    const hiddenSpoilers = items.filter((it) => it.spoiler && !prefs.isRevealed(it.id)).length;
+    const items = filterItems(c.items, f, { isDone, isRevealed: (id) => !prefs.isHidden(catalog.items.get(id)) });
+    const hiddenSpoilers = items.filter((it) => prefs.isHidden(it)).length;
     set(resultLine, 
       h('span', { text: `${items.length} ${items.length === 1 ? c.itemNoun.one : c.itemNoun.many}${hiddenSpoilers ? ` · ${hiddenSpoilers} spoiler${hiddenSpoilers > 1 ? 's' : ''} hidden` : ''}` }),
       (f.q || f.group !== 'all' || f.area !== 'all' || f.status !== 'remaining') && h('button', { type: 'button', class: 'link-btn', onclick: () => { search.value = ''; setF({ q: '', group: 'all', area: 'all', status: 'remaining' }); } }, 'Reset filters'));

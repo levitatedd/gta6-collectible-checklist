@@ -595,3 +595,9 @@ details > summary::-webkit-details-marker { color: var(--muted); }
 .sheet-sources { margin-top: 18px; }
 .sheet-sources a { color: var(--sun); }
 .sources-details { scroll-margin-top: calc(var(--appbar-h) + var(--safe-top) + 12px); }
+
+/* Collection unlock notes (#6): collapsed by default, they can name missions. */
+.unlock-details { margin-top: 10px; border-top: 1px solid var(--border); }
+.unlock-details > summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: 700; font-size: 14px; color: var(--text-2); }
+.unlock-details > summary:focus-visible { outline: none; box-shadow: var(--focus); border-radius: 8px; }
+.unlock-details p { margin: 0 0 6px; font-size: 14px; color: var(--text-2); }

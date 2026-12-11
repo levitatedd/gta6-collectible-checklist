@@ -70,7 +70,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   check('the map action is separate from the verification line', (await page.$('.sheet .spawn-verify a')) === null);
   check('a spot without a position says so instead of offering the map', (await page.textContent('.sheet .spawn[data-spawn="rwl-bravado-banshee--sweetbay-inn"] [data-map-action="none"]')).includes('No map position yet')
     && (await page.$('.sheet .spawn[data-spawn="rwl-bravado-banshee--sweetbay-inn"] a.btn-map')) === null);
-  check('details link to sources', (await page.$$eval('.sheet .sources a', (e) => e.length)) >= 2);
+  check('details no longer repeat source lists or guide names', (await page.$('.sheet .sources')) === null && !(await page.textContent('.sheet')).includes('Reported by'));
+  check('details point to the sources in Settings', (await page.$('.sheet [data-sources-link]')) !== null);
   check('sheet has no horizontal overflow', await noHorizontalOverflow(page));
   const smallInSheet = await smallTargets(page, '.sheet button, .sheet .btn');
   check('sheet buttons are at least 44px', smallInSheet.length === 0, smallInSheet.join(', '));

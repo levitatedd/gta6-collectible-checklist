@@ -10,7 +10,7 @@ import { openSheet } from '../ui/sheet.js';
 import { prefs } from '../prefs.js';
 import { BUILD_INFO } from '../build-info.js';
 import { toggleWithUndo } from '../actions.js';
-import { itemIcon, precisionNote } from '../catalog/types.js';
+import { itemIcon, precisionNote, locationNoun } from '../catalog/types.js';
 import { canGoBack } from '../router.js';
 
 let leafletPromise;
@@ -52,6 +52,27 @@ export function createMapView({ catalog, progress }) {
   let all = allSpawns.filter(inShown);
   const totalSpots = () => shownCollections().reduce((n, c) => n + c.items.reduce((m, it) => m + it.spawns.length, 0), 0);
   let arrivedFromLink = false;
+  // Markers at the same position (e.g. two collections at one landmark) fan
+  // out around it so each stays tappable. Offsets are in screen pixels.
+  const fan = new Map();
+  {
+    const at = new Map();
+    for (const p of [...allSpawns, ...places]) {
+      const k = `${Math.round(p.coords.x)},${Math.round(p.coords.y)}`;
+      if (!at.has(k)) at.set(k, []);
+      at.get(k).push(p.id);
+    }
+    for (const ids of at.values()) {
+      if (ids.length < 2) continue;
+      // Radius keeps neighbouring markers about 40px apart.
+      const r = ids.length === 2 ? 20 : Math.ceil(20 / Math.sin(Math.PI / ids.length));
+      ids.forEach((id, i) => {
+        const a = (2 * Math.PI * i) / ids.length - Math.PI / 2;
+        fan.set(id, [Math.round(Math.cos(a) * r), Math.round(Math.sin(a) * r)]);
+      });
+    }
+  }
+  const anchor = (id) => { const [dx, dy] = fan.get(id) || [0, 0]; return [22 - dx, 22 - dy]; };
   let state = mapPrefs();
   let map = null;
   let L = null;
@@ -96,7 +117,7 @@ export function createMapView({ catalog, progress }) {
     const cls = ['pin', s.kind === 'alternate' ? 'pin-alt' : 'pin-primary', under && 'pin-underwater', done && 'pin-done', selected === s.id && 'pin-selected'].filter(Boolean).join(' ');
     // divIcon html is a DOM node (no inline styles or innerHTML strings).
     const node = h('span', { class: cls }, h('span', { class: 'pin-dot' }, icon(done ? 'check' : under ? 'dive' : itemIcon(s.item.collection), { size: 16 })));
-    return L.divIcon({ className: 'pin-wrap', html: node, iconSize: [44, 44], iconAnchor: [22, 22] });
+    return L.divIcon({ className: 'pin-wrap', html: node, iconSize: [44, 44], iconAnchor: anchor(s.id) });
   }
 
   function markerLabel(s) {
@@ -113,9 +134,9 @@ export function createMapView({ catalog, progress }) {
       const m = markers.get(p.id);
       if (placeVisible(p)) {
         m.setIcon(placeIcon(p));
+        if (!map.hasLayer(m)) m.addTo(map);
         const elm = m.getElement();
         if (elm) { elm.setAttribute('aria-label', `${p.name} (place, not a collectible)`); elm.setAttribute('role', 'button'); elm.dataset.place = p.id; }
-        if (!map.hasLayer(m)) m.addTo(map);
       } else if (map.hasLayer(m)) {
         m.remove();
         if (selected === p.id) closeCard();
@@ -129,9 +150,10 @@ export function createMapView({ catalog, progress }) {
       if (visible(s)) {
         shown++;
         m.setIcon(markerIcon(s));
+        if (!map.hasLayer(m)) m.addTo(map);
+        // The element exists only once the marker is on the map.
         const elm = m.getElement();
         if (elm) { elm.setAttribute('aria-label', markerLabel(s)); elm.setAttribute('role', 'button'); elm.dataset.spot = s.id; }
-        if (!map.hasLayer(m)) m.addTo(map);
       } else if (map.hasLayer(m)) {
         m.remove();
         if (selected === s.id) closeCard();
@@ -171,7 +193,7 @@ export function createMapView({ catalog, progress }) {
 
   function placeIcon(p) {
     const cls = ['pin', 'pin-place', selected === p.id && 'pin-selected'].filter(Boolean).join(' ');
-    return L.divIcon({ className: 'pin-wrap', html: h('span', { class: cls }, h('span', { class: 'pin-dot' }, icon('pin', { size: 16 }))), iconSize: [44, 44], iconAnchor: [22, 22] });
+    return L.divIcon({ className: 'pin-wrap', html: h('span', { class: cls }, h('span', { class: 'pin-dot' }, icon('pin', { size: 16 }))), iconSize: [44, 44], iconAnchor: anchor(p.id) });
   }
 
   const backButton = () => (arrivedFromLink && canGoBack()
@@ -205,7 +227,7 @@ export function createMapView({ catalog, progress }) {
         s.kind === 'primary' ? badge('Main spot', 'hot') : s.kind === 'alternate' ? badge('Alternate') : null,
         s.tags?.includes('underwater') ? badge('Underwater') : null,
         guidesBadge(s),
-        it.spawns.length > 1 ? badge(`${it.spawns.length} spots in total`) : null),
+        it.spawns.length > 1 ? badge(`${it.spawns.length} ${locationNoun(it.collection).many} in total`) : null),
       h('p', { class: ['map-action-note', s.coords.precision !== 'exact' && 'is-approx'], dataset: { precision: s.coords.precision } },
         s.coords.precision === 'exact' ? badge('Exact', 'good') : badge('Approximate', 'warn'),
         h('span', { text: ` ${precisionNote(s).replace(/^Approximate: /, '')}` })),

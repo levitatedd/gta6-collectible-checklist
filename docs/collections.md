@@ -25,6 +25,10 @@ Shared files a collection may touch with a **one-line** change only:
 
 Everything else in `src/js`, `src/css`, `tests/e2e/run.mjs`, `tests/fixtures` and the docs outside your own is lead-owned. The one exception is the backup workstream (#7), which owns `src/js/views/backup.js` and may add backup-specific methods to `src/js/progress.js`.
 
+## Source IDs
+
+Source IDs are catalog-wide: the same `id` must always mean the same URL, in every collection and in `places.json`. Validation rejects an ID reused with a different URL. Reusing a source with the same ID and URL is fine and encouraged, and Settings lists it once. If you cite a different page from a publisher another collection already uses, give it a new ID, e.g. `pushsquare-watches`.
+
 ## Collection fields
 
 Required fields are listed in [catalog.md](catalog.md). These are the optional fields every collection can use:

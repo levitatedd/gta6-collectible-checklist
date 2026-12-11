@@ -10,6 +10,7 @@ import { createHomeView } from './views/home.js';
 import { createChecklistIndex } from './views/checklist.js';
 import { createCollectionView } from './views/collection.js';
 import { createSettingsView } from './views/settings.js';
+import { createMissablesView } from './views/missables.js';
 import { createMapView, mapHref } from './views/map.js';
 
 const TABS = [
@@ -45,6 +46,8 @@ function viewFor(route, ctx) {
     case 'checklist':
       if (route.params[0]) return createCollectionView({ ...ctx, collectionId: route.params[0] });
       return createChecklistIndex(ctx);
+    case 'missables':
+      return createMissablesView(ctx);
     case 'map':
       return createMapView(ctx);
     case 'settings':
@@ -54,7 +57,7 @@ function viewFor(route, ctx) {
   }
 }
 
-const viewKey = (route) => (route.name === 'checklist' && route.params[0] ? `collection:${route.params[0]}` : TABS.some((t) => t.name === route.name) ? route.name : 'home');
+const viewKey = (route) => (route.name === 'checklist' && route.params[0] ? `collection:${route.params[0]}` : route.name === 'missables' || TABS.some((t) => t.name === route.name) ? route.name : 'home');
 
 async function start() {
   const { view, tabs } = shell();
@@ -80,7 +83,7 @@ async function start() {
   let current = null;
   onRoute((route) => {
     const k = viewKey(route);
-    const tabName = k.startsWith('collection:') ? 'checklist' : k;
+    const tabName = k.startsWith('collection:') || k === 'missables' ? 'checklist' : k;
     for (const a of tabs) {
       if (a.dataset.tab === tabName) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');

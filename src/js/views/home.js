@@ -5,6 +5,7 @@ import { section, ring, bar, badge } from '../ui/components.js';
 import { href } from '../router.js';
 import { statusCounts } from '../filter.js';
 import { prefs } from '../prefs.js';
+import { missablesCard } from './missables.js';
 
 export function collectionCard(c, progress) {
   const { done, all, remaining } = statusCounts(c.items, (id) => progress.isDone(id));
@@ -56,6 +57,7 @@ export function createHomeView({ catalog, progress }) {
             h('span', { class: 'muted', text: `${done} of ${all.length} tracked items complete` })))),
       section('Collections', h('div', { class: 'grid grid-cards' }, cols.map((c) => collectionCard(c, progress)))),
       goals.length ? section('Goals', h('div', { class: 'grid grid-cards' }, goals.map((g) => goalCard(g, progress)))) : null,
+      (() => { const m = missablesCard(catalog, progress); return m && section('Before you move on', h('div', { class: 'grid grid-cards' }, m)); })(),
       section('At a glance', h('div', { class: 'grid grid-2 grid-stats' },
         stat(remaining, 'Remaining'),
         stat(done, 'Complete'),

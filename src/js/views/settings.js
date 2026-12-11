@@ -118,7 +118,7 @@ export function renderSettings({ catalog, progress } = {}) {
     catalog && section('Sources and credits', requiredCredits(catalog), sourcesList(catalog)),
     section('About',
       h('div', { class: 'card prose' },
-        h('p', { text: 'An unofficial fan-made companion for tracking GTA VI collectibles. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.' }),
+        h('p', { text: 'atlasVI is an unofficial fan-made companion for tracking GTA VI collectibles. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.' }),
         h('p', { text: 'Your progress is stored only in this browser. There are no accounts, no tracking and no ads.' }),
         !storageAvailable() && h('p', { class: 'warn', text: 'This browser is blocking storage, so progress will be lost when you close the page.' }))),
     section('What\'s new', whatsNew()),

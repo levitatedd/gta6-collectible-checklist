@@ -59,6 +59,10 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   check('application name is atlasVI', head.app === 'atlasVI');
   check('icon and manifest links are relative (work under /staging/)', head.icons.length === 4 && head.icons.every((h) => !h.startsWith('/')), head.icons.join(', '));
   await shot(page, 'phone-402-brand-home');
+  await page.click('.tab[data-tab="settings"]');
+  await page.waitForSelector('[data-testid="app-version"]');
+  const about = await page.evaluate(() => document.querySelector('.view').textContent);
+  check('Settings About names atlasVI and keeps the not-affiliated disclaimer', /atlasVI is an unofficial fan-made companion/.test(about) && /Not affiliated with or endorsed by Rockstar Games/.test(about));
   await page.context().close();
 
   // Both deployment base paths serve every brand asset at its real size.

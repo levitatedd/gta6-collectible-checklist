@@ -20,7 +20,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     const sheet = await page.textContent('.sheet');
     check(`${tag}: the sheet counts the wrecks`, sheet.includes('Find all 3 wrecks · 0 found'), sheet.slice(0, 200));
     check(`${tag}: the map button says Show wreck`, (await page.$$eval('.sheet a.btn-map', (a) => a.map((x) => x.textContent.trim()))).every((t) => t === 'Show wreck'));
-    check(`${tag}: only the cited landmark wreck has a map button`, (await page.$$eval('.sheet a.btn-map', (a) => a.length)) === 1);
+    check(`${tag}: every wreck of this car has an approximate map button (#60)`, (await page.$$eval('.sheet a.btn-map', (a) => a.length)) === 3);
 
     await page.click(`.sheet .step-tick[data-step="${CAR}--gellhorn-ave-garage"]`);
     await page.click(`.sheet .step-tick[data-step="${CAR}::fee-paid"]`);

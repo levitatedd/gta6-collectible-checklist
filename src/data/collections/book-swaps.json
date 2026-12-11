@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "book-swaps",
- "revision": 2,
+ "revision": 3,
  "updated": "2026-12-11",
  "category": "reading",
  "title": "Book Swaps",
@@ -120,7 +120,15 @@
       "finalboss-swaps"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -5236.7,
+      "y": -3447.4,
+      "precision": "area",
+      "landmark": "Captain's Pier, Longship Dr, Watson Bay",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L724"
+     }
     }
    ]
   },
@@ -161,7 +169,15 @@
       "finalboss-swaps"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -2004.1,
+      "y": -5189.8,
+      "precision": "area",
+      "landmark": "Hamilton Private Health Clinic, Dolphin Dr, Key Lento",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L875"
+     }
     }
    ]
   },
@@ -246,7 +262,15 @@
       "finalboss-swaps"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": 581.2,
+      "y": 1164.6,
+      "precision": "area",
+      "landmark": "?, Neptune Cir, Vespucci Island",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1213"
+     }
     }
    ]
   },
@@ -287,7 +311,15 @@
       "finalboss-swaps"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -25,
+      "y": 3602.3,
+      "precision": "area",
+      "landmark": "?, Mamey Cir, Waning Sands",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L4156"
+     }
     }
    ]
   },

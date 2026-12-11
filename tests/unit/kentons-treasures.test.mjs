@@ -30,9 +30,12 @@ test('every piece is named by both set guides; every discovery by all three list
   for (const it of ud.items) for (const s of ['gfinity', 'powerpyx-underwater', 'gamingnet']) assert.ok(it.sources.includes(s), `${it.id} lacks ${s}`);
 });
 
-test('no dive site has a map position: GTADB has none to cite', () => {
+test('dive site positions are approximate and say how they were derived (#60)', () => {
   for (const s of [...spawnsOf(kt), ...spawnsOf(ud)]) {
-    assert.equal(s.coords, null, s.id);
+    if (s.coords) {
+      assert.equal(s.coords.precision, 'area', s.id);
+      assert.ok(['atlasvi-derived', 'gtadb-landmarks'].includes(s.coords.source), s.id);
+    }
     assert.equal(s.verifiedInGame, false, s.id);
     assert.ok(s.tags.includes('underwater'), `${s.id} is tagged underwater`);
   }

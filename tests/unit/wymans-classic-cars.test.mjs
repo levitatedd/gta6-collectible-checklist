@@ -61,13 +61,13 @@ test('every car, wreck and claim is cited, and nothing claims in-game verificati
 
 test('markers sit only on cited GTADB landmarks; other wrecks have no position', () => {
   const mapped = c.items.flatMap((it) => it.spawns).filter((s) => s.coords);
-  assert.deepEqual(mapped.map((s) => s.coords.sourceRef).sort(), ['L1268', 'L3434', 'L3956', 'L406', 'L4811', 'L512', 'L776']);
+  assert.deepEqual(mapped.map((s) => s.coords.sourceRef).sort(), ['L1268', 'L3434', 'L3956', 'L406', 'L4811', 'L512', 'L5270', 'L776', 'L91', 'L967']);
   for (const s of mapped) {
     assert.equal(s.coords.source, 'gtadb-landmarks', s.id);
     assert.ok(['landmark', 'area'].includes(s.coords.precision), s.id);
     assert.ok(s.coords.landmark, s.id);
   }
-  assert.equal(c.items.flatMap((it) => it.spawns).filter((s) => !s.coords).length, 8);
+  assert.equal(c.items.flatMap((it) => it.spawns).filter((s) => !s.coords).length, 5);
 });
 test("Wyman's scrapyard is a place, not a collectible", () => {
   const p = places.places.find((x) => x.id === 'wymans-world-auto-salvage');

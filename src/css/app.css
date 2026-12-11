@@ -606,3 +606,11 @@ details > summary::-webkit-details-marker { color: var(--muted); }
 .unlock-details > summary::-webkit-details-marker { display: none; }
 .unlock-details > summary::after { content: "Show"; margin-left: auto; font-size: 13px; color: var(--sun); }
 .unlock-details[open] > summary::after { content: "Hide"; }
+
+/* Missables (#29) */
+.missables-intro { padding: 4px 16px 12px; margin-bottom: 6px; }
+.missables-intro .chip-row { margin-top: 8px; }
+.missables-entry { margin-top: 12px; }
+.later-details > summary { display: flex; align-items: center; min-height: 48px; cursor: pointer; font-weight: 700; color: var(--text-2); }
+.later-details > summary:focus-visible { outline: none; box-shadow: var(--focus); border-radius: 10px; }
+.item-hint.warn { color: var(--warn); }

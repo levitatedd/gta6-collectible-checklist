@@ -34,6 +34,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.waitForSelector('dialog.sheet[open]');
   check('sub-steps persist across reloads', (await page.getAttribute('.sheet .step-tick[data-step="tc-all-scans--reef"]', 'aria-pressed')) === 'true');
   await page.keyboard.press('Escape');
+  // Closing the sheet steps back to the list; wait for that before navigating on.
+  await page.waitForFunction((l) => location.hash === l, LIST);
 
   // Collection-level availability, items with no marker and no locations.
   await page.waitForSelector('.view-collection');

@@ -1,0 +1,27 @@
+/* atlasVI branding (#35). Loaded after app.css and overrides only the header
+   brand and the Home hero, so the shared design system stays untouched.
+   Artwork lives in img/brand/ (see docs/brand.md for provenance). */
+
+/* ---------- Header wordmark ---------- */
+.brand { gap: 0; }
+.brand-text { gap: 3px; align-items: flex-start; }
+.brand-wordmark { display: block; width: auto; height: 24px; max-width: 100%; }
+.brand-sub { font-size: 10.5px; letter-spacing: 0.05em; }
+
+/* ---------- Home hero logo ---------- */
+.hero::after { content: none; } /* the logo replaces the decorative sunset circle */
+.hero-logo {
+  display: block; width: 100%; max-width: 250px; height: auto; aspect-ratio: 3 / 2;
+  margin: -8px auto 4px;
+}
+.hero > .hero-logo { max-width: 250px; }
+
+@media (min-width: 760px) {
+  .brand-wordmark { height: 28px; }
+  .hero {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+    column-gap: 24px; align-items: center;
+  }
+  .hero > * { grid-column: 1; max-width: none; }
+  .hero > .hero-logo { grid-column: 2; grid-row: 1 / span 3; max-width: 380px; margin: -12px -8px -16px 0; }
+}

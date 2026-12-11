@@ -25,7 +25,7 @@ DirectoryIndex index.html
     Header always set Strict-Transport-Security "max-age=15552000"
 
     # Re-check app files on every load so a deploy reaches phones straight away.
-    <FilesMatch "\.(html|js|css|json|webmanifest|svg|png|ico)$">
+    <FilesMatch "\.(html|js|css|json|webmanifest|svg|png|webp|ico)$">
         Header set Cache-Control "no-cache"
     </FilesMatch>
 </IfModule>

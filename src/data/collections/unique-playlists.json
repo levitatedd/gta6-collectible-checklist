@@ -36,7 +36,7 @@
   "note": "No guide says either playlist can be missed. One wiki says they open from the Gone Fishing mission on; no other guide confirms that.",
   "sources": [
    "keengamer-playlists",
-   "gtawiki"
+   "gtawiki-playlists"
   ]
  },
  "conflicts": [
@@ -77,7 +77,7 @@
    "retrieved": "2026-12-10"
   },
   {
-   "id": "finalboss",
+   "id": "finalboss-playlists",
    "publisher": "finalboss.io",
    "title": "GTA 6 Unique Playlist Locations: Sniper of La Perle and The Vault",
    "url": "https://finalboss.io/gta-6-unique-playlist-locations",
@@ -91,7 +91,7 @@
    "retrieved": "2026-12-10"
   },
   {
-   "id": "gtawiki",
+   "id": "gtawiki-playlists",
    "publisher": "gta.wiki",
    "title": "Unique Playlists",
    "url": "https://gta.wiki/wiki/Unique_Playlists",
@@ -100,7 +100,7 @@
    "note": "Facts only; no text reused."
   },
   {
-   "id": "gtaboss",
+   "id": "gtaboss-playlists",
    "publisher": "GTABoss",
    "title": "GTA 6 Collectibles: Unique Playlists",
    "url": "https://www.gtaboss.gg/gta-6/collectibles/unique-playlists",
@@ -142,10 +142,10 @@
     "pcgamer",
     "powerpyx",
     "keengamer-playlists",
-    "finalboss",
+    "finalboss-playlists",
     "kotaku",
-    "gtawiki",
-    "gtaboss",
+    "gtawiki-playlists",
+    "gtaboss-playlists",
     "rankedboost"
    ],
    "notes": [
@@ -159,9 +159,9 @@
      "pcgamer",
      "powerpyx",
      "keengamer-playlists",
-     "finalboss",
-     "gtawiki",
-     "gtaboss"
+     "finalboss-playlists",
+     "gtawiki-playlists",
+     "gtaboss-playlists"
     ]
    },
    "availability": {
@@ -191,9 +191,9 @@
       "pcgamer",
       "powerpyx",
       "keengamer-playlists",
-      "finalboss",
-      "gtawiki",
-      "gtaboss",
+      "finalboss-playlists",
+      "gtawiki-playlists",
+      "gtaboss-playlists",
       "allthings",
       "kotaku",
       "rankedboost"
@@ -216,9 +216,9 @@
       "pcgamer",
       "powerpyx",
       "keengamer-playlists",
-      "finalboss",
-      "gtawiki",
-      "gtaboss",
+      "finalboss-playlists",
+      "gtawiki-playlists",
+      "gtaboss-playlists",
       "allthings",
       "kotaku",
       "rankedboost"
@@ -241,9 +241,9 @@
       "pcgamer",
       "powerpyx",
       "keengamer-playlists",
-      "finalboss",
-      "gtawiki",
-      "gtaboss",
+      "finalboss-playlists",
+      "gtawiki-playlists",
+      "gtaboss-playlists",
       "allthings",
       "kotaku",
       "rankedboost"
@@ -277,9 +277,9 @@
       "pcgamer",
       "powerpyx",
       "keengamer-playlists",
-      "finalboss",
-      "gtawiki",
-      "gtaboss",
+      "finalboss-playlists",
+      "gtawiki-playlists",
+      "gtaboss-playlists",
       "kotaku",
       "rankedboost"
      ],
@@ -306,10 +306,10 @@
     "pcgamer",
     "powerpyx",
     "keengamer-playlists",
-    "finalboss",
+    "finalboss-playlists",
     "kotaku",
-    "gtawiki",
-    "gtaboss",
+    "gtawiki-playlists",
+    "gtaboss-playlists",
     "rankedboost",
     "allthings"
    ],
@@ -323,9 +323,9 @@
      "pcgamer",
      "powerpyx",
      "keengamer-playlists",
-     "finalboss",
+     "finalboss-playlists",
      "allthings",
-     "gtaboss"
+     "gtaboss-playlists"
     ]
    },
    "conflicts": [
@@ -347,9 +347,9 @@
       "pcgamer",
       "powerpyx",
       "keengamer-playlists",
-      "finalboss",
-      "gtawiki",
-      "gtaboss",
+      "finalboss-playlists",
+      "gtawiki-playlists",
+      "gtaboss-playlists",
       "allthings",
       "kotaku",
       "rankedboost"

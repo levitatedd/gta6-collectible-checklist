@@ -39,3 +39,5 @@ The same entries exist on GTADB's `main` branch as of 10 Dec 2026.
 ## Sources (retrieved 10 Dec 2026)
 
 PC Gamer, PowerPyx, KeenGamer, finalboss.io, Kotaku, gta.wiki (CC BY-NC-SA 3.0: facts only, no text reused), GTABoss, RankedBoost and All Things How, with full links in the collection's `sources`. MIXED News was read but not cited, because it repeats PC Gamer's route and says it didn't test it. Hints are written in our own words, and no guide text or screenshots are reused.
+
+Source IDs are catalog-wide, so this collection uses its own IDs where another collection already cites a different page from the same publisher: `keengamer-playlists`, `finalboss-playlists`, `gtawiki-playlists` and `gtaboss-playlists`. `gtadb-landmarks` is shared with Randy's Wish List and is identical there.

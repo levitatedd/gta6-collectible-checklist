@@ -15,7 +15,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     const listed = await page.$$eval('[data-collection]', (els) => els.map((e) => e.dataset.collection));
     check(`${tag}: Home lists the reading collections`, ['magazines-books-comics', 'book-swaps', 'style-magazines'].every((id) => listed.includes(id)), listed.join());
     const goal = await page.textContent('[data-goal="reading-100"]');
-    check(`${tag}: the reading goal shows 30 needed of 34, marked reported`, goal.includes('0 of 30 needed') && goal.includes('34 count towards it') && goal.includes('Reported'), goal);
+    check(`${tag}: the reading goal shows 30 needed of 34, marked reported`, goal.includes('0 of 30 needed') && /34 (items )?count towards it/.test(goal) && goal.includes('Reported'), goal);
     await page.$eval('[data-goal="reading-100"]', (el) => el.scrollIntoView({ block: 'center' }));
     await shot(page, `magazines-books-comics-${tag}-home`);
 

@@ -148,7 +148,7 @@ jobs:
       - name: Record the other environment's live version
         if: steps.cfg.outputs.ready == 'true'
         run: |
-          curl -fsS --max-time 20 "${OTHER_URL}version.json?t=$(date +%s)" -o "$RUNNER_TEMP/other-before.json" \
+          .github/scripts/http-get.sh "${OTHER_URL}version.json?t=$(date +%s)" > "$RUNNER_TEMP/other-before.json" \
             && echo "Other environment before: $(cat "$RUNNER_TEMP/other-before.json")" \
             || { echo "The other environment has no version.json yet."; rm -f "$RUNNER_TEMP/other-before.json"; }
 
@@ -205,14 +205,14 @@ jobs:
         run: |
           ok=false
           for i in $(seq 1 10); do
-            live="$(curl -fsS --max-time 20 "${URL}version.json?t=$(date +%s)" || true)"
+            live="$(.github/scripts/http-get.sh "${URL}version.json?t=$(date +%s)" || true)"
             if [ "$(printf '%s' "$live" | jq -r '"\(.build) \(.env)"' 2>/dev/null)" = "$BUILD $APP_ENV" ]; then ok=true; break; fi
             sleep 6
           done
           $ok || { echo "::error::${URL}version.json does not report build $BUILD for $APP_ENV. Got: $live"; exit 1; }
           TILE="$(node -e "const m=require('./src/data/maps/leonida.json');console.log(m.tiles.path.replace(/\\{z\\}/g,'0').replace('{y}','1').replace('{x}','1'))")"
           for path in "" "js/main.js" "css/app.css" "data/catalog.json" "vendor/leaflet/leaflet-src.esm.js" "$TILE"; do
-            code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 "${URL}${path}")"
+            code="$(.github/scripts/http-get.sh --status "${URL}${path}")"
             [ "$code" = 200 ] || { echo "::error::${URL}${path} answered HTTP $code."; exit 1; }
           done
           echo "${URL} serves version $APP_VERSION, build $BUILD over HTTPS."
@@ -221,7 +221,7 @@ jobs:
         if: steps.cfg.outputs.ready == 'true'
         run: |
           if [ ! -f "$RUNNER_TEMP/other-before.json" ]; then echo "Nothing to compare yet."; exit 0; fi
-          after="$(curl -fsS --max-time 20 "${OTHER_URL}version.json?t=$(date +%s)")" || { echo "::error::${OTHER_URL}version.json stopped answering after this deploy."; exit 1; }
+          after="$(.github/scripts/http-get.sh "${OTHER_URL}version.json?t=$(date +%s)")" || { echo "::error::${OTHER_URL}version.json stopped answering after this deploy."; exit 1; }
           before="$(cat "$RUNNER_TEMP/other-before.json")"
           [ "$before" = "$after" ] || { echo "::error::${OTHER_URL} changed during this deploy: $before -> $after"; exit 1; }
           echo "${OTHER_URL} unchanged: $after"

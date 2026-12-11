@@ -29,5 +29,5 @@ To update the tiles, change the commit and tile `id` in `leonida.json` (a new fo
 
 ## Known limits
 
-- 20 of 82 reported Randy spots have a position: those at a named GTADB landmark. Others (driveways, car parks, mansions) need in-game checks or reliable coordinates before they get markers.
+- 85 of 316 catalog locations have a position (27%), all from GTADB landmarks: `landmark` when the item is at the named place, `area` when guides give directions from it. Kenton's dive sites and underwater discoveries have none yet because the only maps with them (GTABase and others) publish no reuse licence. See [map-coverage.md](map-coverage.md) for the per-collection audit and `node tools/map-coverage.mjs` for current numbers.
 - Tile coverage and accuracy are GTADB's. Report problems upstream.

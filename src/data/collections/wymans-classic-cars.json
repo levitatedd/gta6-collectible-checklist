@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "id": "wymans-classic-cars",
- "revision": 1,
- "updated": "2026-12-10",
+ "revision": 2,
+ "updated": "2026-12-11",
  "category": "vehicles",
  "title": "Wyman's Classic Cars",
  "shortTitle": "Wyman's cars",
@@ -140,10 +140,10 @@
    "publisher": "GTADB",
    "title": "GTA VI Landmarks Data (CC BY 4.0)",
    "url": "https://map.gtadb.org",
-   "retrieved": "2026-12-10",
+   "retrieved": "2026-12-11",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the wreck."
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the landmark, not the wreck. Positions added for #60 come from commit 0c55afbca06c; \"area\" positions mark a nearby landmark the guides use for directions."
   }
  ],
  "items": [
@@ -550,7 +550,15 @@
       "vgc-wyman"
      ],
      "verifiedInGame": false,
-     "coords": null
+     "coords": {
+      "system": "leonida-m",
+      "x": -1405.9,
+      "y": -682.8,
+      "precision": "area",
+      "landmark": "7th Avenue Garage, 7th Ave, Salton",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1268"
+     }
     },
     {
      "id": "wcc-reynolds-kit-car--casanova-island-gate",

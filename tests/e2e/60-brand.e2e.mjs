@@ -84,7 +84,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
       check(`${base}: ${url} loads as ${type}${size && !type.includes('svg') ? ` at ${size}` : ''}`, r.status === 200 && r.type.startsWith(type) && (type.includes('svg') || r.size === size), JSON.stringify(r));
     }
     const manifest = await p.evaluate(async () => (await fetch('manifest.webmanifest')).json());
-    check(`${base}: manifest names the app atlasVI and stays in its own folder`, manifest.short_name === 'atlasVI' && manifest.start_url === './' && manifest.scope === './');
+    // Staging installs as its own app (#9): "atlasVI Stg" with its own id.
+    check(`${base}: manifest names the app atlasVI and stays in its own folder`, manifest.short_name === (base === '/' ? 'atlasVI' : 'atlasVI Stg') && manifest.id === './' && manifest.start_url === './' && manifest.scope === './');
     check(`${base}: header shows the brand without errors`, (await p.$('.brand-wordmark')) !== null && p.errors.length === 0, p.errors.join(' | '));
     await p.context().close();
   }

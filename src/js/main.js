@@ -12,6 +12,8 @@ import { createCollectionView } from './views/collection.js';
 import { createSettingsView } from './views/settings.js';
 import { createMissablesView } from './views/missables.js';
 import { createMapView, mapHref } from './views/map.js';
+import { initPwa } from './pwa.js';
+import { offlineBadge, updateBanner } from './ui/pwa-ui.js';
 
 const TABS = [
   { name: 'home', label: 'Home', icon: 'home' },
@@ -33,8 +35,11 @@ function shell() {
         h('span', { class: 'brand-text' },
           h('img', { class: 'brand-wordmark', src: 'img/brand/logo-wordmark.svg', alt: 'atlasVI', width: '357', height: '90' }),
           h('span', { class: 'brand-sub', text: 'GTA VI companion · unofficial' }))),
-      BUILD_INFO.env !== 'production' && h('span', { class: 'env-badge', text: BUILD_INFO.env })),
+      h('span', { class: 'app-bar-status' },
+        offlineBadge(),
+        BUILD_INFO.env !== 'production' && h('span', { class: 'env-badge', text: BUILD_INFO.env }))),
     view,
+    updateBanner(),
     h('nav', { class: 'tabbar', 'aria-label': 'Main' }, tabs),
     h('div', { class: 'toasts', 'aria-live': 'polite' }));
   mountToasts(root.querySelector('.toasts'));
@@ -60,6 +65,7 @@ function viewFor(route, ctx) {
 const viewKey = (route) => (route.name === 'checklist' && route.params[0] ? `collection:${route.params[0]}` : route.name === 'missables' || TABS.some((t) => t.name === route.name) ? route.name : 'home');
 
 async function start() {
+  initPwa();
   const { view, tabs } = shell();
   set(view, h('p', { class: 'loading muted', text: 'Loading collections…' }));
   let catalog;

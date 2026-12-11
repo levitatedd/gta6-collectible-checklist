@@ -63,3 +63,7 @@ npm run build                          # dev build into dist/
 npm run serve                          # http://127.0.0.1:8790/
 node scripts/build.mjs --env staging --version 0.1.0-staging --build 0123456789ab --out dist/staging
 ```
+
+## Service worker (#9)
+
+Each environment ships its own `sw.js` (production at `/sw.js`, staging at `/staging/sw.js`); the production worker never handles `/staging/`. A deploy changes the worker's content hash, so open apps show **Update ready** and switch when the player reloads. `sw.js` must be served `no-cache` (the `.htaccess` rule for `.js` does this). To switch offline support off in an emergency, delete that environment's `sw.js` over SFTP; see `docs/pwa.md`.

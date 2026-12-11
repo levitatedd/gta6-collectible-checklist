@@ -9,6 +9,11 @@ export default [
     languageOptions: { ecmaVersion: 2023, sourceType: 'module', globals: { ...globals.browser } },
   },
   {
+    // The service worker is a classic script (#9).
+    files: ['src/sw.js'],
+    languageOptions: { sourceType: 'script', globals: { ...globals.serviceworker } },
+  },
+  {
     files: ['scripts/**/*.mjs', 'tools/**/*.mjs', 'tests/**/*.mjs', '.github/scripts/**/*.mjs', 'eslint.config.js'],
     languageOptions: { ecmaVersion: 2023, sourceType: 'module', globals: { ...globals.node } },
   },

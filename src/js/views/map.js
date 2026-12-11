@@ -12,6 +12,7 @@ import { BUILD_INFO } from '../build-info.js';
 import { toggleWithUndo } from '../actions.js';
 import { itemIcon, precisionNote, locationNoun, isExactPosition } from '../catalog/types.js';
 import { canGoBack } from '../router.js';
+import { pwaState, onPwaChange } from '../pwa.js';
 import { DEFAULT_MAP_PREFS, serviceVisible, servesContext, selectAll, toggleCollection } from '../map-filters.js';
 
 let leafletPromise;
@@ -292,6 +293,7 @@ export function createMapView({ catalog, progress }) {
         attribution: '<a href="https://map.gtadb.org" target="_blank" rel="noopener noreferrer">GTADB</a> tiles &amp; landmarks, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · map art © Rockstar Games',
       }).addTo(map);
       canvas.classList.add('has-tiles');
+      showOffline(pwaState());
     } else {
       canvas.classList.add('no-tiles');
       set(notice, h('p', { text: 'The base map is not included in this build. Markers are shown on a plain background.' }));
@@ -337,7 +339,13 @@ export function createMapView({ catalog, progress }) {
     centreAboveCard(s, false);
   }
 
-  const unsub = [progress.subscribe(refresh), prefs.subscribe(() => { if (map) refresh(); })];
+  // Offline (#9): map pieces are saved only for areas viewed before.
+  function showOffline(s) {
+    if (!canvas.classList.contains('has-tiles')) return;
+    notice.classList.toggle('is-bottom', !s.online);
+    set(notice, !s.online && h('p', { dataset: { testid: 'map-offline' } }, h('strong', { text: 'Offline. ' }), 'Areas you viewed before still show; others stay blank until you reconnect. Markers and lists work as usual.'));
+  }
+  const unsub = [progress.subscribe(refresh), prefs.subscribe(() => { if (map) refresh(); }), onPwaChange(showOffline)];
   const el = h('div', { class: 'view view-map' },
     h('div', { class: 'map-top' }, filters, status),
     h('div', { class: 'map-wrap' }, canvas, notice, listBtn, listPanel, card));

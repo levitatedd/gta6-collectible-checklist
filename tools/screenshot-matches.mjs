@@ -8,8 +8,9 @@
 //
 // Every position here is `area` precision with source `atlasvi-derived`, never
 // `exact`, and stays verifiedInGame: false. Uncertainty is about ±50 m for
-// screenshots where the icon sits under the cursor (dive sites) and up to
-// ±200 m where the guide's cursor is beside the icon; the label says which.
+// dive sites, about ±150 m for land spots matched on the overview shot only,
+// and about ±25 m where the guide's close-up shot was matched too
+// (map-register.py --near); the label says which.
 //
 //   node tools/screenshot-matches.mjs        apply to the catalog files
 //
@@ -21,7 +22,8 @@ import { DERIVED_SOURCE } from './gtadb-landmark-matches.mjs';
 
 const KT = (site, names) => names.map((n) => `kt-${site}-${n}--dive-site`);
 const DIVE = 'Matched from an in-game map screenshot (about ±50 m)';
-const LAND = 'Matched from an in-game map screenshot (about ±100 m)';
+const LAND = 'Matched from an in-game map screenshot (about ±150 m)';
+const CLOSE = 'Matched from in-game map screenshots, overview and close-up (about ±25 m)';
 
 // Guides a collection did not cite before; added to it when first used.
 export const GUIDE_SOURCES = {
@@ -82,57 +84,57 @@ export const SCREENSHOT = [
   // Land collectibles: the guide's cursor sits beside rather than on the icon,
   // so these are about ±100 m. Checked against GTADB landmark names nearby.
   // Randy's Wish List (PowerPyx, "Randy's Wish List walkthrough")
-  [['rwl-pegassi-vitello--flamingo-pkwy-villa'], 584, 3836, LAND, 'powerpyx-randy', 'randys-wishlist-42'],
+  [['rwl-pegassi-vitello--flamingo-pkwy-villa'], 637, 3782, CLOSE, 'powerpyx-randy', 'randys-wishlist-42 + 43'],
   [['rwl-pegassi-96-infernus--crosstown-police-garage'], -832, 848, LAND, 'powerpyx-randy', 'randys-wishlist-36'],
   [['rwl-pegassi-toros--southside-showroom'], -1636, -1804, LAND, 'powerpyx-randy', 'randys-wishlist-6'],
-  [['rwl-pegassi-tempesta--vespucci-island-driveway'], 464, 1322, LAND, 'powerpyx-randy', 'randys-wishlist-47'],
+  [['rwl-pegassi-tempesta--vespucci-island-driveway'], 480, 1328, CLOSE, 'powerpyx-randy', 'randys-wishlist-47 + 48'],
   [['rwl-ocelot-jugular--north-belville-garage'], -1408, 3038, LAND, 'powerpyx-randy', 'randys-wishlist-33'],
-  [['rwl-bravado-gauntlet-hellfire--capri-hotel-parking'], -7034, 122, LAND, 'powerpyx-randy', 'randys-wishlist-24'],
-  [['rwl-piccia-furia--vespucci-island-driveway'], 470, 1286, LAND, 'powerpyx-randy', 'randys-wishlist-27'],
-  [['rwl-gallivanter-baller-st-d--casanova-island'], 716, 1340, LAND, 'powerpyx-randy', 'randys-wishlist-30'],
+  [['rwl-bravado-gauntlet-hellfire--capri-hotel-parking'], -7146, 52, CLOSE, 'powerpyx-randy', 'randys-wishlist-24 + 25'],
+  [['rwl-piccia-furia--vespucci-island-driveway'], 483, 1284, CLOSE, 'powerpyx-randy', 'randys-wishlist-27 + 28'],
+  [['rwl-gallivanter-baller-st-d--casanova-island'], 732, 1351, CLOSE, 'powerpyx-randy', 'randys-wishlist-30 + 31'],
   // Wyman's Classic Cars (PowerPyx, "Find Cars for Wyman walkthrough")
-  [['wcc-vapid-riata--key-lento-stilt-house'], -2788, -6142, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-17'],
-  [['wcc-declasse-mamba-gt--prison-farmhouse'], -4978, 2390, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-26'],
-  [['wcc-declasse-mamba-gt--moreau-broken-bridge'], -3454, 8370, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-35'],
-  [['wcc-reynolds-kit-car--capri-garage'], -7424, 632, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-47'],
-  [['wcc-reynolds-kit-car--casanova-island-gate'], 818, 1394, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-53'],
+  [['wcc-vapid-riata--key-lento-stilt-house'], -2804, -6194, CLOSE, 'powerpyx-wyman', 'find-cars-for-wyman-17 + 18'],
+  [['wcc-declasse-mamba-gt--prison-farmhouse'], -4983, 2400, CLOSE, 'powerpyx-wyman', 'find-cars-for-wyman-26 + 27'],
+  [['wcc-declasse-mamba-gt--moreau-broken-bridge'], -3419, 8353, CLOSE, 'powerpyx-wyman', 'find-cars-for-wyman-35 + 36'],
+  [['wcc-reynolds-kit-car--capri-garage'], -7433, 605, CLOSE, 'powerpyx-wyman', 'find-cars-for-wyman-47 + 48'],
+  [['wcc-reynolds-kit-car--casanova-island-gate'], 829, 1388, CLOSE, 'powerpyx-wyman', 'find-cars-for-wyman-53 + 54'],
   // Luxury Watches (PowerPyx, "All Luxury Watches")
-  [['lw-novak-laurent-argonaut-steel-gray--yellow-house-clovis-way'], -7070, 446, LAND, 'powerpyx', 'luxury-watches-22'],
-  [['lw-bg-ark-royal-ashore-white-gold-emerald--waterfront-villa-coconut-cove-ct'], -7352, 278, LAND, 'powerpyx', 'luxury-watches-26'],
-  [['lw-crowex-ambassador-platinum-diamond--mansion-coconut-cove-ct'], -7424, 440, LAND, 'powerpyx', 'luxury-watches-30'],
-  [['lw-bg-ark-royal-ashore-steel-blue--capsized-yacht'], -8342, -328, LAND, 'powerpyx', 'luxury-watches-34'],
+  [['lw-novak-laurent-argonaut-steel-gray--yellow-house-clovis-way'], -7077, 452, CLOSE, 'powerpyx', 'luxury-watches-22 + 21'],
+  [['lw-bg-ark-royal-ashore-white-gold-emerald--waterfront-villa-coconut-cove-ct'], -7361, 283, CLOSE, 'powerpyx', 'luxury-watches-26 + 25'],
+  [['lw-crowex-ambassador-platinum-diamond--mansion-coconut-cove-ct'], -7431, 444, CLOSE, 'powerpyx', 'luxury-watches-30 + 29'],
+  [['lw-bg-ark-royal-ashore-steel-blue--capsized-yacht'], -8355, -328, CLOSE, 'powerpyx', 'luxury-watches-34 + 31'],
   [['lw-novak-laurent-argonaut-platinum-diamond--kamar-devon-community-center'], -1702, -1978, LAND, 'powerpyx', 'luxury-watches-41'],
-  [['lw-novak-laurent-argonaut-platinum-sapphire--mansion-ocean-sound-rd'], -538, -2740, LAND, 'powerpyx', 'luxury-watches-53'],
+  [['lw-novak-laurent-argonaut-platinum-sapphire--mansion-ocean-sound-rd'], -451, -2786, CLOSE, 'powerpyx', 'luxury-watches-53 + 52'],
   [['lw-crowex-ambassador-rose-gold-turquoise--terminal-e-storage-room'], 218, -328, LAND, 'powerpyx', 'luxury-watches-57'],
   [['lw-novak-laurent-argonaut-rose-gold-blue--augie-s-accounting-solutions'], -1066, 758, LAND, 'powerpyx', 'luxury-watches-78'],
-  [['lw-bg-ark-royal-quantum-titanium-blue--mansion-garage-delamore-dr'], 866, 2390, LAND, 'powerpyx', 'luxury-watches-99'],
-  [['lw-crowex-octane-orca--kingpin-bowling-back-room'], -6374, 3200, LAND, 'powerpyx', 'luxury-watches-118'],
-  [['lw-crowex-ambassador-sprunk--lakeside-cabin'], -1930, 6996, LAND, 'powerpyx', 'luxury-watches-122'],
+  [['lw-bg-ark-royal-quantum-titanium-blue--mansion-garage-delamore-dr'], 883, 2395, CLOSE, 'powerpyx', 'luxury-watches-99 + 98'],
+  [['lw-crowex-octane-orca--kingpin-bowling-back-room'], -6375, 3201, CLOSE, 'powerpyx', 'luxury-watches-118 + 117'],
+  [['lw-crowex-ambassador-sprunk--lakeside-cabin'], -1918, 6994, CLOSE, 'powerpyx', 'luxury-watches-122 + 121'],
   // Magazines, Books & Comics (PowerPyx, "All Magazines, Books & Comics")
-  [['mbc-bombazo--247-hamlet', 'mbc-special-friends-force--247-hamlet', 'mbc-body-copy--247-hamlet'], -2242, -3196, LAND, 'powerpyx-reading', 'location-94'],
+  [['mbc-bombazo--247-hamlet', 'mbc-special-friends-force--247-hamlet', 'mbc-body-copy--247-hamlet'], -2232, -3187, CLOSE, 'powerpyx-reading', 'location-94 + 95'],
   [['mbc-drive-shaft--xero-food-mart-southside', 'mbc-peche--xero-food-mart-southside'], -1798, -2122, LAND, 'powerpyx-reading', 'location-107'],
-  [['mbc-high-rollerz--tequesta-retreat-gazebo'], -298, -814, LAND, 'powerpyx-reading', 'location-113'],
+  [['mbc-high-rollerz--tequesta-retreat-gazebo'], -282, -810, CLOSE, 'powerpyx-reading', 'location-113 + 114'],
   [['mbc-passion-b-c--little-cuba-motel'], -1138, 236, LAND, 'powerpyx-reading', 'location-117'],
   [['mbc-ratface--ron-stop-n-snack-little-cuba'], -1072, 206, LAND, 'powerpyx-reading', 'location-122'],
   [['mbc-ashes-of-glory--la-perle-house'], -880, 1568, LAND, 'powerpyx-reading', 'location-126'],
   [['mbc-children-of-wizard-wang--dr-froogal'], -442, 1844, LAND, 'powerpyx-reading', 'location-173'],
   [['mbc-lethal-by-design--ocean-beach-apartment'], 1490, 1178, LAND, 'powerpyx-reading', 'location-178'],
-  [['mbc-two-pricks-in-the-bush--capri-house'], -7412, 542, LAND, 'powerpyx-reading', 'location-145'],
-  [['mbc-endowed--leaf-links-house'], 518, 2870, LAND, 'powerpyx-reading', 'location-136'],
-  [['mbc-manly-gaze--scrumpys-orchard'], -5830, 5258, LAND, 'powerpyx-reading', 'location-156'],
-  [['mbc-trigger-happy--millport-logging-camp'], -1438, 6810, LAND, 'powerpyx-reading', 'location-169'],
+  [['mbc-two-pricks-in-the-bush--capri-house'], -7424, 547, CLOSE, 'powerpyx-reading', 'location-145 + 146'],
+  [['mbc-endowed--leaf-links-house'], 535, 2876, CLOSE, 'powerpyx-reading', 'location-136 + 137'],
+  [['mbc-manly-gaze--scrumpys-orchard'], -5831, 5259, CLOSE, 'powerpyx-reading', 'location-156 + 157'],
+  [['mbc-trigger-happy--millport-logging-camp'], -1426, 6805, CLOSE, 'powerpyx-reading', 'location-169 + 170'],
   // Book Swaps (PowerPyx, "All Book Swap Locations")
   [['bs-thighlander-a-tale-of-true-scotsmen--southside'], -1972, -2020, LAND, 'powerpyx-swaps', 'book-swaps-guide-3-1'],
-  [['bs-humanity-vs-space--ambrosia'], -2685, 4405, LAND, 'powerpyx-swaps', 'book-swaps-guide-6-1'],
+  [['bs-humanity-vs-space--ambrosia'], -2683, 4401, CLOSE, 'powerpyx-swaps', 'book-swaps-guide-6-1 + 2'],
   // Style Magazines (PowerPyx, Jason's and Lucia's magazine styles)
-  [['sty-platinum-undercut-mullet--stilt-beach-house-off-ignatius-road'], -6968, 3740, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-45'],
+  [['sty-platinum-undercut-mullet--stilt-beach-house-off-ignatius-road'], -6973, 3746, CLOSE, 'powerpyx-styles-jason', 'jasons-magazine-styles-45 + 44'],
   [['sty-van-dyke--decor-plaza'], -256, 2180, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-38'],
   [['sty-green-red-shards-buzz-cut--alley-beside-mrs-bs'], -1840, -2452, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-17'],
-  [['sty-light-blonde-wavy-spikes--waterfront-mansion-ocean-sound-road'], -358, -2590, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-26'],
-  [['sty-lumberjack--trailer-on-nw-22nd-place'], -2626, 656, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-31'],
-  [['sty-rose-buzz-cut--small-house-on-nw-26th-street'], -2656, 458, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-35'],
-  [['sty-pop-star--building-east-of-the-car-park'], -5242, -7270, LAND, 'powerpyx-styles-lucia', 'lucias-magazine-styles-04'],
-  [['sty-high-bun-mymy-clip--waterfront-mansion-coconut-cove-court'], -7352, 290, LAND, 'powerpyx-styles-lucia', 'lucias-magazine-styles-11'],
+  [['sty-light-blonde-wavy-spikes--waterfront-mansion-ocean-sound-road'], -346, -2583, CLOSE, 'powerpyx-styles-jason', 'jasons-magazine-styles-26 + 27'],
+  [['sty-lumberjack--trailer-on-nw-22nd-place'], -2621, 658, CLOSE, 'powerpyx-styles-jason', 'jasons-magazine-styles-31 + 30'],
+  [['sty-rose-buzz-cut--small-house-on-nw-26th-street'], -2652, 464, CLOSE, 'powerpyx-styles-jason', 'jasons-magazine-styles-35 + 34'],
+  [['sty-pop-star--building-east-of-the-car-park'], -5236, -7272, CLOSE, 'powerpyx-styles-lucia', 'lucias-magazine-styles-04 + 01'],
+  [['sty-high-bun-mymy-clip--waterfront-mansion-coconut-cove-court'], -7362, 293, CLOSE, 'powerpyx-styles-lucia', 'lucias-magazine-styles-11 + 10'],
   [['sty-rose-high-twin-buns--apartment-5-mirimar-dr'], -982, 1502, LAND, 'powerpyx-styles-lucia', 'lucias-magazine-styles-27'],
   [['sty-tiger-eyes--lot6-building'], -472, 1808, LAND, 'powerpyx-styles-lucia', 'lucias-magazine-styles-35'],
 ];

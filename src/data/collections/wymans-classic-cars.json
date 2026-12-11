@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "wymans-classic-cars",
- "revision": 4,
+ "revision": 5,
  "updated": "2026-12-11",
  "category": "vehicles",
  "title": "Wyman's Classic Cars",
@@ -340,10 +340,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -2788,
-      "y": -6142,
+      "x": -2804,
+      "y": -6194,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-wyman"
      },
@@ -468,10 +468,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -4978,
-      "y": 2390,
+      "x": -4983,
+      "y": 2400,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-wyman"
      }
@@ -552,10 +552,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -3454,
-      "y": 8370,
+      "x": -3419,
+      "y": 8353,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-wyman"
      }
@@ -645,10 +645,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": 818,
-      "y": 1394,
+      "x": 829,
+      "y": 1388,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-wyman"
      }
@@ -743,10 +743,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -7424,
-      "y": 632,
+      "x": -7433,
+      "y": 605,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-wyman"
      }

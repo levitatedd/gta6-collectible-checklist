@@ -23,6 +23,8 @@ Mike supplied the four finalised files on #35 (2026-12-10). They are the project
 - `icon-192.png`: manifest icon.
 - `apple-touch-icon.png` (180×180): flattened onto the icon's own background (#170F25), because iOS fills transparent corners with black.
 - `favicon-32.png`: PNG fallback for browsers without SVG favicons.
+- `icon-maskable-512.png`: the touch-icon flattening at 512px, manifest `maskable` icon (the pin stays inside the 40% safe zone).
+- `staging/icon-192.png`, `staging/icon-512.png`, `staging/icon-maskable-512.png`, `staging/apple-touch-icon.png`: the same icons with an amber STAGING band, used only by staging and dev builds (#9).
 
 ## Where the brand appears
 
@@ -31,4 +33,4 @@ Mike supplied the four finalised files on #35 (2026-12-10). They are the project
 - `src/index.html`: page title, description, Open Graph names, favicons, touch icon and `manifest.webmanifest`.
 - Page titles read "<view> · atlasVI".
 
-All URLs are relative, so the same files work at `/` and `/staging/`. The manifest has no service worker; installable/offline work stays with #9. Production and staging share one origin, so a future #9 should give the staging manifest its own name and `id`.
+All URLs are relative, so the same files work at `/` and `/staging/`. Installable/offline support (#9) is documented in `docs/pwa.md`: the build gives staging its own manifest name, `id` and STAGING-band icons (`src/img/brand/staging/`), and `icon-maskable-512.png` is the flattened icon for Android's adaptive masks.

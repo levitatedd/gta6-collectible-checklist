@@ -62,7 +62,7 @@ An unofficial mobile-first companion app for finding and tracking GTA VI collect
 - Start with a simple static app; choose dependencies deliberately and document tradeoffs. No backend, accounts, analytics or paid services without approval.
 - Store progress locally with a schema version; handle storage errors and malformed/older records. Preserve progress across reloads, deployments and catalog updates.
 - Plan export/import with validation and explicit confirmation before overwriting data; never expose personal data unnecessarily.
-- If adding a service worker, version caches and verify upgrades do not erase progress. Offline support must be tested before claiming it works.
+- Service worker (#9): see `docs/pwa.md`. One content-hashed cache per build, namespaced `atlasvi-<env>-`; updates wait for the user's Reload; the production worker ignores /staging/. `tests/e2e/70-pwa.e2e.mjs` covers offline, updates and isolation; keep it passing and never claim untested device behaviour.
 - Never commit secrets, tokens or real personal information. Keep third-party assets and dependencies licensed and documented.
 
 ## Version and What's new

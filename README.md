@@ -29,6 +29,7 @@ atlasVI is designed to sit beside your game, not get in the way of it. Find coll
 - Chapter-aware missables and spoiler controls.
 - Local progress with undo, reset and backup/restore.
 - Responsive interface designed for a phone while playing, with desktop support.
+- Installable app that keeps working offline after the first visit, with update notices ([details](docs/pwa.md)).
 
 ### Screenshots
 

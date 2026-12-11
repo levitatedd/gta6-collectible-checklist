@@ -9,6 +9,7 @@ import { progressKeys } from '../catalog/types.js';
 import { renderBackup } from './backup.js';
 import { chapterSelect } from '../ui/chapter.js';
 import { coverage } from '../home-stats.js';
+import { installSection } from '../ui/pwa-ui.js';
 
 const ENV_LABEL = { production: 'Production', staging: 'Staging', dev: 'Development' };
 
@@ -147,8 +148,10 @@ function storySection(catalog) {
 }
 
 export function renderSettings({ catalog, progress } = {}) {
-  return h('div', { class: 'view' },
+  const install = installSection();
+  const el = h('div', { class: 'view' },
     pageHeader({ title: 'Settings', kicker: 'App' }),
+    section('Install and offline', install),
     section('Preferences', h('div', { class: 'card' },
       catalog?.collections.some((c) => c.availability?.editions?.length) && switchRow({ id: 'hide-editions', title: 'Hide edition-exclusive collections', desc: 'For players without the edition they need. Progress is kept.', checked: prefs.get().hideEditionExclusive, onChange: (v) => prefs.update({ hideEditionExclusive: v }) }),
       switchRow({ id: 'show-spoilers', title: 'Show spoilers', desc: 'Reveal late-game entries everywhere. Off by default.', checked: prefs.get().showSpoilers, onChange: (v) => prefs.update({ showSpoilers: v, revealed: v ? prefs.get().revealed : [] }) }))),
@@ -168,12 +171,14 @@ export function renderSettings({ catalog, progress } = {}) {
         h('dt', { text: 'Version' }), h('dd', { 'data-testid': 'app-version', text: BUILD_INFO.version }),
         h('dt', { text: 'Build' }), h('dd', { text: BUILD_INFO.build }),
         h('dt', { text: 'Environment' }), h('dd', {}, badge(ENV_LABEL[BUILD_INFO.env] || BUILD_INFO.env, BUILD_INFO.env === 'production' ? 'neutral' : 'warn')))));
+  el.destroy = install.destroy;
+  return el;
 }
 
 export function createSettingsView(ctx) {
   const el = renderSettings(ctx);
   return {
-    el, key: 'settings', title: 'Settings',
+    el, key: 'settings', title: 'Settings', destroy: el.destroy,
     update(route) {
       // #/settings?section=sources opens the sources list (linked from detail
       // sheets); ?section=coverage jumps to Data coverage (linked from Home).

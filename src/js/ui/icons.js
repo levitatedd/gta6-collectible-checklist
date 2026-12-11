@@ -35,6 +35,10 @@ const PATHS = {
   // Wrench: non-collectible service locations on the map.
   service: ['M14.7 6.3a4 4 0 0 0-5.4 5.1L4 16.7 7.3 20l5.3-5.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z'],
   flag: ['M5.5 21V4', 'M5.5 4.5h12l-2.5 4 2.5 4h-12'],
+  // Cloud with a slash: offline (#9).
+  offline: ['M7 18.5h9.5a4 4 0 0 0 1.2-7.8A6 6 0 0 0 7.2 8.6 5 5 0 0 0 7 18.5Z', 'M3.5 3.5l17 17'],
+  download: ['M12 4v11', 'm7.5 10.5 4.5 4.5 4.5-4.5', 'M5 19.5h14'],
+  refresh: ['M19.5 12a7.5 7.5 0 1 1-2.2-5.3', 'M19.5 4.5v4h-4'],
 };
 
 export function icon(name, { size = 24, label } = {}) {

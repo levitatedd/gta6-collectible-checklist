@@ -48,6 +48,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     check(`${tag}: no horizontal overflow in the sheet`, await noHorizontalOverflow(page));
     await shot(page, `magazines-books-comics-${tag}-sheet`);
     await page.keyboard.press('Escape');
+    // Closing a sheet steps back to the list; let that land before navigating on.
+    await page.waitForFunction(() => location.hash.split('/').length <= 3);
 
     // Book swaps: no markers, swap acquisition.
     await go(page, '#/checklist/book-swaps/bs-killer-prom');
@@ -56,6 +58,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     check(`${tag}: book swaps have no map marker yet`, (await page.textContent('dialog.sheet[open]')).includes('No map position yet'));
     await shot(page, `magazines-books-comics-${tag}-book-swap`);
     await page.keyboard.press('Escape');
+    // Closing a sheet steps back to the list; let that land before navigating on.
+    await page.waitForFunction(() => location.hash.split('/').length <= 3);
 
     // Style magazines: scanned, per character.
     await go(page, '#/checklist/style-magazines');

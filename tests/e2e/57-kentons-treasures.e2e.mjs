@@ -33,6 +33,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   check('the sheet has no horizontal overflow', await noHorizontalOverflow(page));
   await shot(page, 'kentons-treasures-phone-402-sheet');
   await page.keyboard.press('Escape');
+  // Closing a sheet steps back in history; let that land before navigating on.
+  await page.waitForFunction((l) => location.hash === l, KT);
 
   await page.goto(page.url().replace(/#.*/, UD));
   await page.waitForSelector('.view-collection .item');
@@ -43,6 +45,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.waitForSelector('dialog.sheet[open]');
   check('a county conflict is shown on the site', (await page.textContent('.sheet')).includes('Kelly County'));
   await page.keyboard.press('Escape');
+  await page.waitForFunction((l) => location.hash === l, UD);
 
   await page.goto(page.url().replace(/#.*/, '#/map'));
   await page.waitForSelector('.leaflet-marker-icon[data-place="kentons-shop"]');

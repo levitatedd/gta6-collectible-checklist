@@ -32,6 +32,10 @@
   {
    "id": "style-magazines",
    "file": "collections/style-magazines.json"
+  },
+  {
+   "id": "unique-playlists",
+   "file": "collections/unique-playlists.json"
   }
  ],
  "places": "places.json",

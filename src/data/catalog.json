@@ -1,6 +1,7 @@
 {
  "schema": 1,
  "collections": [
-  { "id": "randys-wish-list", "file": "collections/randys-wish-list.json" }
+  { "id": "randys-wish-list", "file": "collections/randys-wish-list.json" },
+  { "id": "luxury-watches", "file": "collections/luxury-watches.json" }
  ]
 }

@@ -1,0 +1,1823 @@
+{
+ "schema": 1,
+ "id": "luxury-watches",
+ "revision": 1,
+ "updated": "2026-12-10",
+ "category": "accessories",
+ "title": "Luxury Watches",
+ "shortTitle": "Watches",
+ "description": "Designer watches hidden in homes, safes and gang hideouts. Each one counts once and is worn by Jason or Lucia.",
+ "kicker": "Style collection",
+ "icon": "watch",
+ "mapAction": "Show watch",
+ "itemNoun": {
+  "one": "watch",
+  "many": "watches"
+ },
+ "locationNoun": {
+  "one": "spot",
+  "many": "spots"
+ },
+ "completion": {
+  "label": "Found",
+  "action": "Mark found",
+  "undoAction": "Mark not found"
+ },
+ "total": {
+  "count": 34,
+  "status": "reported",
+  "note": "Most guides list 34 luxury watches, and the in-game counter is reported to read x/34. Not yet confirmed in-game for this app."
+ },
+ "unlock": "Watches count towards Progress › Collections › Exploration › Discovered Styles. Found watches appear in the wardrobe under Accessories. Reportedly, 10 watches unlock the Move Time Forward cheat and 20 unlock Pause Time of Day (after an ending).",
+ "conflicts": [
+  "Counts differ: most guides list 34; NiaDB shows 40 watch cards (some look like colour variants) and Dexerto says 33.",
+  "Each watch is reported as belonging to Jason or Lucia and must be picked up by that character. Two watches have disputed owners.",
+  "Store-bought watches, the Ultimate Edition watch and story-mission watches are not part of the 34."
+ ],
+ "groups": [
+  {
+   "id": "open",
+   "label": "In homes and buildings",
+   "description": "Pick them up. Some need the Snap Gun, a climb or a tool to reach."
+  },
+  {
+   "id": "safes",
+   "label": "In safes",
+   "description": "Open the safe; some need a code found nearby."
+  },
+  {
+   "id": "operations",
+   "label": "Gang hideouts",
+   "description": "Key Valuables inside Illegal Operations. Clear the hideout to take them."
+  },
+  {
+   "id": "encounters",
+   "label": "Encounters",
+   "description": "Tied to an event or stranger. Save before making choices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "beebom",
+   "publisher": "Beebom",
+   "title": "All GTA 6 Luxury Watches and Where to Find Them",
+   "url": "https://beebom.com/gta-6-luxury-watches-locations/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "stealthy",
+   "publisher": "Stealthy Gaming",
+   "title": "GTA 6 luxury watches",
+   "url": "https://stealthygaming.com/gta-6-luxury-watches/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "thegameswiki",
+   "publisher": "The Games Wiki",
+   "title": "GTA 6 Luxury Watches",
+   "url": "https://thegameswiki.com/gta6/wiki/luxury-watches",
+   "retrieved": "2026-12-10",
+   "license": "CC BY-NC-SA 4.0",
+   "note": "Cited for facts only; no text reused. The site says its articles are drafted with AI assistance."
+  },
+  {
+   "id": "gamertag",
+   "publisher": "GamertagMythras",
+   "title": "GTA 6 luxury watch locations",
+   "url": "https://gamertagmythras.com/blog/gta-6/gta-6-luxury-watch-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "powerpyx",
+   "publisher": "PowerPyx",
+   "title": "GTA 6 All Luxury Watches Locations",
+   "url": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/",
+   "retrieved": "2026-12-10",
+   "note": "Work in progress (29 of 34) when retrieved; gives counties only."
+  },
+  {
+   "id": "niadb",
+   "publisher": "NiaDB",
+   "title": "GTA 6 watches",
+   "url": "https://meowdb.com/gta6/watches",
+   "retrieved": "2026-12-10",
+   "note": "Used for list membership only. NiaDB asks for a credit link when its data is used."
+  },
+  {
+   "id": "gamesfuze",
+   "publisher": "GamesFuze",
+   "title": "GTA 6: How to Get a Luxury Watch (Locations)",
+   "url": "https://gamesfuze.com/locations/gta-6-how-to-get-a-luxury-watch-locations/",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "sortiraparis",
+   "publisher": "Sortiraparis",
+   "title": "Luxury Watches in GTA 6: where to find them",
+   "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/359164-luxury-watches-in-gta-6-where-to-find-them-and-the-first-locations",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "gtadb-landmarks",
+   "publisher": "GTADB",
+   "title": "GTA VI Landmarks Data (CC BY 4.0)",
+   "url": "https://map.gtadb.org",
+   "retrieved": "2026-12-10",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "note": "Marker positions for named landmarks, from github.com/rolux/gtadb.org at 12a297d7fabe (map/data/6/landmarks.json). Positions are the building, not the exact spot."
+  }
+ ],
+ "retired": [],
+ "items": [
+  {
+   "id": "lw-novak-laurent-alcazar-steel-salmon",
+   "name": "Alcazar (Steel & Opaline Salmon)",
+   "manufacturer": "Novak Laurent",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "sortiraparis",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On a table in an upstairs bedroom of a party house.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "sortiraparis",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-alcazar-steel-salmon--party-house-dolphin-dr",
+     "kind": "primary",
+     "place": "Party house, Dolphin Dr",
+     "area": "Key Lento",
+     "region": null,
+     "hint": "Yellow house. Take the outside stairs up; first bedroom on the left, by the window.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "sortiraparis",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-chrono-platinum-blue",
+   "name": "Ark Royal Ashore Chrono (Platinum & Blue)",
+   "manufacturer": "B&G",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "pickup",
+    "text": "In an upstairs bedroom of a villa. You may need the Snap Gun to get in.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-chrono-platinum-blue--villa-ravella-dr",
+     "kind": "primary",
+     "place": "Villa, Ravella Dr",
+     "area": "Capri",
+     "region": null,
+     "hint": "Modern villa. Upstairs, left-hand bedroom, on the round table by the window.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-novak-laurent-argonaut-steel-gray",
+   "name": "Argonaut (Steel & Gray)",
+   "manufacturer": "Novak Laurent",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On the bed in the master bedroom.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-argonaut-steel-gray--yellow-house-clovis-way",
+     "kind": "primary",
+     "place": "Yellow house, Clovis Way",
+     "area": "Capri",
+     "region": null,
+     "hint": "Pale yellow house in north-west Capri. Master bedroom, corner of the bed.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-ambassador-platinum-diamond",
+   "name": "Ambassador (Platinum & Diamond)",
+   "manufacturer": "Crowex",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "niadb",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "Upstairs in a white mansion. You may need the Snap Gun to get in.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "niadb",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-ambassador-platinum-diamond--mansion-coconut-cove-ct",
+     "kind": "primary",
+     "place": "Mansion, Coconut Cove Ct",
+     "area": "Capri",
+     "region": null,
+     "hint": "Upstairs, left bedroom, on the TV stand.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "niadb",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-white-gold-emerald",
+   "name": "Ark Royal Ashore 'Croc-O-Dial' (White Gold & Emerald Pavé)",
+   "manufacturer": "B&G",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On a bedside table in a waterfront villa. You may need the Snap Gun to get in.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "conflicts": [
+    "Only some guides use the 'Croc-O-Dial' nickname."
+   ],
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-white-gold-emerald--waterfront-villa-coconut-cove-ct",
+     "kind": "primary",
+     "place": "Waterfront villa, Coconut Cove Ct",
+     "area": "Capri",
+     "region": null,
+     "hint": "Upstairs bedroom, bedside table.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-ambassador-sprunk",
+   "name": "Ambassador 'Sprunk' (White Gold & Green)",
+   "manufacturer": "Crowex",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On a bedside table in a lakeside cabin.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-ambassador-sprunk--lakeside-cabin",
+     "kind": "primary",
+     "place": "Lakeside cabin",
+     "area": "Lake Tallaloko",
+     "region": "Lummox County",
+     "hint": "Brown cabin west of the lake. In through the balcony; upstairs bedside table.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-novak-laurent-haute-grandeur-platinum-blue",
+   "name": "Haute Grandeur (Platinum & Lacquered Blue)",
+   "manufacturer": "Novak Laurent",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "Inside a locked container high on a stack at the port. Reaching it is a small puzzle.",
+    "requires": [
+     "Cut-Off Tool"
+    ],
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "availability": {
+    "fromChapter": 3,
+    "untilChapter": null,
+    "missable": "unknown",
+    "note": "The Cut-Off Tool is reported to arrive in Chapter 3.",
+    "sources": [
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-haute-grandeur-platinum-blue--container-yard-port",
+     "kind": "primary",
+     "place": "Container yard, port",
+     "area": "Millport",
+     "region": "Lummox County",
+     "hint": "North-east container yard. Use the vehicles there to climb the stack, then cut the yellow container open.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-rose-gold-black",
+   "name": "Ark Royal Ashore (Rose Gold & Black)",
+   "manufacturer": "B&G",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On a bedroom dresser in a house.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "conflicts": [
+    "Guides give the street as Mamey Cir or Mamey Cr."
+   ],
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-rose-gold-black--house-mamey-cir",
+     "kind": "primary",
+     "place": "House, Mamey Cir",
+     "area": "Waning Sands",
+     "region": "Leonard County",
+     "hint": "White villa in the south of Waning Sands. Bedroom dresser opposite the bed.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-quantum-titanium-blue",
+   "name": "Ark Royal Quantum (Titanium & Blue)",
+   "manufacturer": "B&G",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "gamesfuze"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "In a mansion garage.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "gamesfuze"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-quantum-titanium-blue--mansion-garage-delamore-dr",
+     "kind": "primary",
+     "place": "Mansion garage, Delamore Dr",
+     "area": "Leaf Links",
+     "region": "Vice Beach",
+     "hint": "Mansion near the bridge. Side entrance into the garage; cabinet in the far corner.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "gamesfuze"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-octane-kaleidoscope",
+   "name": "Octane 'Kaleidoscope' (Gold & Sapphire)",
+   "manufacturer": "Crowex",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On a table in an upstairs bedroom of a waterfront mansion.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-octane-kaleidoscope--mansion-rialto-cswy",
+     "kind": "primary",
+     "place": "Mansion, Rialto Cswy",
+     "area": "Casanova Island",
+     "region": "Vice Beach",
+     "hint": "White and green villa on the north side. Upstairs, round table by the balcony.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-chrono-rose-gold-blue",
+   "name": "Ark Royal Ashore Chrono (Rose Gold & Blue)",
+   "manufacturer": "B&G",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "pickup",
+    "text": "In an upstairs bedroom of a villa. Break in through the front door.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-chrono-rose-gold-blue--villa-neptune-cir-south",
+     "kind": "primary",
+     "place": "Villa, Neptune Cir (south)",
+     "area": "Vespucci Island",
+     "region": "Vice Beach",
+     "hint": "Southern villa on the water. Upstairs, left bedroom.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-ambassador-gold-diamond",
+   "name": "Ambassador (Gold & Diamond)",
+   "manufacturer": "Crowex",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "pickup",
+    "text": "In an upstairs bedroom of a villa. Break in through the front door.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-ambassador-gold-diamond--villa-neptune-cir-north",
+     "kind": "primary",
+     "place": "Villa, Neptune Cir (north)",
+     "area": "Vespucci Island",
+     "region": "Vice Beach",
+     "hint": "Northern white and teal villa. Upstairs, on the TV stand.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-submerge-ratface",
+   "name": "Submerge 'Ratface' (Steel & Black)",
+   "manufacturer": "Crowex",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx",
+    "gamesfuze"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On the penthouse roof terrace.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx",
+     "gamesfuze"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-submerge-ratface--luxx-artemis-heights-penthouse",
+     "kind": "primary",
+     "place": "Luxx Artemis Heights penthouse",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "Take the west elevator to the penthouse and go out to the terrace. By the couch and shopping bags.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx",
+      "gamesfuze"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1471.5,
+      "y": 101.6,
+      "precision": "landmark",
+      "landmark": "Luxx Artemis Heights, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L118"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lw-novak-laurent-haute-grandeur-platinum-green",
+   "name": "Haute Grandeur (Platinum & Lacquered Green)",
+   "manufacturer": "Novak Laurent",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On the roof terrace of a tower.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-haute-grandeur-platinum-green--condatis-roof-terrace",
+     "kind": "primary",
+     "place": "Condatis roof terrace",
+     "area": "Ocean Beach",
+     "region": "Vice Beach",
+     "hint": "South-west side of the roof terrace, on the grey L-shaped couch.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": 1613.7,
+      "y": -180.6,
+      "precision": "landmark",
+      "landmark": "Condatis, Ocean Beach, Vice Beach",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L121"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-ambassador-rose-gold-turquoise",
+   "name": "Ambassador (Rose Gold & Turquoise)",
+   "manufacturer": "Crowex",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "pickup",
+    "text": "In a baggage storage room at the cruise port.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-ambassador-rose-gold-turquoise--terminal-e-storage-room",
+     "kind": "primary",
+     "place": "Terminal E storage room",
+     "area": "Port Vice City",
+     "region": null,
+     "hint": "Second door into Terminal E; on the table or cabinet in the storage room.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-octane-plutus",
+   "name": "Octane 'Plutus' (Platinum & Icy Blue)",
+   "manufacturer": "Crowex",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "pickup",
+    "text": "In a top-floor apartment. The Snap Gun gets you in through a window.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-octane-plutus--park-apartments-top-floor",
+     "kind": "primary",
+     "place": "Park Apartments, top floor",
+     "area": "East of VCIA",
+     "region": null,
+     "hint": "Second-to-last apartment on the right, bedroom table.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-black-ceramic",
+   "name": "Ark Royal Ashore (Black Ceramic)",
+   "manufacturer": "B&G",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "In the guarded room behind the airport Lost and Found.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-black-ceramic--lost-and-found-back-room",
+     "kind": "primary",
+     "place": "Lost and Found back room",
+     "area": "Vice City International Airport",
+     "region": null,
+     "hint": "Airport terminal. Get into the back storage room behind the Lost and Found desk; it is guarded.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-novak-laurent-argonaut-platinum-sapphire",
+   "name": "Argonaut (Platinum & Sapphire)",
+   "manufacturer": "Novak Laurent",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "pickup",
+    "text": "On a balcony couch at a mansion. Reach it from the roof.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-argonaut-platinum-sapphire--mansion-ocean-sound-rd",
+     "kind": "primary",
+     "place": "Mansion, Ocean Sound Rd",
+     "area": "Catalan Key",
+     "region": null,
+     "hint": "Mansion at the end of the cul-de-sac. Climb onto the roof and drop to the pool-side balcony; blue couch.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-submerge-yellow-gold-green",
+   "name": "Submerge (Yellow Gold & Green)",
+   "manufacturer": "Crowex",
+   "group": "open",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "other",
+    "text": "Hidden inside a Domestobot robot. With empty hands, flip it to open its chest compartment.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "conflicts": [
+    "One guide places the Domestobot in a storage unit on NW 17th St instead."
+   ],
+   "spawns": [
+    {
+     "id": "lw-crowex-submerge-yellow-gold-green--level-headed-machining-back-room",
+     "kind": "primary",
+     "place": "Level-Headed Machining back room",
+     "area": "Balsero",
+     "region": "Vice City",
+     "hint": "Workshop under the highway, north of Salton. Find the Domestobot in the back room.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-steel-blue",
+   "name": "Ark Royal Ashore (Steel Blue)",
+   "manufacturer": "B&G",
+   "group": "safes",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "safe",
+    "text": "In a floor safe on a capsized yacht. The code is reported as 731997.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "conflicts": [
+    "One guide places the yacht off Capri instead of Belpoint."
+   ],
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-steel-blue--capsized-yacht",
+     "kind": "primary",
+     "place": "Capsized yacht",
+     "area": "Belpoint",
+     "region": null,
+     "hint": "Climb in from the back of the overturned yacht. The safe is behind a painting.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-ambassador-breakfast",
+   "name": "Ambassador 'Breakfast' (Platinum & Icy Blue)",
+   "manufacturer": "Crowex",
+   "group": "safes",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx",
+    "sortiraparis",
+    "gamesfuze"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "safe",
+    "text": "In a stairwell safe at a hotel. The code (reported as 955214) is on a note on the roof after a short scripted sequence.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx",
+     "sortiraparis",
+     "gamesfuze"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-ambassador-breakfast--marbelle-hotel-stairwell-safe",
+     "kind": "primary",
+     "place": "Marbelle Hotel stairwell safe",
+     "area": "Crosstown",
+     "region": "Vice City",
+     "hint": "Enter by the back door and go upstairs. Collect the code from the roof, then open the ground-floor stairwell safe.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx",
+      "sortiraparis",
+      "gamesfuze"
+     ],
+     "verifiedInGame": false,
+     "coords": {
+      "system": "leonida-m",
+      "x": -648.3,
+      "y": 664.6,
+      "precision": "landmark",
+      "landmark": "Marbelle Hotel, Crosstown, Vice City",
+      "source": "gtadb-landmarks",
+      "sourceRef": "L1690"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lw-novak-laurent-argonaut-rose-gold-blue",
+   "name": "Argonaut (Rose Gold & Blue)",
+   "manufacturer": "Novak Laurent",
+   "group": "safes",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "safe",
+    "text": "In the back-office safe of an accounting firm.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-argonaut-rose-gold-blue--augie-s-accounting-solutions",
+     "kind": "primary",
+     "place": "Augie's Accounting Solutions",
+     "area": "Rockridge",
+     "region": "Vice City",
+     "hint": "Intimidate the staff and open the cabinet safe in the main office.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-novak-laurent-haute-grandeur-gold-white",
+   "name": "Haute Grandeur (Yellow Gold & Opaline White)",
+   "manufacturer": "Novak Laurent",
+   "group": "safes",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "safe",
+    "text": "In a bedside safe in an apartment.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-haute-grandeur-gold-white--apartment-beside-farmacia-tu-salud",
+     "kind": "primary",
+     "place": "Apartment beside Farmacia Tu Salud",
+     "area": "Little Cuba",
+     "region": "Vice City",
+     "hint": "Left-hand apartment on the side of the building. A ladder gives another way in.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-quantum-vr-gamer",
+   "name": "Ark Royal Quantum (VR gamer’s house)",
+   "manufacturer": "B&G",
+   "group": "safes",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "gamesfuze"
+   ],
+   "notes": [],
+   "character": null,
+   "acquisition": {
+    "method": "safe",
+    "text": "In the safe of a house where a resident plays VR. He has to be home; if not, leave and come back.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "gamesfuze"
+    ]
+   },
+   "conflicts": [
+    "Guides disagree on the finish (Titanium & Gray or Red) and on which character wears it.",
+    "Guides disagree on where the house is: Key Lento near the marina, or Reservoir St in Ambrosia."
+   ],
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "unknown",
+    "note": "Reported as a random house: the resident is not always home.",
+    "sources": [
+     "beebom",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-quantum-vr-gamer--key-lento-marina",
+     "kind": "primary",
+     "place": "House near the marina dock",
+     "area": "Key Lento",
+     "region": null,
+     "hint": "Reported as a random house; reload or come back until the VR player is home.",
+     "conditions": [],
+     "sources": [
+      "beebom"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    },
+    {
+     "id": "lw-bg-ark-royal-quantum-vr-gamer--ambrosia-reservoir-st",
+     "kind": "alternate",
+     "place": "House, Reservoir St",
+     "area": "Ambrosia",
+     "region": null,
+     "hint": "White and green house; the safe is on the hallway table.",
+     "conditions": [],
+     "sources": [
+      "thegameswiki"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-quantum-titanium-black",
+   "name": "Ark Royal Quantum (Titanium & Black)",
+   "manufacturer": "B&G",
+   "group": "operations",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "gamesfuze"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "operation",
+    "text": "Clear the La Polilla Negra operation here and take the watch as a Key Valuable.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "gamesfuze"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-quantum-titanium-black--watson-bay-safehouse",
+     "kind": "primary",
+     "place": "Watson Bay Safehouse",
+     "area": "Watson Bay",
+     "region": null,
+     "hint": "Second floor, on the desk with the security monitors.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "gamesfuze"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-octane-elite-bobby-ambrose",
+   "name": "Octane 'Elite' 'Bobby Ambrose' (Gold & Green)",
+   "manufacturer": "Crowex",
+   "group": "operations",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "sortiraparis",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": null,
+   "acquisition": {
+    "method": "operation",
+    "text": "Clear the La Polilla Negra operation here and take the watch as a Key Valuable.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "sortiraparis",
+     "powerpyx"
+    ]
+   },
+   "conflicts": [
+    "Guides disagree on who wears it: Jason (Beebom) or Lucia only (Sortiraparis).",
+    "One guide also lists it as a reward from a story mission."
+   ],
+   "spawns": [
+    {
+     "id": "lw-crowex-octane-elite-bobby-ambrose--palmer-fishing-warehouse",
+     "kind": "primary",
+     "place": "Palmer Fishing warehouse",
+     "area": "Bobcat Key",
+     "region": null,
+     "hint": "North building, upstairs office, on the table in the middle of the room.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "sortiraparis",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-octane-orca",
+   "name": "Octane 'Orca' (Steel & Black)",
+   "manufacturer": "Crowex",
+   "group": "operations",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "niadb",
+    "sortiraparis",
+    "powerpyx",
+    "gamesfuze"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "operation",
+    "text": "Clear the Kolt & Associates operation here and take the watch as a Key Valuable.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "niadb",
+     "sortiraparis",
+     "powerpyx",
+     "gamesfuze"
+    ]
+   },
+   "availability": {
+    "fromChapter": 2,
+    "untilChapter": null,
+    "missable": "no",
+    "note": "Reported: if you leave the watch behind, the bowling alley stays available as an operation.",
+    "sources": [
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-octane-orca--kingpin-bowling-back-room",
+     "kind": "primary",
+     "place": "Kingpin Bowling back room",
+     "area": "Port Gellhorn",
+     "region": null,
+     "hint": "South-side office of the bowling alley, on a small side table.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "niadb",
+      "sortiraparis",
+      "powerpyx",
+      "gamesfuze"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-ambassador-gold-white",
+   "name": "Ambassador (Gold & White)",
+   "manufacturer": "Crowex",
+   "group": "operations",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "operation",
+    "text": "Clear the Guardia Brothers operation here and take the watch as a Key Valuable.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "conflicts": [
+    "One guide says it is in a safe (code 1965) rather than on the balcony."
+   ],
+   "spawns": [
+    {
+     "id": "lw-crowex-ambassador-gold-white--casa-guardia",
+     "kind": "primary",
+     "place": "Casa Guardia",
+     "area": "Little Cuba",
+     "region": "Vice City",
+     "hint": "Third-floor indoor balcony at the north end. Reach it from the rear roof or the spiral stairs.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-white-gold-sapphire",
+   "name": "Ark Royal Ashore (White Gold & Sapphire Pavé)",
+   "manufacturer": "B&G",
+   "group": "operations",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "operation",
+    "text": "Clear the Guardia Brothers operation here and take the watch as a Key Valuable.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-white-gold-sapphire--saber-shipping-facility",
+     "kind": "primary",
+     "place": "Saber Shipping Facility",
+     "area": "Balsero",
+     "region": "Vice City",
+     "hint": "Use the roof door to reach the upstairs office; the watch is on the sideboard.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-crowex-octane-midas",
+   "name": "Octane 'Midas' (Gold & Diamond)",
+   "manufacturer": "Crowex",
+   "group": "operations",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "operation",
+    "text": "Clear the operation here and take the watch as a Key Valuable.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-crowex-octane-midas--leonida-carrier-warehouse",
+     "kind": "primary",
+     "place": "Leonida Carrier Warehouse",
+     "area": "Balsero",
+     "region": "Vice City",
+     "hint": "Garage office desk. Enter by the west garage or the south-east ladder to the roof.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-novak-laurent-argonaut-platinum-diamond",
+   "name": "Argonaut (Platinum & Diamond)",
+   "manufacturer": "Novak Laurent",
+   "group": "operations",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "niadb",
+    "gamesfuze"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "operation",
+    "text": "Clear the PTT Youngin$ operation here and take the watch as a Key Valuable.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "niadb",
+     "gamesfuze"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-argonaut-platinum-diamond--kamar-devon-community-center",
+     "kind": "primary",
+     "place": "Kamar Devon Community Center",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "Past the entrance, on the table with the TV and games console.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "niadb",
+      "gamesfuze"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-rose-gold-blue",
+   "name": "Ark Royal Ashore (Rose Gold & Blue)",
+   "manufacturer": "B&G",
+   "group": "operations",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "jason",
+   "acquisition": {
+    "method": "operation",
+    "text": "Clear the PTT Youngin$ operation here and take the watch as a Key Valuable.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-rose-gold-blue--trap-house-by-xero-car-wash",
+     "kind": "primary",
+     "place": "Trap house by Xero Car Wash",
+     "area": "Southside",
+     "region": "Vice City",
+     "hint": "On the kitchen counter.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-bg-ark-royal-ashore-chrono-platinum-white",
+   "name": "Ark Royal Ashore Chrono (Platinum & White)",
+   "manufacturer": "B&G",
+   "group": "encounters",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag",
+    "powerpyx"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "encounter",
+    "text": "At a small beach camp. Some guides say you have to find it through a morning event: alone, walk the beach until a dog barks and follow it.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag",
+     "powerpyx"
+    ]
+   },
+   "conflicts": [
+    "Guides disagree on whether this is a plain pickup or needs the morning barking-dog event.",
+    "Guides disagree on the model name (Ashore Chrono or Ashore)."
+   ],
+   "spawns": [
+    {
+     "id": "lw-bg-ark-royal-ashore-chrono-platinum-white--beach-camp",
+     "kind": "primary",
+     "place": "Beach camp",
+     "area": "Dalton Island",
+     "region": null,
+     "hint": "South-east beach near the Catterline Residence, in the bushes beside slippers and a football.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag",
+      "powerpyx"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  },
+  {
+   "id": "lw-novak-laurent-haute-grandeur-platinum-red",
+   "name": "Haute Grandeur (Platinum & Lacquered Red)",
+   "manufacturer": "Novak Laurent",
+   "group": "encounters",
+   "spoiler": false,
+   "sources": [
+    "beebom",
+    "stealthy",
+    "thegameswiki",
+    "gamertag"
+   ],
+   "notes": [],
+   "character": "lucia",
+   "acquisition": {
+    "method": "encounter",
+    "text": "Reward from a late-night stranger: drive him home and cover for him when asked. Telling the truth gets you nothing, so save first.",
+    "sources": [
+     "beebom",
+     "stealthy",
+     "thegameswiki",
+     "gamertag"
+    ]
+   },
+   "availability": {
+    "fromChapter": null,
+    "untilChapter": null,
+    "missable": "permanent",
+    "note": "Reported missable: the wrong answer gives no watch. Save before the choice.",
+    "sources": [
+     "stealthy",
+     "gamertag"
+    ]
+   },
+   "spawns": [
+    {
+     "id": "lw-novak-laurent-haute-grandeur-platinum-red--night-stranger-encounter",
+     "kind": "primary",
+     "place": "Night stranger encounter",
+     "area": "Vice Beach",
+     "region": null,
+     "hint": "Look for the encounter on the streets of Vice Beach after midnight.",
+     "conditions": [],
+     "sources": [
+      "beebom",
+      "stealthy",
+      "thegameswiki",
+      "gamertag"
+     ],
+     "verifiedInGame": false,
+     "coords": null
+    }
+   ]
+  }
+ ]
+}

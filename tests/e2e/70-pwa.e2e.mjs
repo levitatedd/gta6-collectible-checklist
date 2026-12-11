@@ -106,16 +106,22 @@ export default async function ({ page: newPage, check, shot, origin, noHorizonta
   stg.errors = [];
   stg.on('console', (m) => { if (m.type() === 'error') stg.errors.push(m.text()); });
   const servedByWorker = [];
-  stg.on('response', (r) => { if (r.fromServiceWorker()) servedByWorker.push(r.url()); });
+  // Only the first load, while the production worker may still control the page.
+  let loads = 0;
+  stg.on('framenavigated', (f) => { if (f === stg.mainFrame()) loads++; });
+  stg.on('response', (r) => { if (loads <= 1 && r.fromServiceWorker()) servedByWorker.push(r.url()); });
   await stg.goto(`${origin}/staging/${LIST}`);
   await stg.waitForSelector('.view-collection .item');
-  check('production worker serves nothing under /staging/', servedByWorker.length === 0, servedByWorker.slice(0, 3).join(', '));
+  check('production worker serves nothing under /staging/ on the first visit', servedByWorker.length === 0, servedByWorker.slice(0, 3).join(', '));
   check('staging starts with its own empty progress', (await pressed(stg)) === 'false');
-  const stgSw = await ownWorker(stg);
-  check('staging registers its own worker at /staging/sw.js', stgSw === `${origin}/staging/sw.js`, String(stgSw));
-  await stg.reload();
+  // The page reloads itself onto staging's own worker once it is active.
+  let stgCtl = null;
+  for (let i = 0; i < 100 && stgCtl !== `${origin}/staging/sw.js`; i++) {
+    await stg.waitForTimeout(100);
+    stgCtl = await controller(stg).catch(() => null);
+  }
   await stg.waitForSelector('.view-collection .item');
-  check('after reload staging is controlled by the staging worker', (await controller(stg)) === `${origin}/staging/sw.js`, String(await controller(stg)));
+  check('staging moves onto its own worker at /staging/sw.js without a manual reload', stgCtl === `${origin}/staging/sw.js`, String(stgCtl));
   const regs = await stg.evaluate(async () => (await navigator.serviceWorker.getRegistrations()).map((r) => r.scope).sort());
   check('two separate registrations: / and /staging/', JSON.stringify(regs) === JSON.stringify([`${origin}/`, `${origin}/staging/`]), regs.join(','));
   const keys = await stg.evaluate(() => caches.keys());

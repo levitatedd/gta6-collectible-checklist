@@ -52,9 +52,9 @@ Production lives at `/` and staging at `/staging/`. A worker at `/` would normal
 | Storage keys | `gta6cc.production.*` | `gta6cc.staging.*` |
 
 - The production worker passes every request under `/staging/` straight to the network (`CONFIG.exclude`), and it only answers for files in its own list, so it cannot serve staging files even on a first staging visit while it still controls that page.
-- Once staging's own worker is active, the browser picks it for `/staging/` pages (the longest matching scope wins).
+- Once staging's own worker is active, the browser picks it for `/staging/` pages (the longest matching scope wins). A staging page that opened under the production worker (the very first staging visit after installing production) reloads itself once onto its own worker as soon as that is active (`src/js/pwa.js`, guarded by a session flag so it can never loop). Until then the production worker only passes requests through.
 - Cache cleanup only deletes caches with the worker's own `atlasvi-<env>-` prefix.
-- `tests/e2e/70-pwa.e2e.mjs` checks all of this in one browser profile: separate registrations and caches, production serving nothing under `/staging/`, each environment reopening offline from its own worker, and production progress unaffected by staging.
+- `tests/e2e/70-pwa.e2e.mjs` checks all of this in one browser profile: separate registrations and caches, production serving nothing under `/staging/`, staging moving onto its own worker without a manual reload, each environment reopening offline from its own worker, and production progress unaffected by staging.
 
 ## Emergency rollback
 

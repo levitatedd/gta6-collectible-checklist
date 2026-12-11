@@ -82,6 +82,23 @@ async function register() {
     worker.addEventListener('statechange', check);
     check();
   };
+  // Production's worker (scope /) also covers /staging/ until staging's own
+  // worker exists. It passes every staging request to the network, but this
+  // page should not stay under it: reload once onto our own worker.
+  const foreign = sw.controller && sw.controller.scriptURL !== swUrl();
+  if (foreign) {
+    const flag = `atlasvi-sw-swap:${reg.scope}`;
+    const swap = () => {
+      try { if (sessionStorage.getItem(flag)) return; sessionStorage.setItem(flag, '1'); } catch { return; }
+      reloading = true;
+      location.reload();
+    };
+    if (reg.active?.state === 'activated') swap();
+    else {
+      const w = reg.installing || reg.waiting || reg.active;
+      w?.addEventListener('statechange', () => { if (w.state === 'activated') swap(); });
+    }
+  }
   if (reg.active) update({ offlineReady: true });
   if (reg.waiting && reg.active) update({ updateReady: true });
   watch(reg.installing);

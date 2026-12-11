@@ -82,8 +82,8 @@ test('screenshot-matched positions are applied as reviewed, citing the guide the
 });
 
 test('coverage never drops below the #60 audit', () => {
-  const floor = { 'randys-wish-list': 29, 'wymans-classic-cars': 10, 'kentons-treasures': 41, 'underwater-discoveries': 33,
-    'luxury-watches': 10, 'magazines-books-comics': 32, 'book-swaps': 5, 'style-magazines': 17, 'unique-playlists': 2 };
+  const floor = { 'randys-wish-list': 37, 'wymans-classic-cars': 15, 'kentons-treasures': 41, 'underwater-discoveries': 33,
+    'luxury-watches': 21, 'magazines-books-comics': 47, 'book-swaps': 7, 'style-magazines': 27, 'unique-playlists': 2 };
   const rows = coverage(files);
   assert.deepEqual(rows.map((r) => r.id), index.collections.map((e) => e.id));
   for (const r of rows) assert.ok(r.mapped >= (floor[r.id] ?? 0), `${r.id}: ${r.mapped} mapped`);

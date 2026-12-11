@@ -21,6 +21,16 @@ import { DERIVED_SOURCE } from './gtadb-landmark-matches.mjs';
 
 const KT = (site, names) => names.map((n) => `kt-${site}-${n}--dive-site`);
 const DIVE = 'Matched from an in-game map screenshot (about ±50 m)';
+const LAND = 'Matched from an in-game map screenshot (about ±100 m)';
+
+// Guides a collection did not cite before; added to it when first used.
+export const GUIDE_SOURCES = {
+  'powerpyx-randy': { publisher: 'PowerPyx', title: "GTA 6 Randy's Wish List – car locations walkthrough", url: 'https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/' },
+  'powerpyx-wyman': { publisher: 'PowerPyx', title: 'GTA 6 Find Cars for Wyman walkthrough – all Wyman car locations', url: 'https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/' },
+  'powerpyx-styles-jason': { publisher: 'PowerPyx', title: "GTA 6 All Jason's Magazine Styles Locations", url: 'https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/' },
+  'powerpyx-styles-lucia': { publisher: 'PowerPyx', title: "GTA 6 All Lucia's Magazine Styles Locations", url: 'https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/' },
+};
+const GUIDE_NOTE = 'Its in-game map screenshots were used only to compute our own approximate positions (tools/screenshot-matches.mjs); nothing is copied.';
 
 // [location ids, x, y, label, guide source ids (first one the collection lists), guide image]
 export const SCREENSHOT = [
@@ -68,6 +78,63 @@ export const SCREENSHOT = [
     -7084, -2621, DIVE, 'powerpyx-kenton', 'kenton-set-location-1'],
   [KT('belpoint', ['ancient-bracelet', 'ancient-ingot', 'avian-plate', 'golden-fish', 'lovers-grail']),
     -7552, -917, DIVE, 'powerpyx-kenton', 'kenton-set-location-2'],
+
+  // Land collectibles: the guide's cursor sits beside rather than on the icon,
+  // so these are about ±100 m. Checked against GTADB landmark names nearby.
+  // Randy's Wish List (PowerPyx, "Randy's Wish List walkthrough")
+  [['rwl-pegassi-vitello--flamingo-pkwy-villa'], 584, 3836, LAND, 'powerpyx-randy', 'randys-wishlist-42'],
+  [['rwl-pegassi-96-infernus--crosstown-police-garage'], -832, 848, LAND, 'powerpyx-randy', 'randys-wishlist-36'],
+  [['rwl-pegassi-toros--southside-showroom'], -1636, -1804, LAND, 'powerpyx-randy', 'randys-wishlist-6'],
+  [['rwl-pegassi-tempesta--vespucci-island-driveway'], 464, 1322, LAND, 'powerpyx-randy', 'randys-wishlist-47'],
+  [['rwl-ocelot-jugular--north-belville-garage'], -1408, 3038, LAND, 'powerpyx-randy', 'randys-wishlist-33'],
+  [['rwl-bravado-gauntlet-hellfire--capri-hotel-parking'], -7034, 122, LAND, 'powerpyx-randy', 'randys-wishlist-24'],
+  [['rwl-piccia-furia--vespucci-island-driveway'], 470, 1286, LAND, 'powerpyx-randy', 'randys-wishlist-27'],
+  [['rwl-gallivanter-baller-st-d--casanova-island'], 716, 1340, LAND, 'powerpyx-randy', 'randys-wishlist-30'],
+  // Wyman's Classic Cars (PowerPyx, "Find Cars for Wyman walkthrough")
+  [['wcc-vapid-riata--key-lento-stilt-house'], -2788, -6142, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-17'],
+  [['wcc-declasse-mamba-gt--prison-farmhouse'], -4978, 2390, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-26'],
+  [['wcc-declasse-mamba-gt--moreau-broken-bridge'], -3454, 8370, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-35'],
+  [['wcc-reynolds-kit-car--capri-garage'], -7424, 632, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-47'],
+  [['wcc-reynolds-kit-car--casanova-island-gate'], 818, 1394, LAND, 'powerpyx-wyman', 'find-cars-for-wyman-53'],
+  // Luxury Watches (PowerPyx, "All Luxury Watches")
+  [['lw-novak-laurent-argonaut-steel-gray--yellow-house-clovis-way'], -7070, 446, LAND, 'powerpyx', 'luxury-watches-22'],
+  [['lw-bg-ark-royal-ashore-white-gold-emerald--waterfront-villa-coconut-cove-ct'], -7352, 278, LAND, 'powerpyx', 'luxury-watches-26'],
+  [['lw-crowex-ambassador-platinum-diamond--mansion-coconut-cove-ct'], -7424, 440, LAND, 'powerpyx', 'luxury-watches-30'],
+  [['lw-bg-ark-royal-ashore-steel-blue--capsized-yacht'], -8342, -328, LAND, 'powerpyx', 'luxury-watches-34'],
+  [['lw-novak-laurent-argonaut-platinum-diamond--kamar-devon-community-center'], -1702, -1978, LAND, 'powerpyx', 'luxury-watches-41'],
+  [['lw-novak-laurent-argonaut-platinum-sapphire--mansion-ocean-sound-rd'], -538, -2740, LAND, 'powerpyx', 'luxury-watches-53'],
+  [['lw-crowex-ambassador-rose-gold-turquoise--terminal-e-storage-room'], 218, -328, LAND, 'powerpyx', 'luxury-watches-57'],
+  [['lw-novak-laurent-argonaut-rose-gold-blue--augie-s-accounting-solutions'], -1066, 758, LAND, 'powerpyx', 'luxury-watches-78'],
+  [['lw-bg-ark-royal-quantum-titanium-blue--mansion-garage-delamore-dr'], 866, 2390, LAND, 'powerpyx', 'luxury-watches-99'],
+  [['lw-crowex-octane-orca--kingpin-bowling-back-room'], -6374, 3200, LAND, 'powerpyx', 'luxury-watches-118'],
+  [['lw-crowex-ambassador-sprunk--lakeside-cabin'], -1930, 6996, LAND, 'powerpyx', 'luxury-watches-122'],
+  // Magazines, Books & Comics (PowerPyx, "All Magazines, Books & Comics")
+  [['mbc-bombazo--247-hamlet', 'mbc-special-friends-force--247-hamlet', 'mbc-body-copy--247-hamlet'], -2242, -3196, LAND, 'powerpyx-reading', 'location-94'],
+  [['mbc-drive-shaft--xero-food-mart-southside', 'mbc-peche--xero-food-mart-southside'], -1798, -2122, LAND, 'powerpyx-reading', 'location-107'],
+  [['mbc-high-rollerz--tequesta-retreat-gazebo'], -298, -814, LAND, 'powerpyx-reading', 'location-113'],
+  [['mbc-passion-b-c--little-cuba-motel'], -1138, 236, LAND, 'powerpyx-reading', 'location-117'],
+  [['mbc-ratface--ron-stop-n-snack-little-cuba'], -1072, 206, LAND, 'powerpyx-reading', 'location-122'],
+  [['mbc-ashes-of-glory--la-perle-house'], -880, 1568, LAND, 'powerpyx-reading', 'location-126'],
+  [['mbc-children-of-wizard-wang--dr-froogal'], -442, 1844, LAND, 'powerpyx-reading', 'location-173'],
+  [['mbc-lethal-by-design--ocean-beach-apartment'], 1490, 1178, LAND, 'powerpyx-reading', 'location-178'],
+  [['mbc-two-pricks-in-the-bush--capri-house'], -7412, 542, LAND, 'powerpyx-reading', 'location-145'],
+  [['mbc-endowed--leaf-links-house'], 518, 2870, LAND, 'powerpyx-reading', 'location-136'],
+  [['mbc-manly-gaze--scrumpys-orchard'], -5830, 5258, LAND, 'powerpyx-reading', 'location-156'],
+  [['mbc-trigger-happy--millport-logging-camp'], -1438, 6810, LAND, 'powerpyx-reading', 'location-169'],
+  // Book Swaps (PowerPyx, "All Book Swap Locations")
+  [['bs-thighlander-a-tale-of-true-scotsmen--southside'], -1972, -2020, LAND, 'powerpyx-swaps', 'book-swaps-guide-3-1'],
+  [['bs-humanity-vs-space--ambrosia'], -2685, 4405, LAND, 'powerpyx-swaps', 'book-swaps-guide-6-1'],
+  // Style Magazines (PowerPyx, Jason's and Lucia's magazine styles)
+  [['sty-platinum-undercut-mullet--stilt-beach-house-off-ignatius-road'], -6968, 3740, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-45'],
+  [['sty-van-dyke--decor-plaza'], -256, 2180, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-38'],
+  [['sty-green-red-shards-buzz-cut--alley-beside-mrs-bs'], -1840, -2452, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-17'],
+  [['sty-light-blonde-wavy-spikes--waterfront-mansion-ocean-sound-road'], -358, -2590, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-26'],
+  [['sty-lumberjack--trailer-on-nw-22nd-place'], -2626, 656, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-31'],
+  [['sty-rose-buzz-cut--small-house-on-nw-26th-street'], -2656, 458, LAND, 'powerpyx-styles-jason', 'jasons-magazine-styles-35'],
+  [['sty-pop-star--building-east-of-the-car-park'], -5242, -7270, LAND, 'powerpyx-styles-lucia', 'lucias-magazine-styles-04'],
+  [['sty-high-bun-mymy-clip--waterfront-mansion-coconut-cove-court'], -7352, 290, LAND, 'powerpyx-styles-lucia', 'lucias-magazine-styles-11'],
+  [['sty-rose-high-twin-buns--apartment-5-mirimar-dr'], -982, 1502, LAND, 'powerpyx-styles-lucia', 'lucias-magazine-styles-27'],
+  [['sty-tiger-eyes--lot6-building'], -472, 1808, LAND, 'powerpyx-styles-lucia', 'lucias-magazine-styles-35'],
 ];
 
 export function applyScreenshots({ index, collections }, today) {
@@ -80,7 +147,9 @@ export function applyScreenshots({ index, collections }, today) {
       if (!hit) throw new Error(`Unknown location ${spawnId}`);
       const c = collections[hit.id];
       // A shared dive site cites whichever of the guides its collection lists.
-      const ref = guide.split(' ').find((g) => c.sources.some((src) => src.id === g));
+      const listed = (g) => c.sources.some((src) => src.id === g);
+      for (const g of guide.split(' ')) if (!listed(g) && GUIDE_SOURCES[g] && guide.split(' ').length === 1) c.sources.push({ id: g, ...GUIDE_SOURCES[g], retrieved: today, note: GUIDE_NOTE });
+      const ref = guide.split(' ').find(listed);
       if (!ref) throw new Error(`${spawnId}: none of ${guide} is a source of ${hit.id}`);
       const next = { system: 'leonida-m', x, y, precision: 'area', landmark: label, source: 'atlasvi-derived', sourceRef: ref };
       if (JSON.stringify(hit.s.coords) === JSON.stringify(next)) continue;

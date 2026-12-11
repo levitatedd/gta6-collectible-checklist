@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "book-swaps",
- "revision": 4,
+ "revision": 5,
  "updated": "2026-12-11",
  "category": "reading",
  "title": "Book Swaps",
@@ -235,7 +235,7 @@
       "x": -1972,
       "y": -2020,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-swaps"
      }
@@ -379,10 +379,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -2685,
-      "y": 4405,
+      "x": -2683,
+      "y": 4401,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-swaps"
      }

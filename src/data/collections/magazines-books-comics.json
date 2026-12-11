@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "magazines-books-comics",
- "revision": 3,
+ "revision": 4,
  "updated": "2026-12-11",
  "category": "reading",
  "title": "Magazines, Books & Comics",
@@ -617,10 +617,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -2242,
-      "y": -3196,
+      "x": -2232,
+      "y": -3187,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -742,10 +742,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -2242,
-      "y": -3196,
+      "x": -2232,
+      "y": -3187,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -813,10 +813,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -2242,
-      "y": -3196,
+      "x": -2232,
+      "y": -3187,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -996,10 +996,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -7412,
-      "y": 542,
+      "x": -7424,
+      "y": 547,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1082,7 +1082,7 @@
       "x": -1798,
       "y": -2122,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1172,7 +1172,7 @@
       "x": -1798,
       "y": -2122,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1274,10 +1274,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -298,
-      "y": -814,
+      "x": -282,
+      "y": -810,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1384,7 +1384,7 @@
       "x": -1138,
       "y": 236,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1469,7 +1469,7 @@
       "x": -1072,
       "y": 206,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1538,7 +1538,7 @@
       "x": -880,
       "y": 1568,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1716,7 +1716,7 @@
       "x": -442,
       "y": 1844,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1807,7 +1807,7 @@
       "x": 1490,
       "y": 1178,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -1896,10 +1896,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": 518,
-      "y": 2870,
+      "x": 535,
+      "y": 2876,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -2337,10 +2337,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -5830,
-      "y": 5258,
+      "x": -5831,
+      "y": 5259,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }
@@ -2486,10 +2486,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -1438,
-      "y": 6810,
+      "x": -1426,
+      "y": 6805,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-reading"
      }

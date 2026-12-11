@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "randys-wish-list",
- "revision": 7,
+ "revision": 8,
  "updated": "2026-12-11",
  "category": "vehicles",
  "title": "Randy's Wish List",
@@ -305,10 +305,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": 584,
-      "y": 3836,
+      "x": 637,
+      "y": 3782,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-randy"
      }
@@ -378,7 +378,7 @@
       "x": -832,
       "y": 848,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-randy"
      }
@@ -668,10 +668,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": 464,
-      "y": 1322,
+      "x": 480,
+      "y": 1328,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-randy"
      }
@@ -742,10 +742,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": -7034,
-      "y": 122,
+      "x": -7146,
+      "y": 52,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-randy"
      }
@@ -845,10 +845,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": 470,
-      "y": 1286,
+      "x": 483,
+      "y": 1284,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-randy"
      }
@@ -1230,7 +1230,7 @@
       "x": -1636,
       "y": -1804,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-randy"
      }
@@ -1739,10 +1739,10 @@
      "verifiedInGame": false,
      "coords": {
       "system": "leonida-m",
-      "x": 716,
-      "y": 1340,
+      "x": 732,
+      "y": 1351,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from in-game map screenshots, overview and close-up (about ±25 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-randy"
      }
@@ -1845,7 +1845,7 @@
       "x": -1408,
       "y": 3038,
       "precision": "area",
-      "landmark": "Matched from an in-game map screenshot (about ±100 m)",
+      "landmark": "Matched from an in-game map screenshot (about ±150 m)",
       "source": "atlasvi-derived",
       "sourceRef": "powerpyx-randy"
      }

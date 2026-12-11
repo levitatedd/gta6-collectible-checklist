@@ -60,6 +60,20 @@ test('cross-collection references, goals and places are checked catalog-wide', (
   }
 });
 
+test('a goal can count whole groups (sets) instead of items', () => {
+  const goal = { id: 'sets', title: 'Sets', unit: 'groups', members: ['test-contracts/set-a'], required: 1, status: 'reported', sources: ['test-contracts/fixture'] };
+  const { index, cols, places } = catalogWith(undefined, { goals: [goal] });
+  assert.deepEqual(validateCatalog(index, cols, places), []);
+  const cat = indexCatalog(index, cols, places);
+  assert.equal(cat.goals[0].groups.length, 1);
+  assert.equal(cat.goals[0].groups[0].label, 'Set A');
+  assert.equal(cat.goals[0].groups[0].items.length, 3);
+  const bad = catalogWith(undefined, { goals: [{ ...goal, members: ['tc-reward'] }] });
+  assert.ok(validateCatalog(bad.index, bad.cols, bad.places).some((e) => e.includes('groups goal')));
+  const badUnit = catalogWith(undefined, { goals: [{ ...goal, unit: 'sets' }] });
+  assert.ok(validateCatalog(badUnit.index, badUnit.cols, badUnit.places).some((e) => e.includes('unit must be')));
+});
+
 test('a source ID means the same URL in every collection', () => {
   const fx = fixture();
   fx.sources.push({ id: 'vgc', publisher: 'VGC', title: 'Another page', url: 'https://www.videogameschronicle.com/other/', retrieved: '2026-12-10' });

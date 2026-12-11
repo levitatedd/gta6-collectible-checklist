@@ -53,7 +53,11 @@ export function indexCatalog(index, collections, placesFile = null) {
     const c = byIdC.get(cid);
     return c ? c.items.filter((it) => !gid || it.group === gid) : [];
   };
-  const goals = (index.goals || []).map((g) => ({ ...g, items: [...new Set(g.members.flatMap(resolve))] }));
+  // unit "groups": each member is a set, done when all its items are done.
+  const goals = (index.goals || []).map((g) => ({
+    ...g, unit: g.unit || 'items', items: [...new Set(g.members.flatMap(resolve))],
+    groups: g.unit === 'groups' ? g.members.map((ref) => ({ ref, label: byIdC.get(ref.split('/')[0])?.groupById.get(ref.split('/')[1])?.label || ref, items: resolve(ref) })) : null,
+  }));
   return { goals, collections: list, byId: new Map(list.map((c) => [c.id, c])), items, spawns, replacements, places, placeSources: placesFile?.sources || [] };
 }
 

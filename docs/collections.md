@@ -103,7 +103,7 @@ For targets that span collections, such as "30 of 34 reading items count for 100
   "required": 30, "status": "reported", "note": "Our words on what counts.", "sources": ["magazines-books-comics/<source id>"] } ]
 ```
 
-`members` are item IDs, collection IDs or `<collection-id>/<group-id>`. They are deduplicated. `required` is a number or `null` (all members). `status` works like `total.status`. Home shows goals under the collections, with "Reported" when the goal isn't confirmed.
+`members` are item IDs, collection IDs or `<collection-id>/<group-id>`. They are deduplicated. Set `"unit": "groups"` to count whole sets instead of items, e.g. "5 of 7 treasure sets": then every member must be a `<collection-id>/<group-id>`, and a set counts once all its items are done. `required` is a number or `null` (all members). `status` works like `total.status`. Home shows goals under the collections, with "Reported" when the goal isn't confirmed.
 
 ## Progress contract
 

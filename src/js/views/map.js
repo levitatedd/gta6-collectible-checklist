@@ -231,7 +231,7 @@ export function createMapView({ catalog, progress }) {
       h('p', { class: ['map-action-note', s.coords.precision !== 'exact' && 'is-approx'], dataset: { precision: s.coords.precision } },
         s.coords.precision === 'exact' ? badge('Exact', 'good') : badge('Approximate', 'warn'),
         h('span', { text: ` ${precisionNote(s).replace(/^Approximate: /, '')}` })),
-      h('p', { class: 'map-card-hint', text: it.spoiler && !prefs.isRevealed(it.id) ? 'Late-game spoiler. Open details to reveal it.' : s.hint }),
+      h('p', { class: 'map-card-hint', text: prefs.hiddenReason(it) === 'chapter' ? 'From a later chapter. Open details to reveal it.' : prefs.isHidden(it) ? 'Late-game spoiler. Open details to reveal it.' : s.hint }),
       h('div', { class: 'map-card-actions' },
         toggleButton(it, progress, { compact: false, onToggle: (item) => toggleWithUndo(item, progress) }),
         backButton() || h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => openSheet(it, { progress, onToggle: (item) => (item ? toggleWithUndo(item, progress) : refresh()), mapHref: null }) }, 'Details')));
@@ -291,7 +291,8 @@ export function createMapView({ catalog, progress }) {
       markers.set(s.id, m);
     }
     for (const p of places) {
-      const m = L.marker([p.coords.y, p.coords.x], { icon: placeIcon(p), keyboard: true, title: '', alt: p.name });
+      // Places (shops, services) sit above collectible pins so they stay tappable.
+      const m = L.marker([p.coords.y, p.coords.x], { icon: placeIcon(p), keyboard: true, title: '', alt: p.name, zIndexOffset: 1000 });
       m.on('click', () => selectPlace(p));
       markers.set(p.id, m);
     }

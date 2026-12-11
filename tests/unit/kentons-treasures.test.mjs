@@ -74,3 +74,13 @@ test("Kenton's shop is a sourced non-collectible place", () => {
   assert.equal(shop.coords.sourceRef, 'L4394');
   assert.equal(shop.coords.precision, 'landmark');
 });
+
+test('the 100% goal counts 5 of the 7 sets, as reported', async () => {
+  const { index } = loadCatalogFiles();
+  const goal = index.goals.find((g) => g.id === 'kentons-sets-100');
+  assert.ok(goal);
+  assert.equal(goal.unit, 'groups');
+  assert.equal(goal.required, 5);
+  assert.equal(goal.status, 'reported');
+  assert.deepEqual(goal.members.map((m) => m.split('/')[1]).sort(), kt.groups.map((g) => g.id).sort());
+});

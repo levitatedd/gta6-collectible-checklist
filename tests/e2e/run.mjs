@@ -38,7 +38,8 @@ buildSite({ src: join(root, 'src'), out: fixtureOut, env: 'dev', version: '0.0.0
   const index = JSON.parse(readFileSync(join(fixtureOut, 'data', 'catalog.json'), 'utf8'));
   index.collections.push({ id: 'test-contracts', file: 'collections/test-contracts.json' });
   index.places = 'places.json';
-  index.goals = [{ id: 'goal-fixture', title: 'Fixture goal', members: ['test-contracts', 'rwl-bravado-banshee'], required: 2, status: 'reported', note: 'Fixture goal note.', sources: ['test-contracts/fixture'] }];
+  index.goals = [{ id: 'goal-fixture', title: 'Fixture goal', members: ['test-contracts', 'rwl-bravado-banshee'], required: 2, status: 'reported', note: 'Fixture goal note.', sources: ['test-contracts/fixture'] },
+    { id: 'goal-fixture-sets', title: 'Fixture sets', unit: 'groups', members: ['test-contracts/set-a'], required: 1, status: 'reported', sources: ['test-contracts/fixture'] }];
   writeFileSync(join(fixtureOut, 'data', 'catalog.json'), JSON.stringify(index));
 }
 const server = await startServer({ mounts: { '/': join(root, 'dist', 'e2e-production'), '/staging/': join(root, 'dist', 'e2e-staging'), '/fixture/': fixtureOut } });

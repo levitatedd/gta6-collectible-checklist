@@ -37,19 +37,3 @@ export function icon(name, { size = 24, label } = {}) {
   }, ...(PATHS[name] || []).map((d) => svg('path', { d })));
   return el;
 }
-
-// The app mark: an original sunset-over-water emblem (not a game logo).
-export function brandMark(size = 32) {
-  return svg('svg', { viewBox: '0 0 32 32', width: size, height: size, class: 'brand-mark', 'aria-hidden': 'true', focusable: 'false' },
-    svg('defs', {},
-      svg('linearGradient', { id: 'bm-sun', x1: '0', y1: '0', x2: '0', y2: '1' },
-        svg('stop', { offset: '0', 'stop-color': '#ffd36e' }),
-        svg('stop', { offset: '.55', 'stop-color': '#ff6f61' }),
-        svg('stop', { offset: '1', 'stop-color': '#ff2d95' }))),
-    svg('rect', { x: 1, y: 1, width: 30, height: 30, rx: 9, fill: '#1a0f2e' }),
-    svg('circle', { cx: 16, cy: 17, r: 9, fill: 'url(#bm-sun)' }),
-    svg('rect', { x: 5, y: 18.5, width: 22, height: 1.6, fill: '#1a0f2e' }),
-    svg('rect', { x: 5, y: 21.5, width: 22, height: 1.6, fill: '#1a0f2e' }),
-    svg('rect', { x: 5, y: 24.5, width: 22, height: 6, fill: '#1a0f2e' }),
-    svg('path', { d: 'M4 25.5c3-1.4 5-1.4 8 0s5 1.4 8 0 5-1.4 8 0', stroke: '#2fe6d6', 'stroke-width': 1.6, fill: 'none', 'stroke-linecap': 'round' }));
-}

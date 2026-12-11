@@ -1,5 +1,5 @@
 import { h, clear, set } from './dom.js';
-import { icon, brandMark } from './ui/icons.js';
+import { icon } from './ui/icons.js';
 import { mountToasts, toast } from './ui/toast.js';
 import { onRoute, href } from './router.js';
 import { BUILD_INFO } from './build-info.js';
@@ -28,8 +28,10 @@ function shell() {
   root.append(
     h('a', { class: 'skip-link', href: '#view', onclick: (e) => { e.preventDefault(); view.focus(); } }, 'Skip to content'),
     h('header', { class: 'app-bar' },
-      h('a', { class: 'brand', href: href('home'), 'aria-label': 'GTA VI Collectibles home' }, brandMark(30),
-        h('span', { class: 'brand-text' }, h('span', { class: 'brand-name', text: 'Collectibles' }), h('span', { class: 'brand-sub', text: 'for GTA VI · unofficial' }))),
+      h('a', { class: 'brand', href: href('home'), 'aria-label': 'atlasVI home' },
+        h('span', { class: 'brand-text' },
+          h('img', { class: 'brand-wordmark', src: 'img/brand/logo-wordmark.svg', alt: 'atlasVI', width: '357', height: '90' }),
+          h('span', { class: 'brand-sub', text: 'GTA VI companion · unofficial' }))),
       BUILD_INFO.env !== 'production' && h('span', { class: 'env-badge', text: BUILD_INFO.env })),
     view,
     h('nav', { class: 'tabbar', 'aria-label': 'Main' }, tabs),
@@ -91,7 +93,7 @@ async function start() {
       window.scrollTo(0, 0);
     }
     current.update?.(route);
-    document.title = `${current.title} · GTA VI Collectibles (unofficial)`;
+    document.title = `${current.title} · atlasVI`;
   });
 }
 

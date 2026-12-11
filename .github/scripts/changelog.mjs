@@ -55,13 +55,16 @@ const releasedAs = (ref) => { // same as released() in app-version.sh
 // Pull requests merged in a range, oldest first. The same work can be merged
 // twice (straight to main, then into staging too); both merges bring in the
 // same branch tip, so it is listed once, under the release that shipped it first.
-const MERGE = /^Merge pull request #(\d+) from [^/\s]+\/(feature|improve|fix)\/\S+$/;
+const MERGE = /^Merge pull request #(\d+) from [^/\s]+\/([^/\s]+)\/\S+$/;
 // feature/ pull requests that turned out to be polish, listed under Improved.
 // Merge commits can't be renamed, so this list does it. IMPROVED_PRS
 // (comma-separated) replaces it.
 const IMPROVED_PRS = new Set((process.env.IMPROVED_PRS ?? '')
   .split(',').map((s) => Number(s.trim())).filter(Boolean));
 const SECTION = { feature: 'new', improve: 'improved', fix: 'fixed' };
+// Pull requests whose branch couldn't follow the naming (session push limits
+// gave them claude/... branches). Listed here so their notes still appear.
+const SECTION_BY_PR = { 41: 'new', 64: 'new' };
 const seen = new Set();
 const any = (c) => c.new.length || c.improved.length || c.fixed.length;
 const changesIn = (range) => {
@@ -76,7 +79,8 @@ const changesIn = (range) => {
     const title = body.split('\n').map((l) => l.trim()).find(Boolean);
     if (!title) continue;
     const pr = Number(m[1]);
-    const section = m[2] === 'feature' && IMPROVED_PRS.has(pr) ? 'improved' : SECTION[m[2]];
+    const section = SECTION_BY_PR[pr] ?? (m[2] === 'feature' && IMPROVED_PRS.has(pr) ? 'improved' : SECTION[m[2]]);
+    if (!section) continue; // chore/ and other branches stay out of the notes
     out[section].push({ title, pr });
   }
   return out;

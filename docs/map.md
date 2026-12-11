@@ -25,7 +25,7 @@ To update the tiles, change the commit and tile `id` in `leonida.json` (a new fo
 - One marker per catalog spawn with coordinates. Several spawns of one car share its single completion state. Main spots are large sunset pins, alternates are smaller outlined pins, and delivered spots are teal with a check, so state is shown by shape and icon as well as colour.
 - Current positions are GTADB **landmark** positions (the business the guides name), labelled "At landmark" in the app. They are not exact parking spots. When a spot is checked in-game, record `precision: "exact"` with its own source.
 - Spots without coordinates get no marker. The List panel names the cars with no position.
-- Controls: pinch, drag and wheel zoom, 44px +/− buttons, Hide delivered, a filter chip per collection, the List panel (an accessible fallback that keyboard users can also use), Enter or Space on a focused marker, and `#/map?spot=<spawn id>` deep links (used by "Show landmark on map" in a car's details).
+- Controls: pinch, drag and wheel zoom, 44px +/− buttons, Hide delivered and Services toggles (Services shows non-collectible supporting locations such as Wyman's scrapyard and Kenton's shop with their related collection; saved under the `places` map preference), an All collections chip that sits first and never scrolls away, a filter chip per collection, the List panel (an accessible fallback that keyboard users can also use), Enter or Space on a focused marker, and `#/map?spot=<spawn id>` deep links (used by "Show landmark on map" in a car's details).
 
 ## Known limits
 

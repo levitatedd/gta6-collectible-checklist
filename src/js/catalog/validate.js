@@ -189,6 +189,8 @@ export function validateCatalog(index, collections, places = null) {
     if (!ID_RE.test(g.id || '') || !isStr(g.title)) errors.push(`${p}: needs an id and title`);
     if (!Array.isArray(g.members) || !g.members.length || g.members.some((r) => !itemIds.has(r) && !groupRefs.has(r))) errors.push(`${p}: members must be items, collections or collection/group refs`);
     if (g.required !== null && !(Number.isInteger(g.required) && g.required > 0)) errors.push(`${p}: required must be a positive integer or null`);
+    if (g.unit !== undefined && g.unit !== 'items' && g.unit !== 'groups') errors.push(`${p}: unit must be items or groups`);
+    if (g.unit === 'groups' && (g.members || []).some((r) => !/^[a-z0-9-]+\/[a-z0-9-]+$/.test(r) || !groupRefs.has(r))) errors.push(`${p}: a groups goal lists "<collection id>/<group id>" members only`);
     if (!['confirmed', 'reported', 'unknown'].includes(g.status)) errors.push(`${p}: status must be confirmed, reported or unknown`);
     if (!Array.isArray(g.sources) || !g.sources.length || g.sources.some((r) => !/^[a-z0-9-]+\/[a-z0-9-]+$/.test(r) || !all.some((c) => r === `${c.id}/${r.split('/')[1]}` && (c.sources || []).some((s) => s.id === r.split('/')[1])))) errors.push(`${p}: sources must be "<collection id>/<source id>" refs`);
   }

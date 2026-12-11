@@ -34,6 +34,8 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.waitForSelector('dialog.sheet[open]');
   check('sub-steps persist across reloads', (await page.getAttribute('.sheet .step-tick[data-step="tc-all-scans--reef"]', 'aria-pressed')) === 'true');
   await page.keyboard.press('Escape');
+  // Closing the sheet steps back to the list; wait for that before navigating on.
+  await page.waitForFunction((l) => location.hash === l, LIST);
 
   // Collection-level availability, items with no marker and no locations.
   await page.waitForSelector('.view-collection');
@@ -66,7 +68,9 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.goto(page.url().replace(/#.*/, '#/'));
   await page.waitForSelector('[data-goal="goal-fixture"]');
   const goal = await page.textContent('[data-goal="goal-fixture"]');
-  check('a cross-collection goal shows its target and member count', goal.includes('0 of 2 needed') && goal.includes('4 count towards it') && goal.includes('Reported'), goal);
+  check('a cross-collection goal shows its target and member count', goal.includes('0 of 2 needed') && goal.includes('4 items count towards it') && goal.includes('Reported'), goal);
+
+  check('a goal can count whole sets', (await page.textContent('[data-goal="goal-fixture-sets"]')).includes('0 of 1 sets needed'));
 
   // Edition-exclusive collections can be hidden everywhere.
   await page.goto(page.url().replace(/#.*/, '#/settings'));

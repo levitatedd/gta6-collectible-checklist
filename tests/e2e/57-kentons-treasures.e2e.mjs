@@ -63,4 +63,23 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   check('late sets show their chapter', (await desk.textContent('.sheet')).includes('3'));
   await shot(desk, 'kentons-treasures-desktop-1280-sheet');
   await desk.context().close();
+  // The 100% goal counts whole sets: 5 of the 7.
+  const home = await newPage({ width: 402, scale: 2, hash: '#/' });
+  await home.waitForSelector('[data-goal="kentons-sets-100"]');
+  const goalText = async () => home.textContent('[data-goal="kentons-sets-100"]');
+  check('Home shows the sets goal as 0 of 5 sets, 7 count, reported', (await goalText()).includes('0 of 5 sets needed') && (await goalText()).includes('7 sets count towards it') && (await goalText()).includes('Reported'), await goalText());
+  await home.evaluate(() => {
+    const k = Object.keys(localStorage).find((x) => x.endsWith('.progress')) || 'gta6cc.production.progress';
+    const r = JSON.parse(localStorage.getItem(k) || '{"schema":1,"items":{}}');
+    const at = new Date().toISOString();
+    for (const id of ['golden-pendant', 'golden-chalice', 'ancient-snuff-box', 'ceremonial-spoon', 'battered-doubloon']) r.items[`kt-etica-laxa-${id}`] = { done: true, at };
+    r.items['kt-noche-dragon-pipe'] = { done: true, at };
+    localStorage.setItem(k, JSON.stringify(r));
+  });
+  await home.reload();
+  await home.waitForSelector('[data-goal="kentons-sets-100"]');
+  check('a complete set counts; a partial set does not', (await goalText()).includes('1 of 5 sets needed'), await goalText());
+  await home.locator('[data-goal="kentons-sets-100"]').scrollIntoViewIfNeeded();
+  await shot(home, 'kentons-treasures-phone-402-goal');
+  await home.context().close();
 }

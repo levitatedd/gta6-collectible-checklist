@@ -18,5 +18,29 @@
    "file": "collections/underwater-discoveries.json"
   }
  ],
- "places": "places.json"
+ "places": "places.json",
+ "goals": [
+  {
+   "id": "kentons-sets-100",
+   "title": "Kenton's sets for 100%",
+   "unit": "groups",
+   "members": [
+    "kentons-treasures/noche",
+    "kentons-treasures/etica-laxa",
+    "kentons-treasures/cinco-torres",
+    "kentons-treasures/lujuriosa",
+    "kentons-treasures/santa-sierra",
+    "kentons-treasures/bobcat",
+    "kentons-treasures/belpoint"
+   ],
+   "required": 5,
+   "status": "reported",
+   "note": "Guides report that completing any 5 of Kenton's 7 treasure sets counts towards 100% completion. A set counts once all its pieces are recovered.",
+   "sources": [
+    "kentons-treasures/keengamer-kenton",
+    "kentons-treasures/powerpyx-kenton",
+    "kentons-treasures/gtaboss"
+   ]
+  }
+ ]
 }

@@ -65,14 +65,12 @@ export function openSheet(item, { progress, onToggle, onClose, mapHref }) {
           (s.conflicts || []).map((t) => h('p', { class: 'spawn-meta warn', text: `Conflict: ${t}` })),
           mapAction(s, mapHref),
           all ? stepTick(progress, s.id, `Found this ${noun.one}`) : null,
-          h('p', { class: 'spawn-meta spawn-verify', text: s.verifiedInGame ? 'Checked in-game.' : 'Not yet checked in-game.' }),
-          h('p', { class: 'spawn-meta' }, 'Reported by: ', s.sources.map((id) => c.sourceById.get(id)?.publisher || id).join(', '))))) : h('p', { class: 'muted', text: `No ${noun.many} known yet.` }),
+          h('p', { class: 'spawn-meta spawn-verify', text: s.verifiedInGame ? 'Checked in-game.' : 'Not yet checked in-game.' })))) : h('p', { class: 'muted', text: `No ${noun.many} known yet.` }),
         (item.conflicts || []).length ? h('div', { class: 'card conflicts-inline' }, item.conflicts.map((t) => h('p', { class: 'warn', text: `Guides disagree: ${t}` }))) : null,
         item.notes.length ? [h('h3', { text: 'Notes' }), h('ul', { class: 'notes' }, item.notes.map((t) => h('li', { text: t })))] : null,
-        h('h3', { text: 'Sources' }),
-        h('ul', { class: 'sources' }, item.sources.map((id) => c.sourceById.get(id)).filter(Boolean).map((s) => h('li', {},
-          h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, `${s.publisher}: ${s.title}`),
-          s.retrieved ? null : h('span', { class: 'muted', text: ' (not compared yet)' })))),
+        // Guide names and links live in Settings › Sources (#23); the sheet
+        // keeps only the confidence signals above.
+        h('p', { class: 'fineprint sheet-sources' }, 'Guides and credits for this list are in ', h('a', { href: '#/settings?section=sources', dataset: { sourcesLink: '' } }, 'Settings › Sources'), '.'),
       );
     }
     set(actions, toggleButton(item, progress, { compact: false, onToggle: (it) => { onToggle(it); render(); } }));

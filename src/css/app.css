@@ -574,3 +574,24 @@ details > summary::-webkit-details-marker { color: var(--muted); }
 .map-wrap { isolation: isolate; }
 /* Leaflet 1.9 blends tiles with plus-lighter, which leaves light hairlines on our opaque JPEG tiles. */
 .map-canvas.leaflet-container img.leaflet-tile { mix-blend-mode: normal; }
+
+/* Settings › Sources (#23): required credits always visible, the full guide
+   list behind one disclosure. */
+.credits-required p { margin: 0 0 6px; font-size: 13px; }
+.credits-required p:last-child { margin-bottom: 0; }
+.credits-required a { color: var(--sun); }
+.sources-details { margin-top: 10px; padding: 0 16px; }
+.sources-details > summary {
+  display: flex; align-items: center; gap: 12px; min-height: 56px; cursor: pointer; font-weight: 700; list-style: none;
+}
+.sources-details .summary-text { display: flex; flex-direction: column; min-width: 0; padding: 8px 0; }
+.sources-details .summary-count { font-size: 12px; font-weight: 600; color: var(--muted); }
+.sources-details > summary::-webkit-details-marker { display: none; }
+.sources-details > summary::after { content: "Show"; margin-left: auto; flex: none; font-size: 13px; color: var(--sun); }
+.sources-details[open] > summary::after { content: "Hide"; }
+.sources-details > summary:focus-visible { outline: none; box-shadow: var(--focus); border-radius: 10px; }
+.sources-details > .prose { padding-bottom: 14px; }
+.source-group h3 { margin: 14px 0 4px; }
+.sheet-sources { margin-top: 18px; }
+.sheet-sources a { color: var(--sun); }
+.sources-details { scroll-margin-top: calc(var(--appbar-h) + var(--safe-top) + 12px); }

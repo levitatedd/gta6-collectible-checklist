@@ -4,12 +4,12 @@ const LIST = '#/checklist/randys-wish-list';
 
 export default async function ({ page: newPage, check, shot, noHorizontalOverflow, smallTargets, origin }) {
   const page = await newPage({ width: 402, scale: 2 });
-  await page.waitForSelector('.collection-card');
-  check('Home shows the collection with 22 to go', (await page.textContent('.collection-card .collection-meta')) === '22 cars to go');
+  await page.waitForSelector('.collection-card[data-collection="randys-wish-list"]');
+  check('Home shows the collection with 22 to go', (await page.textContent('[data-collection="randys-wish-list"] .collection-meta')) === '22 cars to go');
   check('Home labels totals as reported by guides', (await page.textContent('.fineprint')).includes('not been confirmed in-game'));
   await shot(page, 'phone-402-home');
 
-  await page.click('.collection-card');
+  await page.click('.collection-card[data-collection="randys-wish-list"]');
   await page.waitForSelector('.view-collection .item');
   check('collection opens from Home', page.url().endsWith(LIST));
   check('Checklist tab is current inside a collection', (await page.getAttribute('.tab[data-tab="checklist"]', 'aria-current')) === 'page');
@@ -100,7 +100,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.click('.tab[data-tab="settings"]');
   await page.click('#show-spoilers');
   await page.click('.tab[data-tab="checklist"]');
-  await page.click('.collection-card');
+  await page.click('.collection-card[data-collection="randys-wish-list"]');
   await page.waitForSelector('.view-collection .item');
   check('Show spoilers reveals every name', (await page.$$eval('.item-name.is-hidden', (e) => e.length)) === 0);
 
@@ -110,15 +110,15 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.waitForSelector('dialog.dialog[open]');
   await page.click('dialog.dialog button[value="cancel"]');
   await page.click('.tab[data-tab="home"]');
-  check('cancelling reset keeps progress', (await page.textContent('.collection-card .collection-meta')) === '20 cars to go');
+  check('cancelling reset keeps progress', (await page.textContent('[data-collection="randys-wish-list"] .collection-meta')) === '20 cars to go');
   await page.click('.tab[data-tab="settings"]');
   await page.click('[data-reset="randys-wish-list"]');
   await page.click('dialog.dialog button[value="ok"]');
   await page.waitForSelector('.toast-action');
   await page.click('.tab[data-tab="home"]');
-  check('confirmed reset clears progress', (await page.textContent('.collection-card .collection-meta')) === '22 cars to go');
+  check('confirmed reset clears progress', (await page.textContent('[data-collection="randys-wish-list"] .collection-meta')) === '22 cars to go');
   await page.click('.toast-action');
-  check('reset can be undone', (await page.textContent('.collection-card .collection-meta')) === '20 cars to go');
+  check('reset can be undone', (await page.textContent('[data-collection="randys-wish-list"] .collection-meta')) === '20 cars to go');
   check('no console or CSP errors', page.errors.length === 0, page.errors.join(' | '));
   await page.context().close();
 

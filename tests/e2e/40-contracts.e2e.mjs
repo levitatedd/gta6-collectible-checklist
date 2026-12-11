@@ -38,11 +38,12 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   // Collection-level availability, items with no marker and no locations.
   await page.waitForSelector('.view-collection');
   check('collection availability badges show on the collection', (await page.textContent('.collection-summary')).includes('From chapter 2') && (await page.textContent('.collection-summary')).includes('Test Edition'));
-  await page.goto(page.url().replace(/#.*/, `${LIST}/tc-reward`));
-  await page.waitForSelector('dialog.sheet[open]');
-  check('an item with no locations says so', (await sheet()).includes('No scans known yet.'));
-  check('an item can use a subset of stages', (await page.$$eval('.sheet .step-tick', (e) => e.map((x) => x.dataset.step))).join() === 'tc-reward::collected');
-  await page.keyboard.press('Escape');
+  // A fresh page: closing a sheet steps back in history, which would race a hash change.
+  const reward = await newPage({ width: 402, base: '/fixture/', hash: `${LIST}/tc-reward` });
+  await reward.waitForSelector('dialog.sheet[open]');
+  check('an item with no locations says so', (await reward.textContent('.sheet')).includes('No scans known yet.'));
+  check('an item can use a subset of stages', (await reward.$$eval('.sheet .step-tick', (e) => e.map((x) => x.dataset.step))).join() === 'tc-reward::collected');
+  await reward.context().close();
 
   // Reset clears sub-steps too.
   await page.goto(page.url().replace(/#.*/, '#/settings'));
@@ -73,7 +74,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.click('label[for="hide-editions"]');
   await page.goto(page.url().replace(/#.*/, '#/checklist'));
   await page.waitForSelector('.view .grid');
-  check('hiding edition exclusives removes the collection from the checklist', (await page.$('[data-collection="test-contracts"]')) === null && (await page.textContent('.view')).includes('1 edition-exclusive collection is hidden'));
+  check('hiding edition exclusives removes the collection from the checklist', (await page.$('[data-collection="test-contracts"]')) === null && (await page.textContent('.view')).match(/\d+ edition-exclusive collections? (is|are) hidden/) !== null);
   await page.goto(page.url().replace(/#.*/, '#/'));
   await page.waitForSelector('.view-home');
   check('… and from Home', (await page.$('[data-collection="test-contracts"]')) === null);

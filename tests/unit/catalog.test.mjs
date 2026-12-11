@@ -82,7 +82,7 @@ test('a retired ID cannot still be in use, and its replacement must exist', () =
 test('the index links items, spawns, sources and replacements', () => {
   const c = randy();
   c.retired = [{ id: 'rwl-old-name', replacedBy: c.items[0].id, reason: 'renamed' }];
-  const cat = indexCatalog(index, { 'randys-wish-list': c });
+  const cat = indexCatalog(index, { ...JSON.parse(JSON.stringify(collections)), 'randys-wish-list': c });
   const item = cat.items.get(c.items[0].id);
   assert.equal(item.collection.id, 'randys-wish-list');
   assert.equal(cat.spawns.get(item.spawns[0].id).item, item);

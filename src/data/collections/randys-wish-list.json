@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "id": "randys-wish-list",
- "revision": 3,
+ "revision": 4,
  "updated": "2026-12-10",
  "category": "vehicles",
  "title": "Randy's Wish List",
@@ -109,7 +109,8 @@
    "title": "GTA 6 rare cars (Randy's WANTED board)",
    "url": "https://meowdb.com/gta6/rare-cars",
    "retrieved": "2026-12-10",
-   "note": "Used for list membership only. NiaDB asks for a credit link when its data is used."
+   "note": "Used for list membership only. NiaDB asks for a credit link when its data is used.",
+   "credit": true
   },
   {
    "id": "gtaforever",

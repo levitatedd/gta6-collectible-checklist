@@ -649,7 +649,7 @@ details > summary::-webkit-details-marker { color: var(--muted); }
 .stats-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
 .coverage-list { list-style: none; margin: 12px 0 10px; padding: 0; display: grid; gap: 6px; }
 .coverage-list .setting-title { display: inline; }
-#coverage { scroll-margin-top: 96px; }
+#coverage { scroll-margin-top: calc(var(--appbar-h) + var(--safe-top) + 12px); }
 @media (max-width: 340px) {
   .stat-card { flex-direction: column; align-items: flex-start; }
 }

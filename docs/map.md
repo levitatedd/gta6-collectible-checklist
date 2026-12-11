@@ -29,5 +29,5 @@ To update the tiles, change the commit and tile `id` in `leonida.json` (a new fo
 
 ## Known limits
 
-- 126 of 316 catalog locations have a position (40%): GTADB landmarks (`landmark` at the named place, `area` for a street or nearby place) plus 20 `area` positions we derived from guide directions on the base map (source `atlasvi-derived`). Most dive sites still have none. See [map-coverage.md](map-coverage.md) for the per-collection audit and `node tools/map-coverage.mjs` for current numbers.
+- 230 of 316 catalog locations have a position (73%): GTADB landmarks (`landmark` at the named place, `area` for a street or nearby place) plus `area` positions we derived ourselves (source `atlasvi-derived`), mostly by matching PowerPyx's in-game map screenshots to the base map (`tools/map-register.py`). Every dive site is mapped. See [map-coverage.md](map-coverage.md) for the per-collection audit and `node tools/map-coverage.mjs` for current numbers.
 - Tile coverage and accuracy are GTADB's. Report problems upstream.

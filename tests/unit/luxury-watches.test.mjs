@@ -56,11 +56,11 @@ test('the missable stranger encounter is flagged permanent; nothing defaults to 
   for (const it of c.items) if (it.availability) assert.ok(it.availability.sources.length, it.id);
 });
 
-test('markers only at cited GTADB landmarks', () => {
+test('markers only at cited GTADB landmarks or our own screenshot matches (#60)', () => {
   const placed = spawns.filter((s) => s.coords);
-  assert.deepEqual(placed.map((s) => s.coords.sourceRef).sort(), ['L118', 'L121', 'L137', 'L1690', 'L3078', 'L4156', 'L4698', 'L4717', 'L6211', 'L875']);
+  assert.deepEqual(placed.filter((s) => s.coords.source === 'gtadb-landmarks').map((s) => s.coords.sourceRef).sort(), ['L118', 'L121', 'L137', 'L1690', 'L3078', 'L4156', 'L4698', 'L4717', 'L6211', 'L875']);
   for (const s of placed) {
-    assert.equal(s.coords.source, 'gtadb-landmarks');
+    if (s.coords.source !== 'gtadb-landmarks') assert.deepEqual([s.coords.source, s.coords.sourceRef], ['atlasvi-derived', 'powerpyx'], s.id);
     assert.ok(['landmark', 'area'].includes(s.coords.precision), s.id);
   }
 });

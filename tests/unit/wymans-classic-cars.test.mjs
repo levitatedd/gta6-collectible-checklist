@@ -59,15 +59,16 @@ test('every car, wreck and claim is cited, and nothing claims in-game verificati
   }
 });
 
-test('markers sit only on cited GTADB landmarks; other wrecks have no position', () => {
+test('markers sit on cited GTADB landmarks or our own screenshot matches (#60); every wreck has a position', () => {
   const mapped = c.items.flatMap((it) => it.spawns).filter((s) => s.coords);
-  assert.deepEqual(mapped.map((s) => s.coords.sourceRef).sort(), ['L1268', 'L3434', 'L3956', 'L406', 'L4811', 'L512', 'L5270', 'L776', 'L91', 'L967']);
+  const gtadb = mapped.filter((s) => s.coords.source === 'gtadb-landmarks');
+  assert.deepEqual(gtadb.map((s) => s.coords.sourceRef).sort(), ['L1268', 'L3434', 'L3956', 'L406', 'L4811', 'L512', 'L5270', 'L776', 'L91', 'L967']);
   for (const s of mapped) {
-    assert.equal(s.coords.source, 'gtadb-landmarks', s.id);
+    if (s.coords.source !== 'gtadb-landmarks') assert.deepEqual([s.coords.source, s.coords.sourceRef, s.coords.precision], ['atlasvi-derived', 'powerpyx-wyman', 'area'], s.id);
     assert.ok(['landmark', 'area'].includes(s.coords.precision), s.id);
     assert.ok(s.coords.landmark, s.id);
   }
-  assert.equal(c.items.flatMap((it) => it.spawns).filter((s) => !s.coords).length, 5);
+  assert.equal(c.items.flatMap((it) => it.spawns).filter((s) => !s.coords).length, 0);
 });
 test("Wyman's scrapyard is a place, not a collectible", () => {
   const p = places.places.find((x) => x.id === 'wymans-world-auto-salvage');

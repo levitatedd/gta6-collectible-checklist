@@ -19,7 +19,7 @@
 
 atlasVI is designed to sit beside your game, not get in the way of it. Find collectibles on an interactive map, follow concise location guides, check off what you have found and see what remains. No account is required; progress stays in your browser and survives normal website updates.
 
-> **Release status:** the initial release is being prepared on staging. The features and screenshots below describe the development preview; production availability follows the verified release. Map coverage is actively being expanded.
+> **Map coverage is still growing.** Some collectibles have only an approximate position or no map position yet. Use the location hints until coverage improves.
 
 ## Features
 
@@ -37,7 +37,7 @@ atlasVI is designed to sit beside your game, not get in the way of it. Find coll
   <img src="docs/screenshots/phone-402-map-card.png" alt="Mobile interactive map and location details (earlier development build)" width="245">
 </p>
 
-## Collections in the development preview
+## Collections
 
 | Collection | What you track |
 | --- | --- |
@@ -55,7 +55,7 @@ Catalog entries and mapped locations are continually refined. Reported totals ar
 
 ## Roadmap
 
-- [Map coordinate coverage and research (#60)](https://github.com/levitatedd/gta6-collectible-checklist/issues/60) — initial release gate.
+- [Map coordinate coverage and research (#60)](https://github.com/levitatedd/gta6-collectible-checklist/issues/60) — ongoing after the initial release.
 - [Installable PWA and offline support (#9)](https://github.com/levitatedd/gta6-collectible-checklist/issues/9) — first planned post-release feature.
 - [Multiple playthrough profiles (#10)](https://github.com/levitatedd/gta6-collectible-checklist/issues/10).
 - [Optional Google sign-in (#54)](https://github.com/levitatedd/gta6-collectible-checklist/issues/54), [cross-device sync (#55)](https://github.com/levitatedd/gta6-collectible-checklist/issues/55) and [offline reconciliation (#56)](https://github.com/levitatedd/gta6-collectible-checklist/issues/56).

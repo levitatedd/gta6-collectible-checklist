@@ -1,4 +1,30 @@
 {
  "sources": [],
- "places": []
+ "places": [
+  {
+   "id": "wymans-world-auto-salvage",
+   "kind": "service",
+   "name": "Wyman's World Auto Salvage",
+   "area": "Capri",
+   "region": null,
+   "hint": "Wyman's scrapyard. Pick up restored cars here; unregistered ones wait here too.",
+   "collections": [
+    "wymans-classic-cars"
+   ],
+   "sources": [
+    "pushsquare-wyman",
+    "gameshedge",
+    "gtadb-landmarks"
+   ],
+   "coords": {
+    "system": "leonida-m",
+    "x": -5974.9,
+    "y": -172.7,
+    "precision": "landmark",
+    "landmark": "Wyman's World Auto Salvage Co., Mariana County",
+    "source": "gtadb-landmarks",
+    "sourceRef": "L1494"
+   }
+  }
+ ]
 }

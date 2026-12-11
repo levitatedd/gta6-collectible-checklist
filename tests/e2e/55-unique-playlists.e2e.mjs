@@ -22,7 +22,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     const sheet = () => page.textContent('.sheet');
     check(`${tag}: the sheet asks for all four flyers`, (await sheet()).includes('Find all 4 posters · 0 found'));
     check(`${tag}: the Jack of Hearts flyer shows its Chapter 3 gate`, /chapter 3/i.test(await page.textContent(`.sheet .spawn[data-spawn="${JACK}"]`)));
-    check(`${tag}: a landmark flyer offers "Show poster"`, ((await page.textContent(`.sheet .spawn[data-spawn="${JACK}"] a.btn-map`)) || '').trim() === 'Show poster');
+    check(`${tag}: a landmark flyer offers "Show Approx. Location On Map"`, ((await page.textContent(`.sheet .spawn[data-spawn="${JACK}"] a.btn-map`)) || '').trim() === 'Show Approx. Location On Map');
     check(`${tag}: a flyer without a position says so`, (await page.textContent(`.sheet .spawn[data-spawn="${ZOLA}"]`)).includes('No map position yet')
       && (await page.$(`.sheet .spawn[data-spawn="${ZOLA}"] a.btn-map`)) === null);
 
@@ -57,7 +57,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     await page.click(`.sheet a.btn-map[data-map-action="${JACK}"]`);
     await page.waitForSelector('.map-card:not([hidden])');
     check(`${tag}: the map card names the flyer's place`, (await page.textContent('.map-card')).includes('Jack of Hearts'));
-    check(`${tag}: the map card says the position is approximate`, (await page.textContent('.map-card .map-action-note')).includes('Approximate'));
+    check(`${tag}: the map card says the position is approximate`, (await page.textContent('.map-card .map-action-note')).includes('Approx. location'));
     await shot(page, `unique-playlists-${tag}-map`);
     check(`${tag}: no console or CSP errors`, page.errors.length === 0, page.errors.join(' | '));
     await page.context().close();

@@ -37,7 +37,7 @@ Required fields are listed in [catalog.md](catalog.md). These are the optional f
 |---|---|
 | `icon` | Item and marker icon: `car`, `watch`, `music`, `book`, `treasure`, `dive`, `poster` or `target` (default). |
 | `kicker` | Small label above the collection title, e.g. "Vehicle collection". Defaults to "Collection". |
-| `mapAction` | Label of the map button on each location, at most 24 characters. Defaults to `Show <itemNoun.one>`, so set `itemNoun` well (for example "Show watch" or "Show wreck"). |
+| `mapAction` | Retired by #65 and ignored by the app. Still accepted (at most 24 characters) so existing files validate. The map button wording now comes from each location's `coords.precision` (see UI conventions). |
 | `locationNoun` | What a location is called: `{ "one": "spot", "many": "spots" }` by default. Use "scan", "poster", "site" and so on. |
 | `completion` | Already required. The verbs are per collection: `{ "label": "Unlocked", "action": "Mark unlocked", "undoAction": "Mark not unlocked" }`, "Read", "Scanned" and so on. |
 | `total` | Already required. `status: "reported"` is always shown as unconfirmed, and if `count` differs from the number of items, both are shown. |
@@ -118,7 +118,12 @@ For targets that span collections, such as "30 of 34 reading items count for 100
 
 ## UI conventions (handled by shared code)
 
-- Each location with a position gets a prominent **Show <thing>** button (teal, 48px tall). Its precision sits beside it: "Exact" or "Approximate" with a short reason. Without a position it says "No map position yet". Don't add other map links.
+- Each location with a position gets one prominent teal map button (48px tall), worded the same in every collection and derived only from `coords.precision` (#65):
+  - `exact` → **Show Location On Map**
+  - `landmark`, `area`, or anything else → **Show Approx. Location On Map** (unknown precision is treated as approximate)
+  - `coords: null` → no button, just "No map position yet".
+  No extra precision sentence sits beside the button, and the sheet doesn't repeat "Not yet checked in-game" on every spot; `verifiedInGame` stays in the data. So set `precision` honestly: `exact` only for the spot itself, never just because a landmark is named. Don't add other map links.
+- The map card shows a short "Exact location" or "Approx. location" badge (tooltip gives the reason).
 - The map focuses the chosen marker. When you arrive from inside the app, the card's **Back** returns to the details.
 - Sources: guide names and links live under Settings › Sources (#23), not in detail sheets. Sheets keep the confidence signal (number of guides, "Not yet checked in-game", conflicts).
 - Spoilers: `spoiler: true` items stay hidden until revealed. Keep hints spoiler-safe. #6 adds finer controls.

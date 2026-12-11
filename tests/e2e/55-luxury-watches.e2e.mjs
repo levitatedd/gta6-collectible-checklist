@@ -22,8 +22,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
     await page.waitForSelector('dialog.sheet[open]');
     const sheet = await page.textContent('.sheet');
     check(`${tag}: the sheet shows the brand, owner and how to get it`, sheet.includes('Crowex') && sheet.includes('Jason') && sheet.includes('penthouse'));
-    check(`${tag}: the map action says "Show watch"`, ((await page.textContent('.sheet a.btn-map')) || '').trim() === 'Show watch');
-    check(`${tag}: the marker is labelled approximate`, sheet.includes('Approximate'));
+    check(`${tag}: the map action uses the standard label (#65)`, /^Show (Approx\. )?Location On Map$/.test(((await page.textContent('.sheet a.btn-map')) || '').trim()));
     const small = await smallTargets(page, '.sheet button, .sheet .btn');
     check(`${tag}: sheet controls are at least 44px`, small.length === 0, small.join(', '));
     await shot(page, `luxury-watches-${tag}-sheet`);

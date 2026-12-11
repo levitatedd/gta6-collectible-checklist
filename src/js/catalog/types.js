@@ -33,7 +33,6 @@ export const stageKey = (itemId, stageId) => `${itemId}::${stageId}`;
 
 export const itemIcon = (c) => c.icon || 'target';
 export const locationNoun = (c) => c.locationNoun || { one: 'spot', many: 'spots' };
-export const mapActionLabel = (c) => c.mapAction || `Show ${c.itemNoun.one}`;
 export const subtitleOf = (item) => item.manufacturer ?? item.subtitle ?? null;
 
 // Stages that apply to an item: the collection's stages, or the subset it names.
@@ -47,14 +46,25 @@ export function progressKeys(c) {
   return c.items.flatMap((it) => [it.id, ...stagesOf(it).map((s) => stageKey(it.id, s.id)), ...(it.locationRule === 'all' ? it.spawns.map((s) => s.id) : [])]);
 }
 
-// One line on how far to trust a map position, worded for the collectible.
+// Whether a position marks the spot itself. Only `exact` does; `landmark`,
+// `area` and anything unknown are treated as approximate (#65).
+export const isExactPosition = (coords) => coords?.precision === 'exact';
+
+// The map button on a location, the same for every collection (#65). The
+// wording comes only from coords.precision, never from the collectible type
+// or from in-game verification, so newly mapped spots label themselves.
+export function mapActionLabel(spawn) {
+  if (!spawn?.coords) return null;
+  return isExactPosition(spawn.coords) ? 'Show Location On Map' : 'Show Approx. Location On Map';
+}
+
+// A short tooltip on how far to trust a map position.
 export function precisionNote(spawn) {
-  const noun = spawn.item?.collection?.itemNoun?.one || 'item';
   switch (spawn.coords?.precision) {
-    case 'exact': return spawn.verifiedInGame ? 'Exact position, checked in-game' : 'Exact position reported';
-    case 'landmark': return `Approximate: marker is on the landmark, the ${noun} is nearby`;
-    case 'area': return `Approximate: rough area only`;
-    default: return 'No map position yet';
+    case 'exact': return 'Exact position';
+    case 'landmark': return 'Approximate: marked at a nearby landmark';
+    case 'area': return 'Approximate: rough area only';
+    default: return spawn.coords ? 'Approximate position' : 'No map position yet';
   }
 }
 

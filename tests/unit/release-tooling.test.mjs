@@ -78,3 +78,20 @@ test('What\'s new lists feature and fix PRs by release and hides chores', () => 
   const main = r.notes('main');
   assert.equal(main.upcoming, null);
 });
+
+test('What\'s new lists a merge with a custom "Merge PR #N:" subject through SECTION_BY_PR', () => {
+  const r = repo();
+  r.pull('chore/5-version', 'Add version tooling', 'VERSION', '0.1.0');
+  r.git('checkout', '-q', '-B', 'claude/map-filter', 'staging');
+  r.commit();
+  r.git('checkout', '-q', 'staging');
+  // PR #73 is listed in SECTION_BY_PR as improved; #74 is not, so it stays out.
+  r.git('merge', '-q', '--no-ff', '-m', 'Merge PR #73: Clearer map filter', '-m', 'Clearer map filter', 'claude/map-filter');
+  r.git('checkout', '-q', '-B', 'claude/other', 'staging');
+  r.commit();
+  r.git('checkout', '-q', 'staging');
+  r.git('merge', '-q', '--no-ff', '-m', 'Merge PR #74: Unlisted', '-m', 'Unlisted', 'claude/other');
+  const up = r.notes('staging').upcoming;
+  assert.deepEqual(up.improved.map((c) => c.title), ['Clearer map filter']);
+  assert.deepEqual([...up.new, ...up.fixed], []);
+});

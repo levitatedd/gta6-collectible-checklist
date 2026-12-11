@@ -56,6 +56,9 @@ const releasedAs = (ref) => { // same as released() in app-version.sh
 // twice (straight to main, then into staging too); both merges bring in the
 // same branch tip, so it is listed once, under the release that shipped it first.
 const MERGE = /^Merge pull request #(\d+) from [^/\s]+\/([^/\s]+)\/\S+$/;
+// Merges given a custom subject ("Merge PR #73: <title>") carry no branch prefix,
+// so they are listed only through SECTION_BY_PR.
+const MERGE_PR = /^Merge PR #(\d+):/;
 // feature/ pull requests that turned out to be polish, listed under Improved.
 // Merge commits can't be renamed, so this list does it. IMPROVED_PRS
 // (comma-separated) replaces it.
@@ -64,7 +67,7 @@ const IMPROVED_PRS = new Set((process.env.IMPROVED_PRS ?? '')
 const SECTION = { feature: 'new', improve: 'improved', fix: 'fixed' };
 // Pull requests whose branch couldn't follow the naming (session push limits
 // gave them claude/... branches). Listed here so their notes still appear.
-const SECTION_BY_PR = { 41: 'new', 64: 'new', 67: 'improved' };
+const SECTION_BY_PR = { 41: 'new', 64: 'new', 67: 'improved', 68: 'improved', 73: 'improved' };
 const seen = new Set();
 const any = (c) => c.new.length || c.improved.length || c.fixed.length;
 const changesIn = (range) => {
@@ -72,7 +75,7 @@ const changesIn = (range) => {
   const log = tryGit('log', '--merges', '--reverse', '--format=%P%x1f%s%x1f%b%x1e', range) || '';
   for (const entry of log.split('\x1e')) {
     const [parents = '', subject = '', body = ''] = entry.trim().split('\x1f');
-    const m = MERGE.exec(subject.trim());
+    const m = MERGE.exec(subject.trim()) ?? MERGE_PR.exec(subject.trim());
     const tip = parents.trim().split(' ')[1];
     if (!m || !tip || seen.has(tip)) continue;
     seen.add(tip);

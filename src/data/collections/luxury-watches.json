@@ -58,7 +58,7 @@
  ],
  "sources": [
   {
-   "id": "beebom",
+   "id": "beebom-watches",
    "publisher": "Beebom",
    "title": "All GTA 6 Luxury Watches and Where to Find Them",
    "url": "https://beebom.com/gta-6-luxury-watches-locations/",
@@ -96,7 +96,7 @@
    "note": "Work in progress (29 of 34) when retrieved; gives counties only."
   },
   {
-   "id": "niadb",
+   "id": "niadb-watches",
    "publisher": "NiaDB",
    "title": "GTA 6 watches",
    "url": "https://meowdb.com/gta6/watches",
@@ -137,7 +137,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -150,7 +150,7 @@
     "method": "pickup",
     "text": "On a table in an upstairs bedroom of a party house.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -168,7 +168,7 @@
      "hint": "Yellow house. Take the outside stairs up; first bedroom on the left, by the window.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -187,7 +187,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -199,7 +199,7 @@
     "method": "pickup",
     "text": "In an upstairs bedroom of a villa. You may need the Snap Gun to get in.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -216,7 +216,7 @@
      "hint": "Modern villa. Upstairs, left-hand bedroom, on the round table by the window.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -234,7 +234,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -246,7 +246,7 @@
     "method": "pickup",
     "text": "On the bed in the master bedroom.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -263,7 +263,7 @@
      "hint": "Pale yellow house in north-west Capri. Master bedroom, corner of the bed.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -281,11 +281,11 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
-    "niadb",
+    "niadb-watches",
     "powerpyx"
    ],
    "notes": [],
@@ -294,11 +294,11 @@
     "method": "pickup",
     "text": "Upstairs in a white mansion. You may need the Snap Gun to get in.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
-     "niadb",
+     "niadb-watches",
      "powerpyx"
     ]
    },
@@ -312,11 +312,11 @@
      "hint": "Upstairs, left bedroom, on the TV stand.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
-      "niadb",
+      "niadb-watches",
       "powerpyx"
      ],
      "verifiedInGame": false,
@@ -331,7 +331,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -342,7 +342,7 @@
     "method": "pickup",
     "text": "On a bedside table in a waterfront villa. You may need the Snap Gun to get in.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -361,7 +361,7 @@
      "hint": "Upstairs bedroom, bedside table.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -378,7 +378,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -390,7 +390,7 @@
     "method": "pickup",
     "text": "On a bedside table in a lakeside cabin.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -407,7 +407,7 @@
      "hint": "Brown cabin west of the lake. In through the balcony; upstairs bedside table.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -425,7 +425,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -439,7 +439,7 @@
      "Cut-Off Tool"
     ],
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -464,7 +464,7 @@
      "hint": "North-east container yard. Use the vehicles there to climb the stack, then cut the yellow container open.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -481,7 +481,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -492,7 +492,7 @@
     "method": "pickup",
     "text": "On a bedroom dresser in a house.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -511,7 +511,7 @@
      "hint": "White villa in the south of Waning Sands. Bedroom dresser opposite the bed.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -528,7 +528,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -540,7 +540,7 @@
     "method": "pickup",
     "text": "In a mansion garage.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -557,7 +557,7 @@
      "hint": "Mansion near the bridge. Side entrance into the garage; cabinet in the far corner.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -575,7 +575,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -587,7 +587,7 @@
     "method": "pickup",
     "text": "On a table in an upstairs bedroom of a waterfront mansion.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -604,7 +604,7 @@
      "hint": "White and green villa on the north side. Upstairs, round table by the balcony.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -622,7 +622,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -633,7 +633,7 @@
     "method": "pickup",
     "text": "In an upstairs bedroom of a villa. Break in through the front door.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -649,7 +649,7 @@
      "hint": "Southern villa on the water. Upstairs, left bedroom.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -666,7 +666,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -677,7 +677,7 @@
     "method": "pickup",
     "text": "In an upstairs bedroom of a villa. Break in through the front door.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -693,7 +693,7 @@
      "hint": "Northern white and teal villa. Upstairs, on the TV stand.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -710,7 +710,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -723,7 +723,7 @@
     "method": "pickup",
     "text": "On the penthouse roof terrace.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -741,7 +741,7 @@
      "hint": "Take the west elevator to the penthouse and go out to the terrace. By the couch and shopping bags.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -768,7 +768,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -779,7 +779,7 @@
     "method": "pickup",
     "text": "On the roof terrace of a tower.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -795,7 +795,7 @@
      "hint": "South-west side of the roof terrace, on the grey L-shaped couch.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -820,7 +820,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -831,7 +831,7 @@
     "method": "pickup",
     "text": "In a baggage storage room at the cruise port.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -847,7 +847,7 @@
      "hint": "Second door into Terminal E; on the table or cabinet in the storage room.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -864,7 +864,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -876,7 +876,7 @@
     "method": "pickup",
     "text": "In a top-floor apartment. The Snap Gun gets you in through a window.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -893,7 +893,7 @@
      "hint": "Second-to-last apartment on the right, bedroom table.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -911,7 +911,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -923,7 +923,7 @@
     "method": "pickup",
     "text": "In the guarded room behind the airport Lost and Found.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -940,7 +940,7 @@
      "hint": "Airport terminal. Get into the back storage room behind the Lost and Found desk; it is guarded.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -958,7 +958,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -970,7 +970,7 @@
     "method": "pickup",
     "text": "On a balcony couch at a mansion. Reach it from the roof.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -987,7 +987,7 @@
      "hint": "Mansion at the end of the cul-de-sac. Climb onto the roof and drop to the pool-side balcony; blue couch.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -1005,7 +1005,7 @@
    "group": "open",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -1017,7 +1017,7 @@
     "method": "other",
     "text": "Hidden inside a Domestobot robot. With empty hands, flip it to open its chest compartment.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -1037,7 +1037,7 @@
      "hint": "Workshop under the highway, north of Salton. Find the Domestobot in the back room.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -1055,7 +1055,7 @@
    "group": "safes",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -1066,7 +1066,7 @@
     "method": "safe",
     "text": "In a floor safe on a capsized yacht. The code is reported as 731997.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -1085,7 +1085,7 @@
      "hint": "Climb in from the back of the overturned yacht. The safe is behind a painting.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -1102,7 +1102,7 @@
    "group": "safes",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -1116,7 +1116,7 @@
     "method": "safe",
     "text": "In a stairwell safe at a hotel. The code (reported as 955214) is on a note on the roof after a short scripted sequence.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -1135,7 +1135,7 @@
      "hint": "Enter by the back door and go upstairs. Collect the code from the roof, then open the ground-floor stairwell safe.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -1163,7 +1163,7 @@
    "group": "safes",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -1174,7 +1174,7 @@
     "method": "safe",
     "text": "In the back-office safe of an accounting firm.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -1190,7 +1190,7 @@
      "hint": "Intimidate the staff and open the cabinet safe in the main office.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -1207,7 +1207,7 @@
    "group": "safes",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -1218,7 +1218,7 @@
     "method": "safe",
     "text": "In a bedside safe in an apartment.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -1234,7 +1234,7 @@
      "hint": "Left-hand apartment on the side of the building. A ladder gives another way in.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -1251,7 +1251,7 @@
    "group": "safes",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -1263,7 +1263,7 @@
     "method": "safe",
     "text": "In the safe of a house where a resident plays VR. He has to be home; if not, leave and come back.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -1280,7 +1280,7 @@
     "missable": "unknown",
     "note": "Reported as a random house: the resident is not always home.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "gamertag"
     ]
    },
@@ -1294,7 +1294,7 @@
      "hint": "Reported as a random house; reload or come back until the VR player is home.",
      "conditions": [],
      "sources": [
-      "beebom"
+      "beebom-watches"
      ],
      "verifiedInGame": false,
      "coords": null
@@ -1322,7 +1322,7 @@
    "group": "operations",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -1334,7 +1334,7 @@
     "method": "operation",
     "text": "Clear the La Polilla Negra operation here and take the watch as a Key Valuable.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -1351,7 +1351,7 @@
      "hint": "Second floor, on the desk with the security monitors.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -1369,7 +1369,7 @@
    "group": "operations",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -1382,7 +1382,7 @@
     "method": "operation",
     "text": "Clear the La Polilla Negra operation here and take the watch as a Key Valuable.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -1404,7 +1404,7 @@
      "hint": "North building, upstairs office, on the table in the middle of the room.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -1423,11 +1423,11 @@
    "group": "operations",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
-    "niadb",
+    "niadb-watches",
     "sortiraparis",
     "powerpyx",
     "gamesfuze"
@@ -1438,11 +1438,11 @@
     "method": "operation",
     "text": "Clear the Kolt & Associates operation here and take the watch as a Key Valuable.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
-     "niadb",
+     "niadb-watches",
      "sortiraparis",
      "powerpyx",
      "gamesfuze"
@@ -1468,11 +1468,11 @@
      "hint": "South-side office of the bowling alley, on a small side table.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
-      "niadb",
+      "niadb-watches",
       "sortiraparis",
       "powerpyx",
       "gamesfuze"
@@ -1489,7 +1489,7 @@
    "group": "operations",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -1500,7 +1500,7 @@
     "method": "operation",
     "text": "Clear the Guardia Brothers operation here and take the watch as a Key Valuable.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -1519,7 +1519,7 @@
      "hint": "Third-floor indoor balcony at the north end. Reach it from the rear roof or the spiral stairs.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -1536,7 +1536,7 @@
    "group": "operations",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -1547,7 +1547,7 @@
     "method": "operation",
     "text": "Clear the Guardia Brothers operation here and take the watch as a Key Valuable.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -1563,7 +1563,7 @@
      "hint": "Use the roof door to reach the upstairs office; the watch is on the sideboard.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -1580,7 +1580,7 @@
    "group": "operations",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -1592,7 +1592,7 @@
     "method": "operation",
     "text": "Clear the operation here and take the watch as a Key Valuable.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -1609,7 +1609,7 @@
      "hint": "Garage office desk. Enter by the west garage or the south-east ladder to the roof.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -1627,11 +1627,11 @@
    "group": "operations",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
-    "niadb",
+    "niadb-watches",
     "gamesfuze"
    ],
    "notes": [],
@@ -1640,11 +1640,11 @@
     "method": "operation",
     "text": "Clear the PTT Youngin$ operation here and take the watch as a Key Valuable.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
-     "niadb",
+     "niadb-watches",
      "gamesfuze"
     ]
    },
@@ -1658,11 +1658,11 @@
      "hint": "Past the entrance, on the table with the TV and games console.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
-      "niadb",
+      "niadb-watches",
       "gamesfuze"
      ],
      "verifiedInGame": false,
@@ -1677,7 +1677,7 @@
    "group": "operations",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -1688,7 +1688,7 @@
     "method": "operation",
     "text": "Clear the PTT Youngin$ operation here and take the watch as a Key Valuable.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -1704,7 +1704,7 @@
      "hint": "On the kitchen counter.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"
@@ -1721,7 +1721,7 @@
    "group": "encounters",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag",
@@ -1733,7 +1733,7 @@
     "method": "encounter",
     "text": "At a small beach camp. Some guides say you have to find it through a morning event: alone, walk the beach until a dog barks and follow it.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag",
@@ -1754,7 +1754,7 @@
      "hint": "South-east beach near the Catterline Residence, in the bushes beside slippers and a football.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag",
@@ -1772,7 +1772,7 @@
    "group": "encounters",
    "spoiler": false,
    "sources": [
-    "beebom",
+    "beebom-watches",
     "stealthy",
     "thegameswiki",
     "gamertag"
@@ -1783,7 +1783,7 @@
     "method": "encounter",
     "text": "Reward from a late-night stranger: drive him home and cover for him when asked. Telling the truth gets you nothing, so save first.",
     "sources": [
-     "beebom",
+     "beebom-watches",
      "stealthy",
      "thegameswiki",
      "gamertag"
@@ -1809,7 +1809,7 @@
      "hint": "Look for the encounter on the streets of Vice Beach after midnight.",
      "conditions": [],
      "sources": [
-      "beebom",
+      "beebom-watches",
       "stealthy",
       "thegameswiki",
       "gamertag"

@@ -24,7 +24,7 @@ def landmark(lid, name):
     return {'system': 'leonida-m', 'x': round(x, 1), 'y': round(y, 1), 'precision': 'landmark',
             'landmark': name, 'source': 'gtadb-landmarks', 'sourceRef': lid}
 
-ALL5 = ['beebom', 'stealthy', 'thegameswiki', 'gamertag']
+ALL5 = ['beebom-watches', 'stealthy', 'thegameswiki', 'gamertag']
 
 # (id suffix, brand, name, character, group, method, how (ours), requires, place, area, region, hint, conditions, sources, coords, extra)
 W = []
@@ -47,7 +47,7 @@ watch('novak-laurent-argonaut-steel-gray', 'Novak Laurent', 'Argonaut (Steel & G
       'Pale yellow house in north-west Capri. Master bedroom, corner of the bed.', ALL5 + ['powerpyx'])
 watch('crowex-ambassador-platinum-diamond', 'Crowex', 'Ambassador (Platinum & Diamond)', 'jason', 'pickup',
       'Upstairs in a white mansion. You may need the Snap Gun to get in.', 'Mansion, Coconut Cove Ct', 'Capri', None,
-      'Upstairs, left bedroom, on the TV stand.', ALL5 + ['niadb', 'powerpyx'])
+      'Upstairs, left bedroom, on the TV stand.', ALL5 + ['niadb-watches', 'powerpyx'])
 watch('bg-ark-royal-ashore-white-gold-emerald', 'B&G', "Ark Royal Ashore 'Croc-O-Dial' (White Gold & Emerald Pavé)", 'lucia', 'pickup',
       'On a bedside table in a waterfront villa. You may need the Snap Gun to get in.', 'Waterfront villa, Coconut Cove Ct', 'Capri', None,
       'Upstairs bedroom, bedside table.', ALL5,
@@ -127,7 +127,7 @@ watch('bg-ark-royal-quantum-vr-gamer', 'B&G', 'Ark Royal Quantum (VR gamer’s h
       conflicts=['Guides disagree on the finish (Titanium & Gray or Red) and on which character wears it.',
                  'Guides disagree on where the house is: Key Lento near the marina, or Reservoir St in Ambrosia.'],
       availability={'fromChapter': None, 'untilChapter': None, 'missable': 'unknown',
-                    'note': 'Reported as a random house: the resident is not always home.', 'sources': ['beebom', 'gamertag']})
+                    'note': 'Reported as a random house: the resident is not always home.', 'sources': ['beebom-watches', 'gamertag']})
 
 # --- Illegal Operations (Key Valuables) ---------------------------------
 OP = 'Clear the {gang} operation here and take the watch as a Key Valuable.'
@@ -141,7 +141,7 @@ watch('crowex-octane-elite-bobby-ambrose', 'Crowex', "Octane 'Elite' 'Bobby Ambr
                  "One guide also lists it as a reward from a story mission."])
 watch('crowex-octane-orca', 'Crowex', "Octane 'Orca' (Steel & Black)", 'jason', 'operation',
       OP.format(gang='Kolt & Associates'), 'Kingpin Bowling back room', 'Port Gellhorn', None,
-      'South-side office of the bowling alley, on a small side table.', ALL5 + ['niadb', 'sortiraparis', 'powerpyx', 'gamesfuze'],
+      'South-side office of the bowling alley, on a small side table.', ALL5 + ['niadb-watches', 'sortiraparis', 'powerpyx', 'gamesfuze'],
       availability={'fromChapter': 2, 'untilChapter': None, 'missable': 'no',
                     'note': 'Reported: if you leave the watch behind, the bowling alley stays available as an operation.',
                     'sources': ['thegameswiki', 'gamertag']})
@@ -157,7 +157,7 @@ watch('crowex-octane-midas', 'Crowex', "Octane 'Midas' (Gold & Diamond)", 'lucia
       'Garage office desk. Enter by the west garage or the south-east ladder to the roof.', ALL5 + ['powerpyx'])
 watch('novak-laurent-argonaut-platinum-diamond', 'Novak Laurent', 'Argonaut (Platinum & Diamond)', 'lucia', 'operation',
       OP.format(gang='PTT Youngin$'), 'Kamar Devon Community Center', 'Southside', 'Vice City',
-      'Past the entrance, on the table with the TV and games console.', ALL5 + ['niadb', 'gamesfuze'])
+      'Past the entrance, on the table with the TV and games console.', ALL5 + ['niadb-watches', 'gamesfuze'])
 watch('bg-ark-royal-ashore-rose-gold-blue', 'B&G', 'Ark Royal Ashore (Rose Gold & Blue)', 'jason', 'operation',
       OP.format(gang='PTT Youngin$'), 'Trap house by Xero Car Wash', 'Southside', 'Vice City',
       'On the kitchen counter.', ALL5)
@@ -190,7 +190,7 @@ for w in W:
         spawns = [
             {'id': f'{iid}--key-lento-marina', 'kind': 'primary', 'place': 'House near the marina dock', 'area': 'Key Lento', 'region': None,
              'hint': 'Reported as a random house; reload or come back until the VR player is home.', 'conditions': [],
-             'sources': ['beebom'], 'verifiedInGame': False, 'coords': None},
+             'sources': ['beebom-watches'], 'verifiedInGame': False, 'coords': None},
             {'id': f'{iid}--ambrosia-reservoir-st', 'kind': 'alternate', 'place': 'House, Reservoir St', 'area': 'Ambrosia', 'region': None,
              'hint': 'White and green house; the safe is on the hallway table.', 'conditions': [],
              'sources': ['thegameswiki'], 'verifiedInGame': False, 'coords': None},
@@ -230,14 +230,14 @@ collection = {
         {'id': 'encounters', 'label': 'Encounters', 'description': 'Tied to an event or stranger. Save before making choices.'},
     ],
     'sources': [
-        S('beebom', 'Beebom', 'All GTA 6 Luxury Watches and Where to Find Them', 'https://beebom.com/gta-6-luxury-watches-locations/'),
+        S('beebom-watches', 'Beebom', 'All GTA 6 Luxury Watches and Where to Find Them', 'https://beebom.com/gta-6-luxury-watches-locations/'),
         S('stealthy', 'Stealthy Gaming', 'GTA 6 luxury watches', 'https://stealthygaming.com/gta-6-luxury-watches/'),
         S('thegameswiki', 'The Games Wiki', 'GTA 6 Luxury Watches', 'https://thegameswiki.com/gta6/wiki/luxury-watches',
           license='CC BY-NC-SA 4.0', note='Cited for facts only; no text reused. The site says its articles are drafted with AI assistance.'),
         S('gamertag', 'GamertagMythras', 'GTA 6 luxury watch locations', 'https://gamertagmythras.com/blog/gta-6/gta-6-luxury-watch-locations'),
         S('powerpyx', 'PowerPyx', 'GTA 6 All Luxury Watches Locations', 'https://www.powerpyx.com/gta-6-all-luxury-watches-locations/',
           note='Work in progress (29 of 34) when retrieved; gives counties only.'),
-        S('niadb', 'NiaDB', 'GTA 6 watches', 'https://meowdb.com/gta6/watches',
+        S('niadb-watches', 'NiaDB', 'GTA 6 watches', 'https://meowdb.com/gta6/watches',
           note='Used for list membership only. NiaDB asks for a credit link when its data is used.'),
         S('gamesfuze', 'GamesFuze', 'GTA 6: How to Get a Luxury Watch (Locations)', 'https://gamesfuze.com/locations/gta-6-how-to-get-a-luxury-watch-locations/'),
         S('sortiraparis', 'Sortiraparis', 'Luxury Watches in GTA 6: where to find them', 'https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/359164-luxury-watches-in-gta-6-where-to-find-them-and-the-first-locations'),

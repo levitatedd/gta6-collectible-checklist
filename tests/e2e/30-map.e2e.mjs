@@ -1,16 +1,23 @@
 export const title = 'Interactive map';
 
-const MAPPED = 20; // spots with GTADB landmark positions in catalog revision 1
+import { loadCatalogFiles } from '../../tools/catalog-files.mjs';
+
+// Counts come from the shipped catalog, so adding a collection doesn't break these checks.
+const { collections } = loadCatalogFiles();
+const spawns = Object.values(collections).flatMap((c) => c.items.flatMap((it) => it.spawns));
+const MAPPED = spawns.filter((s) => s.coords).length;
+const TOTAL = spawns.length;
+const SPOT = '.leaflet-marker-icon[data-spot]';
 
 export default async function ({ page: newPage, check, shot, noHorizontalOverflow, smallTargets, origin }) {
   const page = await newPage({ width: 402, scale: 2, hash: '#/map' });
-  await page.waitForSelector('.leaflet-marker-icon');
+  await page.waitForSelector(SPOT);
   await page.waitForFunction(() => document.querySelectorAll('.leaflet-tile-loaded').length > 3, null, { timeout: 15000 });
   check('Map tab is in the bottom navigation and current', (await page.getAttribute('.tab[data-tab="map"]', 'aria-current')) === 'page');
   check('base map tiles load from this site', (await page.$$eval('.leaflet-tile-loaded', (t) => t.every((i) => i.src.startsWith(location.origin + '/tiles/')))));
-  const count = await page.$$eval('.leaflet-marker-icon', (m) => m.length);
+  const count = await page.$$eval(SPOT, (m) => m.length);
   check('one marker per spot with a sourced position, none invented', count === MAPPED, `${count}`);
-  check('status explains how many spots have positions', (await page.textContent('.map-status')).includes(`${MAPPED} of 82`));
+  check('status explains how many spots have positions', (await page.textContent('.map-status')).includes(`${MAPPED} of ${TOTAL}`));
   check('attribution credits GTADB (CC BY 4.0) and Rockstar', /GTADB.*CC BY 4\.0.*Rockstar/.test(await page.textContent('.leaflet-control-attribution')));
   check('map: no horizontal overflow', await noHorizontalOverflow(page));
   const small = await smallTargets(page, '.view-map button, .leaflet-bar a, .leaflet-marker-icon');
@@ -39,22 +46,22 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   await page.click('.map-card .btn-done');
   check('marking delivered on the map updates the marker', (await page.$$eval('.pin-done', (p) => p.length)) >= 1);
   await page.click('.tab[data-tab="checklist"]');
-  await page.click('.collection-card');
+  await page.click('.collection-card[data-collection="randys-wish-list"]');
   await page.waitForSelector('.view-collection .item');
   await page.click('.chip-row .chip:nth-child(2)'); // All
   check('map completion shows in the checklist', (await page.getAttribute('.item[data-item="rwl-bravado-banshee"] .toggle', 'aria-pressed')) === 'true');
   await page.click('.item[data-item="rwl-ubermacht-cypher"] .toggle');
   await page.click('.tab[data-tab="map"]');
-  await page.waitForSelector('.leaflet-marker-icon');
+  await page.waitForSelector(SPOT);
   const doneMarkers = await page.$$eval('.pin-done', (p) => p.length);
   check('checklist completion shows on the map (Cypher has 3 mapped spots + Banshee 1)', doneMarkers === 4, `${doneMarkers}`);
 
   // Hide delivered.
   await page.click('.map-chips .chip:first-child');
-  const hidden = await page.$$eval('.leaflet-marker-icon', (m) => m.length);
+  const hidden = await page.$$eval(SPOT, (m) => m.length);
   check('Hide delivered removes delivered markers', hidden === MAPPED - 4, `${hidden}`);
   await page.click('.map-chips .chip:first-child');
-  check('turning it off brings them back', (await page.$$eval('.leaflet-marker-icon', (m) => m.length)) === MAPPED);
+  check('turning it off brings them back', (await page.$$eval(SPOT, (m) => m.length)) === MAPPED);
 
   // Category filter (one collection today): toggling off is not allowed to hide everything by accident.
   check('category filter chip shows the collection', (await page.textContent('.map-chips')).includes("Randy's cars"));
@@ -62,7 +69,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
   // Accessible list fallback.
   await page.click('.map-fab');
   await page.waitForSelector('.map-list:not([hidden]) .map-list-btn');
-  check('List view lists every mapped spot', (await page.$$eval('.map-list-btn', (b) => b.length)) === MAPPED);
+  check('List view lists every mapped spot', (await page.$$eval('.map-list-btn[data-spot]', (b) => b.length)) === MAPPED);
   check('List names cars without a position', (await page.textContent('.map-list')).includes('no map position yet'));
   await page.click('.map-list-btn[data-spot="rwl-pegassi-tempesta--lake-tallaloko-chalet"]');
   await page.waitForSelector('.map-card:not([hidden])');
@@ -70,7 +77,7 @@ export default async function ({ page: newPage, check, shot, noHorizontalOverflo
 
   // Keyboard: markers are focusable and Enter opens them.
   await page.click('.map-card .icon-btn[aria-label="Close"]');
-  await page.focus('.leaflet-marker-icon');
+  await page.focus(SPOT);
   await page.keyboard.press('Enter');
   check('Enter on a focused marker opens its card', !(await page.$eval('.map-card', (c) => c.hidden)));
 
